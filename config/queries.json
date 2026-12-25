@@ -1,0 +1,21 @@
+{
+  "queries": [
+    "exemplo de consulta",
+    {
+      "text": "mercado financeiro",
+      "language": "pt"
+    },
+    {
+      "text": "economy",
+      "language": "en"
+    },
+    {
+      "text": "economía",
+      "language": "es",
+      "edition": {
+        "gl": "MX",
+        "ceid": "MX:es"
+      }
+    }
+  ]
+}
