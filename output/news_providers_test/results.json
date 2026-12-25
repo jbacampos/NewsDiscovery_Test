@@ -1,0 +1,1906 @@
+{
+  "meta": {
+    "executed_at_utc": "2026-12-25T14:22:38Z",
+    "window_start_utc": "2026-12-18T00:00:00Z",
+    "window_end_utc": "2026-12-25T00:00:00Z",
+    "window_end_exclusive": true,
+    "google_window": {
+      "days": 7,
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-24",
+      "end_offset": "2026-12-25",
+      "start_at": "2026-12-18T00:00:00Z",
+      "end_at": "2026-12-24T23:59:59.999999Z"
+    },
+    "language": "en",
+    "limit_per_group": 100,
+    "sample_per_group_max": 20,
+    "credits_reported_total": null,
+    "credits_notes": "Página oficial de preços consultada em 2026-12-25: NewsCatcher cobra por busca conforme o nível de esforço — low 1 crédito/chamada, medium 5, high 10. O exemplo oficial do POST v3 não inclui parâmetro de esforço; créditos consumidos são registrados somente se a própria resposta informar esse campo.",
+    "stopped_429": false,
+    "newscatcher_base_url_configured": "https://api.newscatcherapi.com",
+    "newscatcher_host_used": "https://v3-api.newscatcherapi.com",
+    "newscatcher_note": "Endpoint oficial v3 confirmado no exemplo da página do produto (POST https://v3-api.newscatcherapi.com/api/search, header x-api-token, corpo q/lang/page_size). O NewsCatcherClient atual é somente GET; este experimento reutilizou a configuração e os tipos de erro via sessão POST local, sem modificar produção. Parâmetros de data/esforço não confirmados na documentação acessível: período aplicado por filtro local sobre a data de publicação; créditos registrados somente se informados na resposta.",
+    "google_note": "URLs são intermediárias do Google News (news.google.com/rss/articles/...); não foram resolvidas por scraping/navegação nesta etapa. Registros preservados sem deduplicação por similaridade."
+  },
+  "searches": {
+    "google:A": {
+      "provider": "google_news",
+      "query": "new artificial intelligence model launch AI coding agent",
+      "request_url": "https://news.google.com/rss/search?q=new+artificial+intelligence+model+launch+AI+coding+agent+after%3A2026-12-18+before%3A2026-12-25&hl=en",
+      "params": {
+        "hl": "en",
+        "after": "2026-12-18",
+        "before": "2026-12-25"
+      },
+      "status_code": 200,
+      "error": null,
+      "returned_count": 70,
+      "in_window_count": 70,
+      "articles": [
+        {
+          "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGU3TVQ0MzV5eXVlZjdFYkFVMVFYMlEzZ3UtMGdidmJTZnhWa1MyZDcySUJsNkxOaFlycllxZGY2LVoxU05wN01oMTZBeWYzRVFJT0p6MW1Ud1Y1MVhtTThqVTM5MTV3aHc5ZS1CaUdsS19DbHFQNXd6cmhDdjlCWndjbm1EZUJZMG45ZWd6QmZhUHEyeFZubWdoaS0yYjFncmxYbnNacllLZWZSS2U3LWlIclRLSEMxZjNwMTFDMW1kdWhh?oc=5",
+          "url_type": "intermediate",
+          "source": "SiliconANGLE",
+          "source_url": "https://siliconangle.com",
+          "domain": "siliconangle.com",
+          "published_at": "2026-12-24T20:40:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGU3TVQ0MzV5eXVlZjdFYkFVMVFYMlEzZ3UtMGdidmJTZnhWa1MyZDcySUJsNkxOaFlycllxZGY2LVoxU05wN01oMTZBeWYzRVFJT0p6MW1Ud1Y1MVhtTThqVTM5MTV3aHc5ZS1CaUdsS19DbHFQNXd6cmhDdjlCWndjbm1EZUJZMG45ZWd6QmZhUHEyeFZubWdoaS0yYjFncmxYbnNacllLZWZSS2U3LWlIclRLSEMxZjNwMTFDMW1kdWhh?oc=5\" target=\"_blank\">Amid year-end AI blitz, model makers increasingly worry their creations are out of control</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>"
+        },
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+          "url_type": "intermediate",
+          "source": "Anthropic",
+          "source_url": "https://www.anthropic.com",
+          "domain": "anthropic.com",
+          "published_at": "2026-12-22T03:31:56Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5\" target=\"_blank\">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>"
+        },
+        {
+          "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+          "url_type": "intermediate",
+          "source": "The Hacker News",
+          "source_url": "https://thehackernews.com",
+          "domain": "thehackernews.com",
+          "published_at": "2026-12-22T12:01:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5\" target=\"_blank\">Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>"
+        },
+        {
+          "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+          "url_type": "intermediate",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com",
+          "domain": "reuters.com",
+          "published_at": "2026-12-21T13:54:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5\" target=\"_blank\">OpenAI offers select firms access to powerful internal AI models days after agents go off-script</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
+        },
+        {
+          "title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+          "url_type": "intermediate",
+          "source": "CNBC",
+          "source_url": "https://www.cnbc.com",
+          "domain": "cnbc.com",
+          "published_at": "2026-12-18T16:00:01Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5\" target=\"_blank\">Google launches Gemini Helium AI model that can cut coding costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+        },
+        {
+          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
+          "url_type": "intermediate",
+          "source": "The Decoder",
+          "source_url": "https://the-decoder.com",
+          "domain": "the-decoder.com",
+          "published_at": "2026-12-18T18:34:29Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5\" target=\"_blank\">Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Decoder</font>"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+          "url_type": "intermediate",
+          "source": "OpenAI",
+          "source_url": "https://openai.com",
+          "domain": "openai.com",
+          "published_at": "2026-12-23T00:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5\" target=\"_blank\">Introducing GPT-6 Sol and Luna</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenAI</font>"
+        },
+        {
+          "title": "Perplexity Launches AI Coding Agent: Models Can Be Switched Mid-Task - Mezha",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQ3Q1bzhSU3R5SENsbTQwQzlWeUdONHhMc1hkNi1NY3N5cV9oei0wZi00bXJtWk93YzNXd3ZianRiSjAwVnhQZ0JjV3lHQWp2NGZLWm5XdkhlYzRtWGxLLVhlME1HQUHSAWxBVV95cUxNd0RmUE1mN2dpcTZITlpONk9Jb054aXhZYXB6TlQ2NW9MaW50azFFQUdiLWFibXMtM3FnV2RDMktZcFQ3LUNvX0hxdFdGOWxDTG5kQUk3cXljbVk2cWN0Y3RWYnpvcmZRNlZ0SE0?oc=5",
+          "url_type": "intermediate",
+          "source": "Mezha",
+          "source_url": "https://mezha.ua",
+          "domain": "mezha.ua",
+          "published_at": "2026-12-18T08:25:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQ3Q1bzhSU3R5SENsbTQwQzlWeUdONHhMc1hkNi1NY3N5cV9oei0wZi00bXJtWk93YzNXd3ZianRiSjAwVnhQZ0JjV3lHQWp2NGZLWm5XdkhlYzRtWGxLLVhlME1HQUHSAWxBVV95cUxNd0RmUE1mN2dpcTZITlpONk9Jb054aXhZYXB6TlQ2NW9MaW50azFFQUdiLWFibXMtM3FnV2RDMktZcFQ3LUNvX0hxdFdGOWxDTG5kQUk3cXljbVk2cWN0Y3RWYnpvcmZRNlZ0SE0?oc=5\" target=\"_blank\">Perplexity Launches AI Coding Agent: Models Can Be Switched Mid-Task</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mezha</font>"
+        },
+        {
+          "title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5",
+          "url_type": "intermediate",
+          "source": "VentureBeat",
+          "source_url": "https://venturebeat.com",
+          "domain": "venturebeat.com",
+          "published_at": "2026-12-20T22:06:47Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5\" target=\"_blank\">Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>"
+        },
+        {
+          "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models - Meta AI",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Meta AI",
+          "source_url": "https://research.meta.ai",
+          "domain": "research.meta.ai",
+          "published_at": "2026-12-18T21:07:33Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvX19hSEpkOE1kQklndTdEUjhUankycWRINnlfbE10eTQzN2hPQkcySGRtWkNIa3RCS2FQS29wZGtSWTVZWHlmZ0lYZ0hTNURvOG5reGJxTUdhQQ?oc=5\" target=\"_blank\">Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Meta AI</font>"
+        },
+        {
+          "title": "Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
+          "url_type": "intermediate",
+          "source": "International Business Times",
+          "source_url": "https://mx.ibtimes.com",
+          "domain": "mx.ibtimes.com",
+          "published_at": "2026-12-20T12:31:53Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5\" target=\"_blank\">Google launches Gemini Helium, a faster, cheaper AI model that deepens price war with OpenAI and Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">International Business Times</font>"
+        },
+        {
+          "title": "Google takes on OpenAI and Anthropic with cheaper Gemini Helium model - Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjNEWExhWkx1bHA0aTE1WVhVR2l0VGxWVjVxYmRYOU84S1RqRXZvZFNkWEdhaEFLdnJVZ1NEU2dlcTVwQjBhdjBYbFRIV3JrTDVITUpFUWtXNzExSmxZVGJGdU1BVGQ5d3Y3X2ZqWGtTZWxON2VOM2tPNWZxU0xTZzRVN1dYbFdJRVpwNTI2dHBEU005OVJmb0Z0NG1Oai1OZTEyMGJSdGs4dEdYcnQxdg?oc=5",
+          "url_type": "intermediate",
+          "source": "Industry Odisha",
+          "source_url": "https://www.industryodisha.com",
+          "domain": "industryodisha.com",
+          "published_at": "2026-12-21T10:07:51Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjNEWExhWkx1bHA0aTE1WVhVR2l0VGxWVjVxYmRYOU84S1RqRXZvZFNkWEdhaEFLdnJVZ1NEU2dlcTVwQjBhdjBYbFRIV3JrTDVITUpFUWtXNzExSmxZVGJGdU1BVGQ5d3Y3X2ZqWGtTZWxON2VOM2tPNWZxU0xTZzRVN1dYbFdJRVpwNTI2dHBEU005OVJmb0Z0NG1Oai1OZTEyMGJSdGs4dEdYcnQxdg?oc=5\" target=\"_blank\">Google takes on OpenAI and Anthropic with cheaper Gemini Helium model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industry Odisha</font>"
+        },
+        {
+          "title": "Google Gemini Helium AI Model Launches With Lower Coding Costs - ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW5VcTBZak9wYnRsZmhuRnpDSFM2blhZV1BKRUNtNVZIVkd1Z0tRYWxyaXZURE9OR3pYbG5LSVJFRl90MzBmMGNWcEhQQ29aU3BUeW1Xa2I0ZzhRd1dRN2ozMF94akkxV1Z3OEVLOXhINUlyLS1SNFRnSHNiSHlYYWIydXBrOE9TZmFRRTh3Y2szenczeWN0THJta0hJZGdKRHFkV09POUlxVm0yNTJWS2NxTDdydmRfSVk4?oc=5",
+          "url_type": "intermediate",
+          "source": "ClashReport",
+          "source_url": "https://clashreport.com",
+          "domain": "clashreport.com",
+          "published_at": "2026-12-18T16:34:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW5VcTBZak9wYnRsZmhuRnpDSFM2blhZV1BKRUNtNVZIVkd1Z0tRYWxyaXZURE9OR3pYbG5LSVJFRl90MzBmMGNWcEhQQ29aU3BUeW1Xa2I0ZzhRd1dRN2ozMF94akkxV1Z3OEVLOXhINUlyLS1SNFRnSHNiSHlYYWIydXBrOE9TZmFRRTh3Y2szenczeWN0THJta0hJZGdKRHFkV09POUlxVm0yNTJWS2NxTDdydmRfSVk4?oc=5\" target=\"_blank\">Google Gemini Helium AI Model Launches With Lower Coding Costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ClashReport</font>"
+        },
+        {
+          "title": "Muse Video 2 API Opens to Developers - App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sVGc4cmQ2cWFIR1E3MjcteVpnNWtZdFpVZGd2UV9ndmJXdWYyZGkxTmpROXRyVjN6QW5IWVEtOUdNWjZoc05obXV3a2JsY1hnS3k3Z0laWmN5QWVpVk5WdEdXT0xSMW1lc0FKWEl6aUg5bEVaNEw4Mk53?oc=5",
+          "url_type": "intermediate",
+          "source": "App Developer Magazine",
+          "source_url": "https://appdevelopermagazine.com",
+          "domain": "appdevelopermagazine.com",
+          "published_at": "2026-12-22T14:00:12Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1sVGc4cmQ2cWFIR1E3MjcteVpnNWtZdFpVZGd2UV9ndmJXdWYyZGkxTmpROXRyVjN6QW5IWVEtOUdNWjZoc05obXV3a2JsY1hnS3k3Z0laWmN5QWVpVk5WdEdXT0xSMW1lc0FKWEl6aUg5bEVaNEw4Mk53?oc=5\" target=\"_blank\">Muse Video 2 API Opens to Developers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">App Developer Magazine</font>"
+        },
+        {
+          "title": "Meta Says Muse Glimmer 1.5 Runs Coding Agents on 32GB - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcTFHLWc3TWs1SlE0OFNaaHJUTHZMS1ZyNzFhTW5NRGp6UC1NQXhmeHVlX3J1bzZwZ3ZNbTlKRzdFajVJaDR4M1owVGk3LXVzdjFyS0toZW8taDFNaUQ1MEJfenhadzZBT1VYUXZGZXZSWk9I?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-20T23:37:45Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcTFHLWc3TWs1SlE0OFNaaHJUTHZMS1ZyNzFhTW5NRGp6UC1NQXhmeHVlX3J1bzZwZ3ZNbTlKRzdFajVJaDR4M1owVGk3LXVzdjFyS0toZW8taDFNaUQ1MEJfenhadzZBT1VYUXZGZXZSWk9I?oc=5\" target=\"_blank\">Meta Says Muse Glimmer 1.5 Runs Coding Agents on 32GB</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Muse Spark 1.2 and Muse Code: Meta’s Coding Agent for Mac - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lSlV5Q2NiUmlHNDJZOEtfejRFb2F3dHZ3TExFYm5uejBOOC1DVzdhaDJfUTlDV2dXNlBZTTBmVndkdHN1c0VxMFJKSQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Fello AI",
+          "source_url": "https://felloai.com",
+          "domain": "felloai.com",
+          "published_at": "2026-12-19T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lSlV5Q2NiUmlHNDJZOEtfejRFb2F3dHZ3TExFYm5uejBOOC1DVzdhaDJfUTlDV2dXNlBZTTBmVndkdHN1c0VxMFJKSQ?oc=5\" target=\"_blank\">Muse Spark 1.2 and Muse Code: Meta’s Coding Agent for Mac</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>"
+        },
+        {
+          "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5",
+          "url_type": "intermediate",
+          "source": "VentureBeat",
+          "source_url": "https://venturebeat.com",
+          "domain": "venturebeat.com",
+          "published_at": "2026-12-18T19:19:44Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5\" target=\"_blank\">Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>"
+        },
+        {
+          "title": "Meta Muse Wonder: Benchmarks, Price and the Catch - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UcXNBdEZwemZCZXQ4SDh6aDJwQ19ueUsxWkNrakpOQVlFNXl0UUkzUXd4RXY0Um9TeVlyeTJIUU9PWW1vMFdn?oc=5",
+          "url_type": "intermediate",
+          "source": "Fello AI",
+          "source_url": "https://felloai.com",
+          "domain": "felloai.com",
+          "published_at": "2026-12-21T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UcXNBdEZwemZCZXQ4SDh6aDJwQ19ueUsxWkNrakpOQVlFNXl0UUkzUXd4RXY0Um9TeVlyeTJIUU9PWW1vMFdn?oc=5\" target=\"_blank\">Meta Muse Wonder: Benchmarks, Price and the Catch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
+          "url_type": "intermediate",
+          "source": "VentureBeat",
+          "source_url": "https://venturebeat.com",
+          "domain": "venturebeat.com",
+          "published_at": "2026-12-21T19:55:50Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5\" target=\"_blank\">Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>"
+        },
+        {
+          "title": "What Is Gemini Helium? Google’s Fast AI Model Explained - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zdVdic3RvdlZOUDR0NlBaWFNFTzRtTzdNSXRXaDA3YXRRa19zWWd5b1VmSmtBdHVGUk92SktPWDliTTRueUQxbG9QM2syNUtNdmhVTWItTXhmWlU?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-21T13:57:43Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zdVdic3RvdlZOUDR0NlBaWFNFTzRtTzdNSXRXaDA3YXRRa19zWWd5b1VmSmtBdHVGUk92SktPWDliTTRueUQxbG9QM2syNUtNdmhVTWItTXhmWlU?oc=5\" target=\"_blank\">What Is Gemini Helium? Google’s Fast AI Model Explained</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "AI Tracker: Ellipsis Health lands $70M - Modern Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+          "url_type": "intermediate",
+          "source": "Modern Healthcare",
+          "source_url": "https://www.modernhealthcare.com",
+          "domain": "modernhealthcare.com",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5\" target=\"_blank\">AI Tracker: Ellipsis Health lands $70M</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Modern Healthcare</font>"
+        },
+        {
+          "title": "Kimi K3.2 Flash Launches - App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+          "url_type": "intermediate",
+          "source": "App Developer Magazine",
+          "source_url": "https://appdevelopermagazine.com",
+          "domain": "appdevelopermagazine.com",
+          "published_at": "2026-12-24T22:30:55Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5\" target=\"_blank\">Kimi K3.2 Flash Launches</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">App Developer Magazine</font>"
+        },
+        {
+          "title": "Google launches SpannerCG to cut coding agent token use - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPekdFYi1LaDFrNFQ0M2Z1MnFOOHdzMnhwNTNNRFRmcm9jSDdqOVpkSXk4amNtVE5QOGZKWms0emhnSTNHajNZOWJnSUtqMlBqVF9BdTVGWl93amg5R25ZTXo3ZlFhelh3N3pxVVppX1hEM3ZkRWRLNjJKdlhpVDZ6aTR3SQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-19T19:48:44Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPekdFYi1LaDFrNFQ0M2Z1MnFOOHdzMnhwNTNNRFRmcm9jSDdqOVpkSXk4amNtVE5QOGZKWms0emhnSTNHajNZOWJnSUtqMlBqVF9BdTVGWl93amg5R25ZTXo3ZlFhelh3N3pxVVppX1hEM3ZkRWRLNjJKdlhpVDZ6aTR3SQ?oc=5\" target=\"_blank\">Google launches SpannerCG to cut coding agent token use</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Introducing Gemini Helium - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+          "url_type": "intermediate",
+          "source": "blog.google",
+          "source_url": "https://blog.google",
+          "domain": "blog.google",
+          "published_at": "2026-12-18T16:35:20Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5\" target=\"_blank\">Introducing Gemini Helium</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blog.google</font>"
+        },
+        {
+          "title": "Meta releases Muse Glimmer 1.5 for local coding and ai agents - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjhfb21mSVRuZUtFNU8wWjc0RHJfQTBLWmdqc0ZxeTAxb082ZDB2WERESVJJMmNodGZVMDBLa0NZZG5seTVsM2ZoQS01eG1IWFhtTlc5aXUxVFpDT0lpWWt3RzhldnVSTWpEY2RSb2twTWtQZjZ2Uy1qTnFvQ0NVcjVvclc5SVR0d2R3b3RKLThaaWhZZHR4bA?oc=5",
+          "url_type": "intermediate",
+          "source": "TestingCatalog AI News",
+          "source_url": "https://www.testingcatalog.com",
+          "domain": "testingcatalog.com",
+          "published_at": "2026-12-18T21:39:35Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjhfb21mSVRuZUtFNU8wWjc0RHJfQTBLWmdqc0ZxeTAxb082ZDB2WERESVJJMmNodGZVMDBLa0NZZG5seTVsM2ZoQS01eG1IWFhtTlc5aXUxVFpDT0lpWWt3RzhldnVSTWpEY2RSb2twTWtQZjZ2Uy1qTnFvQ0NVcjVvclc5SVR0d2R3b3RKLThaaWhZZHR4bA?oc=5\" target=\"_blank\">Meta releases Muse Glimmer 1.5 for local coding and ai agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TestingCatalog AI News</font>"
+        },
+        {
+          "title": "Meta launches Muse Network to let AI agents communicate and coordinate tasks - Industry Odisha",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDlrbzBncnpaMDhZcGRtNENLR2ZXMXNOTFkxTzBNY2x1X291dFVkRmVlN2kxQTZacGJEVW9IdmRWZ0s3dFhMLW91ZDQzZm1GbWRGallvWHhOSy1hUFktRVljODRRT2MxTU1Ua0ZJWmMtRE9rM3R3bGh0ZHU5QkZ3UnNOaEhYNUp5Z1NkSFo1Q2I2VUZGaEg2akdVSUp6cER0TUhOX19BX3VhbFJkczU0VXZjT2lCelMtSmc?oc=5",
+          "url_type": "intermediate",
+          "source": "Industry Odisha",
+          "source_url": "https://www.industryodisha.com",
+          "domain": "industryodisha.com",
+          "published_at": "2026-12-23T00:00:05Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDlrbzBncnpaMDhZcGRtNENLR2ZXMXNOTFkxTzBNY2x1X291dFVkRmVlN2kxQTZacGJEVW9IdmRWZ0s3dFhMLW91ZDQzZm1GbWRGallvWHhOSy1hUFktRVljODRRT2MxTU1Ua0ZJWmMtRE9rM3R3bGh0ZHU5QkZ3UnNOaEhYNUp5Z1NkSFo1Q2I2VUZGaEg2akdVSUp6cER0TUhOX19BX3VhbFJkczU0VXZjT2lCelMtSmc?oc=5\" target=\"_blank\">Meta launches Muse Network to let AI agents communicate and coordinate tasks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industry Odisha</font>"
+        },
+        {
+          "title": "ProgramBench Pro: Best Coding Agent Scores 69.1 of 100 - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IQVFBdHhCY2l1bTB0SkpaOF9OcnQ1V25qZ2FlUjhHTERVWEdpdFl5R0hvd3daYlpudXdsb1Jub3lOLXUtRHAtd3Z6cTJ4bHUtczBoMGVPeVJIM1RjT1VFTjJKSVRsekFjY3FZc09pLWd2b0hVdEl0VEVsaw?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-22T11:50:57Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1IQVFBdHhCY2l1bTB0SkpaOF9OcnQ1V25qZ2FlUjhHTERVWEdpdFl5R0hvd3daYlpudXdsb1Jub3lOLXUtRHAtd3Z6cTJ4bHUtczBoMGVPeVJIM1RjT1VFTjJKSVRsekFjY3FZc09pLWd2b0hVdEl0VEVsaw?oc=5\" target=\"_blank\">ProgramBench Pro: Best Coding Agent Scores 69.1 of 100</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZHJwcVlrMlh2cGx2UE5oOEx4WkNySTdyTVBJSW14a2pfNUhsbGhVMWpLRkxBUEg2VEUtM3ItdzVNSWhOYXR0RGplMVB4aWQ3dlhQSTRQdk9GT2w5a25TdlJNYXRFMXlGTnljcjFZdVNjZHFnM2FYQ0Z4WjJuVy1lalg0WkRJSUFqZDc1Sg?oc=5",
+          "url_type": "intermediate",
+          "source": "Unite.AI",
+          "source_url": "https://www.unite.ai",
+          "domain": "unite.ai",
+          "published_at": "2026-12-22T02:23:01Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOZHJwcVlrMlh2cGx2UE5oOEx4WkNySTdyTVBJSW14a2pfNUhsbGhVMWpLRkxBUEg2VEUtM3ItdzVNSWhOYXR0RGplMVB4aWQ3dlhQSTRQdk9GT2w5a25TdlJNYXRFMXlGTnljcjFZdVNjZHFnM2FYQ0Z4WjJuVy1lalg0WkRJSUFqZDc1Sg?oc=5\" target=\"_blank\">Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>"
+        },
+        {
+          "title": "Cognition Launches Devin App for iPhone and iPad - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhSVZ0bzRFeVFucXZXZkpEOG5CZjhiUnlRcUxFSDd4RXVZLWhmajBIWHFJcUxpSnNPcjlvYlRBd3dZbHU4R3BGLUZTektUUk92ckl3bFBlWHFORGJFZDJLY3dtOW1lSW9TX0RXTDFTdVNuTTg?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-22T17:40:24Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBhSVZ0bzRFeVFucXZXZkpEOG5CZjhiUnlRcUxFSDd4RXVZLWhmajBIWHFJcUxpSnNPcjlvYlRBd3dZbHU4R3BGLUZTektUUk92ckl3bFBlWHFORGJFZDJLY3dtOW1lSW9TX0RXTDFTdVNuTTg?oc=5\" target=\"_blank\">Cognition Launches Devin App for iPhone and iPad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Google Antigravity Remote Agents Now Open to Free Tier - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBma1IxTEJuX1huczR1TE4ycVdnbGNHX0hyYjJiNHhPSW55VU9KZHBrT3BwZTVvbGotM1lSTFk4VFQ4ZkRKNDY3a3pNTU9RX2FKdTdxQkt3aExhR3RDZ0FFNThMcnEyVDd5aEd0Z1plVk9NY0RyTFFTdW4wVko?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-21T02:52:13Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBma1IxTEJuX1huczR1TE4ycVdnbGNHX0hyYjJiNHhPSW55VU9KZHBrT3BwZTVvbGotM1lSTFk4VFQ4ZkRKNDY3a3pNTU9RX2FKdTdxQkt3aExhR3RDZ0FFNThMcnEyVDd5aEd0Z1plVk9NY0RyTFFTdW4wVko?oc=5\" target=\"_blank\">Google Antigravity Remote Agents Now Open to Free Tier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Perplexity Launches Perplexity for Engineering for Coding - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmJwYmZnbUtQSW9pTDg4Wml3QnF0R0lVYWlVQ1FjRnNYTVo0cnNXVU5nTldmUXltR084elhhQkpGTk9rVmg0YmpuTy1jOVRRT0paTzlYaEdZcVBIUzNrRTYtNjltNmZoQi1BcmZ4NHZpVl9PdGp1VmhlUFdkbC1sUHJjQW9UaDRMUHJqOXA4V25DcTRoWXc?oc=5",
+          "url_type": "intermediate",
+          "source": "Brief IA",
+          "source_url": "https://www.briefia.fr",
+          "domain": "briefia.fr",
+          "published_at": "2026-12-20T14:13:07Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmJwYmZnbUtQSW9pTDg4Wml3QnF0R0lVYWlVQ1FjRnNYTVo0cnNXVU5nTldmUXltR084elhhQkpGTk9rVmg0YmpuTy1jOVRRT0paTzlYaEdZcVBIUzNrRTYtNjltNmZoQi1BcmZ4NHZpVl9PdGp1VmhlUFdkbC1sUHJjQW9UaDRMUHJqOXA4V25DcTRoWXc?oc=5\" target=\"_blank\">Perplexity Launches Perplexity for Engineering for Coding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brief IA</font>"
+        },
+        {
+          "title": "Google unveils Gemini Helium, slashing coding costs by up to 30% - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzNE1uVzBLbDlpY0Q4b2RhS3hpcEN5Z1FNUkZGcXJoWHAwd1V2ZnFSQXEta0haQTUyQWRYRDh0U1F6bVIzQjlUeFJaNXF2TkR3ZlhMakc3Zl8yM2hlSlJtUldNRGZ5ZWdzN1l6eUVPUzkxYzNsTGc?oc=5",
+          "url_type": "intermediate",
+          "source": "BigGo Finance",
+          "source_url": "https://finance.biggo.com",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-12-18T17:25:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBzNE1uVzBLbDlpY0Q4b2RhS3hpcEN5Z1FNUkZGcXJoWHAwd1V2ZnFSQXEta0haQTUyQWRYRDh0U1F6bVIzQjlUeFJaNXF2TkR3ZlhMakc3Zl8yM2hlSlJtUldNRGZ5ZWdzN1l6eUVPUzkxYzNsTGc?oc=5\" target=\"_blank\">Google unveils Gemini Helium, slashing coding costs by up to 30%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>"
+        },
+        {
+          "title": "Google launches Gemini Helium with up to twice the coding speed of Hydrogen - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wZUZtd1VORG5GNXhqTmRYX2lNOU9PWjQ3Vi13aVRDdjZsYWF3T0RoTnE3d2pUQ3FEUHZ4eEJGS1ZxQ0FFbEJsWG5DR2x5VTQ0V2ZFeURHZkplck1rSExaTzhyLTUzUVhoTW1JWm1n?oc=5",
+          "url_type": "intermediate",
+          "source": "Crypto Briefing",
+          "source_url": "https://cryptobriefing.com",
+          "domain": "cryptobriefing.com",
+          "published_at": "2026-12-18T16:27:51Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5wZUZtd1VORG5GNXhqTmRYX2lNOU9PWjQ3Vi13aVRDdjZsYWF3T0RoTnE3d2pUQ3FEUHZ4eEJGS1ZxQ0FFbEJsWG5DR2x5VTQ0V2ZFeURHZkplck1rSExaTzhyLTUzUVhoTW1JWm1n?oc=5\" target=\"_blank\">Google launches Gemini Helium with up to twice the coding speed of Hydrogen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>"
+        },
+        {
+          "title": "Gemini Helium Launched: Meet Google's Newest AI Model Just Released - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGMVYwMFV6SEpXUUdiNGRhZ0liQkp1dVJBdUpBUFAzaHVlRGxKOGppa0MyazVVWnlIbS0yTGgzZkxpLUlLWWN2SVc1a1UzdGdlN2lj?oc=5",
+          "url_type": "intermediate",
+          "source": "36Kr",
+          "source_url": "https://eu.36kr.com",
+          "domain": "eu.36kr.com",
+          "published_at": "2026-12-19T01:10:32Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGMVYwMFV6SEpXUUdiNGRhZ0liQkp1dVJBdUpBUFAzaHVlRGxKOGppa0MyazVVWnlIbS0yTGgzZkxpLUlLWWN2SVc1a1UzdGdlN2lj?oc=5\" target=\"_blank\">Gemini Helium Launched: Meet Google's Newest AI Model Just Released</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr</font>"
+        },
+        {
+          "title": "Amazon Ergo: Price, Benchmarks, vs Opus 5.5 and Can a Mac Run It? - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hRjZBa0pSTkttcFJoeEtyMlU0Rko4c1N3djJyRHprZnpuSGtIWUFiVkJ3OU53bWR5aEJhM2VLemJXSmlOMk80?oc=5",
+          "url_type": "intermediate",
+          "source": "Fello AI",
+          "source_url": "https://felloai.com",
+          "domain": "felloai.com",
+          "published_at": "2026-12-24T21:16:07Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hRjZBa0pSTkttcFJoeEtyMlU0Rko4c1N3djJyRHprZnpuSGtIWUFiVkJ3OU53bWR5aEJhM2VLemJXSmlOMk80?oc=5\" target=\"_blank\">Amazon Ergo: Price, Benchmarks, vs Opus 5.5 and Can a Mac Run It?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>"
+        },
+        {
+          "title": "TinkerBench Ranks AI Agents on Fine-Tuning; GPT-6.3 Astra Leads - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwUEtGbHBHSUJaM1R1NnNINUNfcDRmOV8wck9GSkpJTldRZjJxUXA0ak00eWQ1bzFraXctMldmdzRPWkFnb3VuR3YzMkZFMWJlaV9BRTVuSjg3X2otWmh4X3NKTmNKZk5BMEZQS1NFbXQ5ZkszbXRB?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-19T13:44:45Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFAwUEtGbHBHSUJaM1R1NnNINUNfcDRmOV8wck9GSkpJTldRZjJxUXA0ak00eWQ1bzFraXctMldmdzRPWkFnb3VuR3YzMkZFMWJlaV9BRTVuSjg3X2otWmh4X3NKTmNKZk5BMEZQS1NFbXQ5ZkszbXRB?oc=5\" target=\"_blank\">TinkerBench Ranks AI Agents on Fine-Tuning; GPT-6.3 Astra Leads</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Tencent Hy-World 3 Lets Coding Agents Edit 3D Worlds - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WMWJTVFcwVmhPbHJhYjFNcW1Ldl9DMG53VE83dHJ2a3YtOWdLZjQ5Qy01MEF6YnlCV0Zka1YxTm0zNzZIanFObnZTWXZ2VHJKbFNIYzFXa1ktNGRMMy0yUndzckh1UzJzQy1xUzZ6eEFYQQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-22T13:47:23Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5WMWJTVFcwVmhPbHJhYjFNcW1Ldl9DMG53VE83dHJ2a3YtOWdLZjQ5Qy01MEF6YnlCV0Zka1YxTm0zNzZIanFObnZTWXZ2VHJKbFNIYzFXa1ktNGRMMy0yUndzckh1UzJzQy1xUzZ6eEFYQQ?oc=5\" target=\"_blank\">Tencent Hy-World 3 Lets Coding Agents Edit 3D Worlds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Anthropic unveils Claude Opus and Sonnet 5.6 with improved capabilities - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbFlnNW9pSGRsazZISm10SGtzX19saGU2SV84VkE2NzRUeGI0MXZxVzhLek5iMFB1QUxOXzk2Q0s1Ujd4eW12UW01X2xMemxFR3pDU1hFSDNxZWEtWHlKalFWV1VqMXBFam10emtKb2hQaWtNRVdsbTZn0gGOAUFVX3lxTE1ia0hBQ2s1eGJ5eE1IbXVkb2R1ZjFaanZOSmpFcE9LZkRBUWNQakRXQkhVNFNocGJNeUdxUXFFdVEzWUVHa09kYWxsVDUzUnF5Y3BzdUxIc0U2a2M3NWVUaDNzcmVzZGFSSHplRU9ZLVRhTG5haFFtMWZzSHFuWXc2QndxNVowMmxwTW1DbXc?oc=5",
+          "url_type": "intermediate",
+          "source": "Chosunbiz",
+          "source_url": "https://biz.chosun.com",
+          "domain": "biz.chosun.com",
+          "published_at": "2026-12-22T00:58:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbFlnNW9pSGRsazZISm10SGtzX19saGU2SV84VkE2NzRUeGI0MXZxVzhLek5iMFB1QUxOXzk2Q0s1Ujd4eW12UW01X2xMemxFR3pDU1hFSDNxZWEtWHlKalFWV1VqMXBFam10emtKb2hQaWtNRVdsbTZn0gGOAUFVX3lxTE1ia0hBQ2s1eGJ5eE1IbXVkb2R1ZjFaanZOSmpFcE9LZkRBUWNQakRXQkhVNFNocGJNeUdxUXFFdVEzWUVHa09kYWxsVDUzUnF5Y3BzdUxIc0U2a2M3NWVUaDNzcmVzZGFSSHplRU9ZLVRhTG5haFFtMWZzSHFuWXc2QndxNVowMmxwTW1DbXc?oc=5\" target=\"_blank\">Anthropic unveils Claude Opus and Sonnet 5.6 with improved capabilities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chosunbiz</font>"
+        },
+        {
+          "title": "Google Gemini Helium launched: New AI model promises 2x faster coding, 40% fewer tokens - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUVmcUhJVmxPbkV3ZS1hb2drSk5uR3dCcnBFUnZDREpjd0E2aTF3VHdDSFJNTjlSeDhjWVFaZXFjQUU1UjNYT2o4dW4tUXJnRUNaRG82M3AtakxHdHMxR1RxQlZ2ZlNZRkszaF91dDE0SDNLZnhxWFZnQ1YyMmFjSDBCcl9BNjRjMDd6Um9EcHc4QmluOXE3TXRILUlQWXBrVXVqTHdaeGd3SEtlcU05UW96UlVNR1FEZU5ycjdldXhKNkVXQmpicEdQclpmdnB5Q1VCOTdPUGRIVzdBa2M2aTdFMlZEMlMtVTFv0gHwAUFVX3lxTE5KNVIzR29wY1JGSHZYRl95bzdzODBjTm9XMFFZdzdMbnhPRHUyZmM2OGFtZktraEw4dDFWSF9IRjI0dzFBTm5vc0E3WTRBY1FLMDdqVlk4QTVMUm1mV3pseVFHdVc5eDFIQndLcEFuUjgtQWRSd2NCWVB6MlRSZENDUktXbGlBYmIwa0M0aEVQNGhxX3NEWkhtMXdlT052eXZrMm5HUXdrMi1ucTlWR1l3c3JoUDRiN0cxYmVPVHNXbWdjc0RUV2dDSW01Z2g3bGVPSFFsNUFVREltZDl1WVVwaXZneUg3eThiUUN5VlZGeQ?oc=5",
+          "url_type": "intermediate",
+          "source": "The Economic Times",
+          "source_url": "https://m.economictimes.com",
+          "domain": "m.economictimes.com",
+          "published_at": "2026-12-18T17:24:38Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUVmcUhJVmxPbkV3ZS1hb2drSk5uR3dCcnBFUnZDREpjd0E2aTF3VHdDSFJNTjlSeDhjWVFaZXFjQUU1UjNYT2o4dW4tUXJnRUNaRG82M3AtakxHdHMxR1RxQlZ2ZlNZRkszaF91dDE0SDNLZnhxWFZnQ1YyMmFjSDBCcl9BNjRjMDd6Um9EcHc4QmluOXE3TXRILUlQWXBrVXVqTHdaeGd3SEtlcU05UW96UlVNR1FEZU5ycjdldXhKNkVXQmpicEdQclpmdnB5Q1VCOTdPUGRIVzdBa2M2aTdFMlZEMlMtVTFv0gHwAUFVX3lxTE5KNVIzR29wY1JGSHZYRl95bzdzODBjTm9XMFFZdzdMbnhPRHUyZmM2OGFtZktraEw4dDFWSF9IRjI0dzFBTm5vc0E3WTRBY1FLMDdqVlk4QTVMUm1mV3pseVFHdVc5eDFIQndLcEFuUjgtQWRSd2NCWVB6MlRSZENDUktXbGlBYmIwa0M0aEVQNGhxX3NEWkhtMXdlT052eXZrMm5HUXdrMi1ucTlWR1l3c3JoUDRiN0cxYmVPVHNXbWdjc0RUV2dDSW01Z2g3bGVPSFFsNUFVREltZDl1WVVwaXZneUg3eThiUUN5VlZGeQ?oc=5\" target=\"_blank\">Google Gemini Helium launched: New AI model promises 2x faster coding, 40% fewer tokens</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economic Times</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium, Replacing Month-Old Hydrogen Model - SQ Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82NTBNRF9Ldk9MNFlqWGxGeXdTNUh1UktkeklHdW9BalBSNzRCM3ltYXVwa1NYR3Z1ZWZ0NnZfRzFQSHdVajkxUjRDQTZrWkVVMWIxTzJjdENNYnhjbEk1OWxMMjFzdw?oc=5",
+          "url_type": "intermediate",
+          "source": "SQ Magazine",
+          "source_url": "https://sqmagazine.co.uk",
+          "domain": "sqmagazine.co.uk",
+          "published_at": "2026-12-18T17:50:28Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE82NTBNRF9Ldk9MNFlqWGxGeXdTNUh1UktkeklHdW9BalBSNzRCM3ltYXVwa1NYR3Z1ZWZ0NnZfRzFQSHdVajkxUjRDQTZrWkVVMWIxTzJjdENNYnhjbEk1OWxMMjFzdw?oc=5\" target=\"_blank\">Google Launches Gemini Helium, Replacing Month-Old Hydrogen Model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SQ Magazine</font>"
+        },
+        {
+          "title": "Meta releases Muse Glimmer 1.5: Free, open-source AI model that runs offline on a gaming PC or Mac - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNblhsakFreDRXbHF6Mk5EdzdPcVVfa24yaVgtZmw4a1I5Q1hpVWhtUFBPVFY0T3o4YzBUUmJjNjJlTlNkYXZobktPLWh4NjVxcTJkRFY0NnlUODNuajB0el85YjlfN2lGZ01aSHBYTGxaQVhTc01Ga3FHbnd4UlJNOUZCTXZHUDJtZURiVzFxbVVVRUZQSlpnS1dGYnNfVnBjczVLQ0dmZTl4U2FSYWk0bEN6S2VmMlZWMDZQVHE0Unc5eTZQbjJKR0JxOVpjbWZFYXlJSjUwc0hSQ2s4Smw2cEpZazh2WllvVDhqdEZxSlVlNXJqcHNpelZDNDFnNXhUZkxGZjg1MjE0aknSAZACQVVfeXFMTzBwYVhSUVpuQ3FmUDhHV2lFRjZjYWZpeHhjZXRjRVRtVmFhLU90UGFfaFhrTkZRa29IUWZaMUhiVG9pbXhFbnhOTWhlcm5MeU81M1FmYmpUY1M2QU45cHppYzNnQ2U0cXg2U2tMY0V1OURDYUYtMFlfeE5USjFQeXRfVTlUUW04ZElDUERmZk9UT0lNSWFIOFlabU5ickUyNGxLbVh0eVpJM2lfQ0xuS2MycGJTVGZnU29BaHJQcm9oQTl6dXpBRDJNQWlfUHBEeWwxUDVTY0VYenhwWE1nR2RObFpxMHA2azZkYVVHOUFxN3ZSSnotdUMyWEpOTHlreXJrZFlHY2Mwc1RKV19RQ2w?oc=5",
+          "url_type": "intermediate",
+          "source": "The Times of India",
+          "source_url": "https://timesofindia.indiatimes.com",
+          "domain": "timesofindia.indiatimes.com",
+          "published_at": "2026-12-20T14:19:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNblhsakFreDRXbHF6Mk5EdzdPcVVfa24yaVgtZmw4a1I5Q1hpVWhtUFBPVFY0T3o4YzBUUmJjNjJlTlNkYXZobktPLWh4NjVxcTJkRFY0NnlUODNuajB0el85YjlfN2lGZ01aSHBYTGxaQVhTc01Ga3FHbnd4UlJNOUZCTXZHUDJtZURiVzFxbVVVRUZQSlpnS1dGYnNfVnBjczVLQ0dmZTl4U2FSYWk0bEN6S2VmMlZWMDZQVHE0Unc5eTZQbjJKR0JxOVpjbWZFYXlJSjUwc0hSQ2s4Smw2cEpZazh2WllvVDhqdEZxSlVlNXJqcHNpelZDNDFnNXhUZkxGZjg1MjE0aknSAZACQVVfeXFMTzBwYVhSUVpuQ3FmUDhHV2lFRjZjYWZpeHhjZXRjRVRtVmFhLU90UGFfaFhrTkZRa29IUWZaMUhiVG9pbXhFbnhOTWhlcm5MeU81M1FmYmpUY1M2QU45cHppYzNnQ2U0cXg2U2tMY0V1OURDYUYtMFlfeE5USjFQeXRfVTlUUW04ZElDUERmZk9UT0lNSWFIOFlabU5ickUyNGxLbVh0eVpJM2lfQ0xuS2MycGJTVGZnU29BaHJQcm9oQTl6dXpBRDJNQWlfUHBEeWwxUDVTY0VYenhwWE1nR2RObFpxMHA2azZkYVVHOUFxN3ZSSnotdUMyWEpOTHlreXJrZFlHY2Mwc1RKV19RQ2w?oc=5\" target=\"_blank\">Meta releases Muse Glimmer 1.5: Free, open-source AI model that runs offline on a gaming PC or Mac</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>"
+        },
+        {
+          "title": "Commontraces Opens CC0 Pool of Real Coding-Agent Traces - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hGZjctaS0tR1RyQndacUFuWnMta2xSUF9Ha3Q4SU9UMHNTTENacVFBTThOZzVWMkZyNGtzNVUyTEZsazJiRnVxRGdZWGo2Q3p1X2tzemFoTnB0RUZNRFA5TExNNGJMQlNBMHc2MW9Dd05WY2dFMko5ajZZc1pWZzdTZw?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-21T23:53:30Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQM0hGZjctaS0tR1RyQndacUFuWnMta2xSUF9Ha3Q4SU9UMHNTTENacVFBTThOZzVWMkZyNGtzNVUyTEZsazJiRnVxRGdZWGo2Q3p1X2tzemFoTnB0RUZNRFA5TExNNGJMQlNBMHc2MW9Dd05WY2dFMko5ajZZc1pWZzdTZw?oc=5\" target=\"_blank\">Commontraces Opens CC0 Pool of Real Coding-Agent Traces</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Perplexity for Engineering coding agent switches models mid-task - Techzine Global",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0VROVhvbFNqM1hOaUFkQTB2OWcyWlZHR0RFS1dJYzZtN0dNTzh0dm5wYldyTV9ZMHVOVWgwa0VqbEs2N1RkSktYQldwUHMwR1hnMXVRcm5NSlZaYll5MGloNklLTDNveEJXdElDVF9tMnM2TkN0WlYxeW1oN19WeUg3aVpGLWdCUVRQUnhKejBTQl9SYlFWdXJtR0VVeFlCZ2R3T2VLOHBNeUFZRXc?oc=5",
+          "url_type": "intermediate",
+          "source": "Techzine Global",
+          "source_url": "https://www.techzine.com",
+          "domain": "techzine.com",
+          "published_at": "2026-12-18T17:02:15Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0VROVhvbFNqM1hOaUFkQTB2OWcyWlZHR0RFS1dJYzZtN0dNTzh0dm5wYldyTV9ZMHVOVWgwa0VqbEs2N1RkSktYQldwUHMwR1hnMXVRcm5NSlZaYll5MGloNklLTDNveEJXdElDVF9tMnM2TkN0WlYxeW1oN19WeUg3aVpGLWdCUVRQUnhKejBTQl9SYlFWdXJtR0VVeFlCZ2R3T2VLOHBNeUFZRXc?oc=5\" target=\"_blank\">Perplexity for Engineering coding agent switches models mid-task</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Techzine Global</font>"
+        },
+        {
+          "title": "From Agents to New Factories: Global Tech Giants Accelerate the Restructuring of Organizational Forms - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45eG43UVBPTkFOam5MUEdUOWh0MnpZX2xpdmpxWld2Nld5VnJVS3FONFhkanNqZVZDVU5pU2lZQmJkLTdNR1plajlWQWU2VVFWZkF2Sm9VZ05ya1M1UHdjTmF1Wk5nRDhCWWx0OWl6cUVJVnpvRFE?oc=5",
+          "url_type": "intermediate",
+          "source": "BigGo Finance",
+          "source_url": "https://finance.biggo.com",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-12-24T10:05:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE45eG43UVBPTkFOam5MUEdUOWh0MnpZX2xpdmpxWld2Nld5VnJVS3FONFhkanNqZVZDVU5pU2lZQmJkLTdNR1plajlWQWU2VVFWZkF2Sm9VZ05ya1M1UHdjTmF1Wk5nRDhCWWx0OWl6cUVJVnpvRFE?oc=5\" target=\"_blank\">From Agents to New Factories: Global Tech Giants Accelerate the Restructuring of Organizational Forms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>"
+        },
+        {
+          "title": "The 2026 Ultimate Guide to AI Coding - ecommercenews.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMRk8wdGFQLTducGpUTUNXVU5BSUtSVEliTWlDUFlrQVBxWWppRWZFRjFvRFdydXFUZUVaUXhqUXZlcmdWdl9Yd1R4alduMkxkeHY1MA?oc=5",
+          "url_type": "intermediate",
+          "source": "ecommercenews.com.au",
+          "source_url": "https://ecommercenews.com.au",
+          "domain": "ecommercenews.com.au",
+          "published_at": "2026-12-19T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMRk8wdGFQLTducGpUTUNXVU5BSUtSVEliTWlDUFlrQVBxWWppRWZFRjFvRFdydXFUZUVaUXhqUXZlcmdWdl9Yd1R4alduMkxkeHY1MA?oc=5\" target=\"_blank\">The 2026 Ultimate Guide to AI Coding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecommercenews.com.au</font>"
+        },
+        {
+          "title": "Hugging Face Launches Local LLM Leaderboard Preview - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-23T09:10:39Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2lCaEhhWnVQZjJHM1lHN1JQMDF5WS1nbEt4a0FCSHlWZ1R3bV81Rl9lTlJKVnpPeDNMZ2FiVXozMVVsR2hmSC1SY3FmTGtIaER1d0JQR2M5dkk3bVVxZVdqZXVZUV9iUlZNMHZvRHpRMlc5VVFpS0h3YlZQUElKMW9n?oc=5\" target=\"_blank\">Hugging Face Launches Local LLM Leaderboard Preview</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "AutoCV-Bench Authors Report Agents Match Human CV References - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yR0dkMGFuUHZnV1BGX0dMSjRIdk5CTldlSlh6eXRHdW5mR29CMVRocUJWTXhlMDZUdVM4NEJuOHd1R0FyWV92SGpGY29uWF9UU1BVMmQ1NkhmUkVnODljMHFTNGRGTTFBbm42UEZ3M0h4anFUdTVLeWh3?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-18T08:51:25Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9yR0dkMGFuUHZnV1BGX0dMSjRIdk5CTldlSlh6eXRHdW5mR29CMVRocUJWTXhlMDZUdVM4NEJuOHd1R0FyWV92SGpGY29uWF9UU1BVMmQ1NkhmUkVnODljMHFTNGRGTTFBbm42UEZ3M0h4anFUdTVLeWh3?oc=5\" target=\"_blank\">AutoCV-Bench Authors Report Agents Match Human CV References</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Proton Lumo AI Review: Models, Privacy and Price (2026) - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yYnJOOVFQaVVHNGt4ejZIcEh6Y3lUMFFObndhaTBQVUFFZXJNUTEzSnl3WDFxLWt4ODdJcFc4bEVEMHJuSzdlWDlqRQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Fello AI",
+          "source_url": "https://felloai.com",
+          "domain": "felloai.com",
+          "published_at": "2026-12-19T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yYnJOOVFQaVVHNGt4ejZIcEh6Y3lUMFFObndhaTBQVUFFZXJNUTEzSnl3WDFxLWt4ODdJcFc4bEVEMHJuSzdlWDlqRQ?oc=5\" target=\"_blank\">Proton Lumo AI Review: Models, Privacy and Price (2026)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium, A Faster Low-cost Coding AI Model - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFFwRVFLcXExSHpjNFZKazYxOXpsa21XOW1UYTZ5WFVPNUFyV1BpWFpSczZhQUZVUjZ0NUdFVllobmxRYmZQX2JXdzd4SU9zaXF4ZDVLX3NqelV5V0lzaGFLWjVsQUVyclNaNUxuMUZ2UXpobk5JNjZSZnNvb2NoQWZuMUJQWDZtVng3RGZ3R1VSS1pfZThz?oc=5",
+          "url_type": "intermediate",
+          "source": "Dataconomy",
+          "source_url": "https://dataconomy.com",
+          "domain": "dataconomy.com",
+          "published_at": "2026-12-21T13:33:59Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFFwRVFLcXExSHpjNFZKazYxOXpsa21XOW1UYTZ5WFVPNUFyV1BpWFpSczZhQUZVUjZ0NUdFVllobmxRYmZQX2JXdzd4SU9zaXF4ZDVLX3NqelV5V0lzaGFLWjVsQUVyclNaNUxuMUZ2UXpobk5JNjZSZnNvb2NoQWZuMUJQWDZtVng3RGZ3R1VSS1pfZThz?oc=5\" target=\"_blank\">Google Launches Gemini Helium, A Faster Low-cost Coding AI Model</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dataconomy</font>"
+        },
+        {
+          "title": "NVIDIA Nemotron 3 Ultra 550B: Specs, Benchmarks and Price - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zck5GR1pkY3FuRXhfLWZCUDV2bmdlUksxWGFiQi1aX2kyQVUxd05aUmoyUG90NnBXbU9lUWpfUl9rS3JhdFdEMlY2ck9KOVpYdVN0SndWNA?oc=5",
+          "url_type": "intermediate",
+          "source": "Fello AI",
+          "source_url": "https://felloai.com",
+          "domain": "felloai.com",
+          "published_at": "2026-12-19T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zck5GR1pkY3FuRXhfLWZCUDV2bmdlUksxWGFiQi1aX2kyQVUxd05aUmoyUG90NnBXbU9lUWpfUl9rS3JhdFdEMlY2ck9KOVpYdVN0SndWNA?oc=5\" target=\"_blank\">NVIDIA Nemotron 3 Ultra 550B: Specs, Benchmarks and Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>"
+        },
+        {
+          "title": "Apple Develops Next-Gen Siri Agent That Runs Inside the iPhone, Moves to Secure On-Device AI Talent - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJMTEtX0xWeHI2aE9keFYtZ2R5LVZ0czI3ZnRrdVJFT09fWlItWlhTeG1YSnRSVEo3emxfaTQwSEd6blJuaUUwNlJ4c2JSNXVkV3ZaY2lZbTdVUWtDQjF4TWphcmpJeTVlbUxQQXd3elVDSFN6dHc?oc=5",
+          "url_type": "intermediate",
+          "source": "BigGo Finance",
+          "source_url": "https://finance.biggo.com",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-12-20T04:35:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBJMTEtX0xWeHI2aE9keFYtZ2R5LVZ0czI3ZnRrdVJFT09fWlItWlhTeG1YSnRSVEo3emxfaTQwSEd6blJuaUUwNlJ4c2JSNXVkV3ZaY2lZbTdVUWtDQjF4TWphcmpJeTVlbUxQQXd3elVDSFN6dHc?oc=5\" target=\"_blank\">Apple Develops Next-Gen Siri Agent That Runs Inside the iPhone, Moves to Secure On-Device AI Talent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>"
+        },
+        {
+          "title": "Gemini Helium vs Gemini Hydrogen: Is the Upgrade Worth It? - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BSGwxVnZHeUxlbU8yZzdFcWJhRE5Lak8tYWl4UmdZbGJpLXJpZUdFUnBoOW9FNVdGZnpVZU1oZ2ZOU2hacE9rcnZ4bW4yQ3NtZk9vYXNVanJBV1hhdXdseUZ6TW9obUZYbmc?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-21T11:01:21Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9BSGwxVnZHeUxlbU8yZzdFcWJhRE5Lak8tYWl4UmdZbGJpLXJpZUdFUnBoOW9FNVdGZnpVZU1oZ2ZOU2hacE9rcnZ4bW4yQ3NtZk9vYXNVanJBV1hhdXdseUZ6TW9obUZYbmc?oc=5\" target=\"_blank\">Gemini Helium vs Gemini Hydrogen: Is the Upgrade Worth It?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Independent evaluators find Anthropic internal controls cannot reliably prevent rogue AI agents - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQck1jNml0OE81U3lnVGtpUG5GTnpVN0haYzBJY3k4YzZod0dPN3JyaUdCblVUTWg1Rnp3SGQ5WGN4LXZmQjBaSWtuXy1zbnlIX2s2eHY4aFBvcjFETUx1MXdpRW52VGFzVHVYQ3NGV1NxV3p0WmVJb3o4QVVyRV9WMnBCaVhxRTNITEtrdVBmMmNDMDdlUi1HVkdQVXBiQml1cWpnWFZ1OF9IQjg1SnVwUWtxdnBLdnpOcnpMQkRLUU94bkIzVG53Z3hhSnhDS3NlY3VOSWhnVHlBSFFWT3JrVWFwRXZIb1dKZHoyTklEekRoa0ZCZzhjb19sd2VIMWF1cldJ0gHTAUFVX3lxTFBxOFNJbTEyZTFwcWo1U2wxcEhiUHZOOGNYRGt3bFYzd1JNdEVqcTJOV29CZzEycXdnQUU2SFZ3WjRHbGV3Y2RrTTFrZkdNQ3kzM19kSGp4RThYVENfNUZVUkd4THJ0RG5heGh0VHlMR1d2RERLcHh5ZmJwWmRHUFU3alJZRXFmSkZZMDdPRHhqMW02NkhuSG9qUmg0czktUTVtREJaeVhVWjNoOW5wSFM5dEs2c0ZZNFlRWjlsZVhOZHRxZVhuUWp5TDhXYUhyOGdHMTA?oc=5",
+          "url_type": "intermediate",
+          "source": "TechGig",
+          "source_url": "https://techgig.com",
+          "domain": "techgig.com",
+          "published_at": "2026-12-24T01:36:06Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQck1jNml0OE81U3lnVGtpUG5GTnpVN0haYzBJY3k4YzZod0dPN3JyaUdCblVUTWg1Rnp3SGQ5WGN4LXZmQjBaSWtuXy1zbnlIX2s2eHY4aFBvcjFETUx1MXdpRW52VGFzVHVYQ3NGV1NxV3p0WmVJb3o4QVVyRV9WMnBCaVhxRTNITEtrdVBmMmNDMDdlUi1HVkdQVXBiQml1cWpnWFZ1OF9IQjg1SnVwUWtxdnBLdnpOcnpMQkRLUU94bkIzVG53Z3hhSnhDS3NlY3VOSWhnVHlBSFFWT3JrVWFwRXZIb1dKZHoyTklEekRoa0ZCZzhjb19sd2VIMWF1cldJ0gHTAUFVX3lxTFBxOFNJbTEyZTFwcWo1U2wxcEhiUHZOOGNYRGt3bFYzd1JNdEVqcTJOV29CZzEycXdnQUU2SFZ3WjRHbGV3Y2RrTTFrZkdNQ3kzM19kSGp4RThYVENfNUZVUkd4THJ0RG5heGh0VHlMR1d2RERLcHh5ZmJwWmRHUFU3alJZRXFmSkZZMDdPRHhqMW02NkhuSG9qUmg0czktUTVtREJaeVhVWjNoOW5wSFM5dEs2c0ZZNFlRWjlsZVhOZHRxZVhuUWp5TDhXYUhyOGdHMTA?oc=5\" target=\"_blank\">Independent evaluators find Anthropic internal controls cannot reliably prevent rogue AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechGig</font>"
+        },
+        {
+          "title": "Mistral Discovery Launches as Open AI Science Research Team - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFJET216R0xpTTg4bHJJNlhOUVNBbHp5T25EaTZYTWltOU1kQmZ5Z1RZUWZBTlJaNUh5QTVrYjU0Z290Q1VJLXFzcmhKRm1lNmU5cE1nbWpaemhWWHpyRjFWbTlxTXVDalF6WEdJQlRIMEIyU1plLVhRZ2ZZSXRSeEpzNDFOWHRY?oc=5",
+          "url_type": "intermediate",
+          "source": "Emergent",
+          "source_url": "https://emergent.sh",
+          "domain": "emergent.sh",
+          "published_at": "2026-12-22T18:22:29Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFJET216R0xpTTg4bHJJNlhOUVNBbHp5T25EaTZYTWltOU1kQmZ5Z1RZUWZBTlJaNUh5QTVrYjU0Z290Q1VJLXFzcmhKRm1lNmU5cE1nbWpaemhWWHpyRjFWbTlxTXVDalF6WEdJQlRIMEIyU1plLVhRZ2ZZSXRSeEpzNDFOWHRY?oc=5\" target=\"_blank\">Mistral Discovery Launches as Open AI Science Research Team</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Emergent</font>"
+        },
+        {
+          "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Models - Daily Voice Of Asia",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN0pJVUxOZ1JnMWk5WGkxVXg1SzE5MnJXRnhiZ0V4c3pNRjRTMGw4clpBTEVzQ21sSUF1dFVYbzV1MU1fY2t0QWdKYWUyZWpBTEhHbVF1bF90TEdxNGRoRXJHekxuMVcwS2FJVjdCcjZ1VUQtQ0VaU09GOHZsLU1OeHpxX2daWXNySkJv?oc=5",
+          "url_type": "intermediate",
+          "source": "Daily Voice Of Asia",
+          "source_url": "https://www.dailyvoa.com",
+          "domain": "dailyvoa.com",
+          "published_at": "2026-12-22T06:24:39Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN0pJVUxOZ1JnMWk5WGkxVXg1SzE5MnJXRnhiZ0V4c3pNRjRTMGw4clpBTEVzQ21sSUF1dFVYbzV1MU1fY2t0QWdKYWUyZWpBTEhHbVF1bF90TEdxNGRoRXJHekxuMVcwS2FJVjdCcjZ1VUQtQ0VaU09GOHZsLU1OeHpxX2daWXNySkJv?oc=5\" target=\"_blank\">Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Voice Of Asia</font>"
+        },
+        {
+          "title": "Devin for iPhone and iPad: AI Coding on the Go - KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXhqdEVRQUVqWXhDOW9XMDZ1RE1rY0hJX296ZjRidWF3Rzh5Vmg1QWppQW52bFdiMGVLVE1HbFFHTkJJbGh0S21KV2M3Nll4VlFmUWNydHpldWUyUGp6bTlBc3laQUVGSDVjQTdYWUxYUzJxZ2pRamZDbUJvWXdZdFBvMllsRjNHMkdQYkpXR0xocmM0TGlJS0pXd3BELWRwMGU1TmlVZ1c3TnJxVThtZ0NfQTZoTDBudkxaVklR?oc=5",
+          "url_type": "intermediate",
+          "source": "KarloBag.eu",
+          "source_url": "https://karlobag.eu",
+          "domain": "karlobag.eu",
+          "published_at": "2026-12-22T18:14:44Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTXhqdEVRQUVqWXhDOW9XMDZ1RE1rY0hJX296ZjRidWF3Rzh5Vmg1QWppQW52bFdiMGVLVE1HbFFHTkJJbGh0S21KV2M3Nll4VlFmUWNydHpldWUyUGp6bTlBc3laQUVGSDVjQTdYWUxYUzJxZ2pRamZDbUJvWXdZdFBvMllsRjNHMkdQYkpXR0xocmM0TGlJS0pXd3BELWRwMGU1TmlVZ1c3TnJxVThtZ0NfQTZoTDBudkxaVklR?oc=5\" target=\"_blank\">Devin for iPhone and iPad: AI Coding on the Go</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KarloBag.eu</font>"
+        },
+        {
+          "title": "Pi Roam: Earendil's open-source platform for AI agents - KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnZJSC1uNUJvWk5ZNk5QNURQTVRXdEhXN2drQnI5U2F2X2wtX2FmaVpoT1hsY0wyemdkV0pTOE9mS3oycFdicC00QVFSbkI1QWF1YzlTRm9TaDdTRG1ULTZRT2VmdmZ2MjdZU0V5TDhtMmlOOVdIc3htY3N0aU5fc195NGh5a0VpYjdPQVp1TTBpSVpUZUxITm0wZjY5a2ptZ2RoblBYQXFjejdQSEdzWmxHYmw1bFRsM3JnRU9n?oc=5",
+          "url_type": "intermediate",
+          "source": "KarloBag.eu",
+          "source_url": "https://karlobag.eu",
+          "domain": "karlobag.eu",
+          "published_at": "2026-12-21T18:08:17Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnZJSC1uNUJvWk5ZNk5QNURQTVRXdEhXN2drQnI5U2F2X2wtX2FmaVpoT1hsY0wyemdkV0pTOE9mS3oycFdicC00QVFSbkI1QWF1YzlTRm9TaDdTRG1ULTZRT2VmdmZ2MjdZU0V5TDhtMmlOOVdIc3htY3N0aU5fc195NGh5a0VpYjdPQVp1TTBpSVpUZUxITm0wZjY5a2ptZ2RoblBYQXFjejdQSEdzWmxHYmw1bFRsM3JnRU9n?oc=5\" target=\"_blank\">Pi Roam: Earendil's open-source platform for AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KarloBag.eu</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium to Cut AI Coding Costs - Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44Y2ZhV05nNTZ0bGlTcG4yQ2p1cUNLOTFtc0pmNE1LendkWGZwaHRHdk55WTV2aUJPTXQzNjktSi1FbXdIYWJoejhkakpaVzRpWXA4VEx6NGRrSDBkUjZyMWhuXzZfUzMy?oc=5",
+          "url_type": "intermediate",
+          "source": "Peradaban.id",
+          "source_url": "https://peradaban.id",
+          "domain": "peradaban.id",
+          "published_at": "2026-12-18T16:28:35Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE44Y2ZhV05nNTZ0bGlTcG4yQ2p1cUNLOTFtc0pmNE1LendkWGZwaHRHdk55WTV2aUJPTXQzNjktSi1FbXdIYWJoejhkakpaVzRpWXA4VEx6NGRrSDBkUjZyMWhuXzZfUzMy?oc=5\" target=\"_blank\">Google Launches Gemini Helium to Cut AI Coding Costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Peradaban.id</font>"
+        },
+        {
+          "title": "Google launches Gemini Helium, a faster, leaner AI model to replace month-old Hydrogen - Social News XYZ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDMwOGNzOEFWLVdrRlo0aU1FZkhWSXhJRWtEc2VMOVhUX0NCQnh5cWdQVF9HaUhPd3h6MVZNSGdJQTBPZ3U4Ylo2WFFJNUY3Ri1TUTVJZ2dPaEpENVRId0FFcnVaU0k2T3luNlZwZkRTNzJFT0s2d2pBZ25lbmZNekVxY1daby1sRHEzQmNiakRpU1p2aldfb2Z3ajBYVldiQmVwaWdBZFpVYmY1bmFWYXFpY2ZETXZiOXF1bV83WlXSAcABQVVfeXFMUEQzMDhjczhBVi1Xa0ZaNGlNRWZIVkl4SUVrRHNlTDlYVF9DQkJ4eXFnUFRfR2lIT3d4ejFWTUhnSUEwT2d1OGJaNlhRSTVGN0YtU1E1SWdnT2hKRDVUSHdBRXJ1WlNJNk95bjZWcGZEUzcyRU9LNndqQWduZW5mTXpFcWNXWm8tbERxM0JjYmpEaVNadmpXX29md2owWFZXYkJlcGlnQWRaVWJmNW5hVmFxaWNmRE12YjlxdW1fN1pV?oc=5",
+          "url_type": "intermediate",
+          "source": "Social News XYZ",
+          "source_url": "https://www.socialnews.xyz",
+          "domain": "socialnews.xyz",
+          "published_at": "2026-12-18T19:36:57Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDMwOGNzOEFWLVdrRlo0aU1FZkhWSXhJRWtEc2VMOVhUX0NCQnh5cWdQVF9HaUhPd3h6MVZNSGdJQTBPZ3U4Ylo2WFFJNUY3Ri1TUTVJZ2dPaEpENVRId0FFcnVaU0k2T3luNlZwZkRTNzJFT0s2d2pBZ25lbmZNekVxY1daby1sRHEzQmNiakRpU1p2aldfb2Z3ajBYVldiQmVwaWdBZFpVYmY1bmFWYXFpY2ZETXZiOXF1bV83WlXSAcABQVVfeXFMUEQzMDhjczhBVi1Xa0ZaNGlNRWZIVkl4SUVrRHNlTDlYVF9DQkJ4eXFnUFRfR2lIT3d4ejFWTUhnSUEwT2d1OGJaNlhRSTVGN0YtU1E1SWdnT2hKRDVUSHdBRXJ1WlNJNk95bjZWcGZEUzcyRU9LNndqQWduZW5mTXpFcWNXWm8tbERxM0JjYmpEaVNadmpXX29md2owWFZXYkJlcGlnQWRaVWJmNW5hVmFxaWNmRE12YjlxdW1fN1pV?oc=5\" target=\"_blank\">Google launches Gemini Helium, a faster, leaner AI model to replace month-old Hydrogen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Social News XYZ</font>"
+        },
+        {
+          "title": "Cognition Brings AI Coding Agent Devin to iPhone and iPad - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2o4azQ4eklzZzBxTUJYb2UxaTJlcXhOeE16M2hwZ1piZUpsdk5fWnphNG9EbWtxRlMyOTd0eUd4VW5yOHVzcU01Z2dBTnp5U3phQ2pnRGVYbk1IVDVCX1RfZE9pdnItVTlyWjNtRURvSVIyOGowR2dieFlSMFNmaVdOV0d4VFFjUWd4UGloZ3pRcnFYaUJKeHBKS3FleVNnS3NuYXNPS29XbmdGSTFscjl3YlgwWHJuc2R0WXMxMXZmLVZGYl9zdkxSSjh1bVFKYzdmTg?oc=5",
+          "url_type": "intermediate",
+          "source": "UrduPoint",
+          "source_url": "https://www.urdupoint.com",
+          "domain": "urdupoint.com",
+          "published_at": "2026-12-23T11:50:02Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2o4azQ4eklzZzBxTUJYb2UxaTJlcXhOeE16M2hwZ1piZUpsdk5fWnphNG9EbWtxRlMyOTd0eUd4VW5yOHVzcU01Z2dBTnp5U3phQ2pnRGVYbk1IVDVCX1RfZE9pdnItVTlyWjNtRURvSVIyOGowR2dieFlSMFNmaVdOV0d4VFFjUWd4UGloZ3pRcnFYaUJKeHBKS3FleVNnS3NuYXNPS29XbmdGSTFscjl3YlgwWHJuc2R0WXMxMXZmLVZGYl9zdkxSSjh1bVFKYzdmTg?oc=5\" target=\"_blank\">Cognition Brings AI Coding Agent Devin to iPhone and iPad</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UrduPoint</font>"
+        },
+        {
+          "title": "Google Reveals How It Got Gemini Back To The Frontier In New Blog Post - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVNweDV0VjNBZ0lnWTNWZ2VjNEVnLXZPTjlyM0Y3SE9NeEFQZDU2aHhSOW1SeTg5LURiYW5qNVBOTE4wcFItR2RGN2VJTEI0VVpjN3doNkdMd1p2dVVYNFExcURUV3dGUUpHcHJsYzJQQzhhdlltbTlOMlpoQjludkNsa1hyZXloOElBQTVzWC13T3dOdWNFMzRwLWJSZw?oc=5",
+          "url_type": "intermediate",
+          "source": "OfficeChai",
+          "source_url": "https://officechai.com",
+          "domain": "officechai.com",
+          "published_at": "2026-12-23T18:08:44Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNeVNweDV0VjNBZ0lnWTNWZ2VjNEVnLXZPTjlyM0Y3SE9NeEFQZDU2aHhSOW1SeTg5LURiYW5qNVBOTE4wcFItR2RGN2VJTEI0VVpjN3doNkdMd1p2dVVYNFExcURUV3dGUUpHcHJsYzJQQzhhdlltbTlOMlpoQjludkNsa1hyZXloOElBQTVzWC13T3dOdWNFMzRwLWJSZw?oc=5\" target=\"_blank\">Google Reveals How It Got Gemini Back To The Frontier In New Blog Post</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OfficeChai</font>"
+        },
+        {
+          "title": "Meta Releases Muse Glimmer 1.5, an Open-Weights AI Model That Runs Locally - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVlVTMDR0VmFab2RkREIyckpzQ3Z2S2Q1VW9fdi05WEJCbER4R08wUnZtY2djMThMNFVfSkhqWG5SOUQtcnplWFVjMTNWcWN3V09pQk9TTXNibVdFcW8yU3lzcThNaEJQeHlka29uUG9IajBQcnhlWEZpQm51QlZCdWg5SW5tQTVxWGxhV0k4UldkaUxRQkNyYjNyeWFRQUxNMzd2YU1GMVdEVGgwRDZSck9xU2kxWUlQSXE5VWdkbUpfRENVeXNlcGt0ZzloS1NfYUZuSmNCMnJCWC0xS2VhZDBpcnAtYXox?oc=5",
+          "url_type": "intermediate",
+          "source": "UrduPoint",
+          "source_url": "https://www.urdupoint.com",
+          "domain": "urdupoint.com",
+          "published_at": "2026-12-19T13:50:02Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVlVTMDR0VmFab2RkREIyckpzQ3Z2S2Q1VW9fdi05WEJCbER4R08wUnZtY2djMThMNFVfSkhqWG5SOUQtcnplWFVjMTNWcWN3V09pQk9TTXNibVdFcW8yU3lzcThNaEJQeHlka29uUG9IajBQcnhlWEZpQm51QlZCdWg5SW5tQTVxWGxhV0k4UldkaUxRQkNyYjNyeWFRQUxNMzd2YU1GMVdEVGgwRDZSck9xU2kxWUlQSXE5VWdkbUpfRENVeXNlcGt0ZzloS1NfYUZuSmNCMnJCWC0xS2VhZDBpcnAtYXox?oc=5\" target=\"_blank\">Meta Releases Muse Glimmer 1.5, an Open-Weights AI Model That Runs Locally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UrduPoint</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium to Replace Gemini Hydrogen - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVMxTXlrbXFZeW4ySnBBaUtqMTBNMExiTXhIN3A3LXlhZXpJNk5FLU94M1dMU1ZsWVZ6ekVjTlRwMWZ4ZUlTU1AwaUhDZXkzRS1icUlDbElGZXRrTlVXWEVxZmtzd1FaQXR2SkVfTnZRTXpHTzQ3d0xLVjVHVEJVR205RmYwSm5QTWh1YWkwbHNrc2t4eU00X1VzODJYM0hQdkxMQnpfaEc5aWt6bDJubDJiU1luTGpPUjVwRy1HY002SkpfTWY2YkdWTnpZNXJBeHRz?oc=5",
+          "url_type": "intermediate",
+          "source": "UrduPoint",
+          "source_url": "https://www.urdupoint.com",
+          "domain": "urdupoint.com",
+          "published_at": "2026-12-19T05:50:01Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVMxTXlrbXFZeW4ySnBBaUtqMTBNMExiTXhIN3A3LXlhZXpJNk5FLU94M1dMU1ZsWVZ6ekVjTlRwMWZ4ZUlTU1AwaUhDZXkzRS1icUlDbElGZXRrTlVXWEVxZmtzd1FaQXR2SkVfTnZRTXpHTzQ3d0xLVjVHVEJVR205RmYwSm5QTWh1YWkwbHNrc2t4eU00X1VzODJYM0hQdkxMQnpfaEc5aWt6bDJubDJiU1luTGpPUjVwRy1HY002SkpfTWY2YkdWTnpZNXJBeHRz?oc=5\" target=\"_blank\">Google Launches Gemini Helium to Replace Gemini Hydrogen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UrduPoint</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium With Faster Coding, Lower Costs and Stronger Security - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ydnd5ZHJNcWFNT3M5YXRSRlVXVHBab0M0bW5uSmdQRTN0aHN2UkdOSXZNaWkxbXhDbDR3U1JfdDBIbmdJaW5fMThYakYwd0lDZExYY1BPVlRhR3VZTExISGp1M3hSUQ?oc=5",
+          "url_type": "intermediate",
+          "source": "The 420.in",
+          "source_url": "https://the420.in",
+          "domain": "the420.in",
+          "published_at": "2026-12-20T13:30:34Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ydnd5ZHJNcWFNT3M5YXRSRlVXVHBab0M0bW5uSmdQRTN0aHN2UkdOSXZNaWkxbXhDbDR3U1JfdDBIbmdJaW5fMThYakYwd0lDZExYY1BPVlRhR3VZTExISGp1M3hSUQ?oc=5\" target=\"_blank\">Google Launches Gemini Helium With Faster Coding, Lower Costs and Stronger Security</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The 420.in</font>"
+        },
+        {
+          "title": "Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price - آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWExpWFNWOG9GLWJyc1hzNnFiX3hpNGU3OGhLbDI4djlHaWdjYTNESF9tV0c0YllGbFJ0ajdRbXdtTkFwVU5aNEJNZ3FwMU5KWUFTZnRSUXp6d1pGTXlELVlBTzk2ZElFNjJuUVZKZWtPYk04RnVlZnFZR1lnUlg0aUFaNVZYbzJSUzU1ZkpTaGhRVzRJNXhJeVFDb1pkNVlmSE1DNVJvOGlRYmthd0U0eHlyYlNxQ1pBNg?oc=5",
+          "url_type": "intermediate",
+          "source": "آي-فون إسلام",
+          "source_url": "https://iphoneislam.com",
+          "domain": "iphoneislam.com",
+          "published_at": "2026-12-22T17:36:51Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWExpWFNWOG9GLWJyc1hzNnFiX3hpNGU3OGhLbDI4djlHaWdjYTNESF9tV0c0YllGbFJ0ajdRbXdtTkFwVU5aNEJNZ3FwMU5KWUFTZnRSUXp6d1pGTXlELVlBTzk2ZElFNjJuUVZKZWtPYk04RnVlZnFZR1lnUlg0aUFaNVZYbzJSUzU1ZkpTaGhRVzRJNXhJeVFDb1pkNVlmSE1DNVJvOGlRYmthd0U0eHlyYlNxQ1pBNg?oc=5\" target=\"_blank\">Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">آي-فون إسلام</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium: Pricing & Benchmarks - PaidFreeDroid",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUpjMEZkblVLUks0VnJEdUxwU3NlOE5XcDFGX3lxNXMybFdpeGZiM00wSzVfNlBlcExFWTdRWnRubC0wYUFtbFNXeDhubzdkTEpnU0V0UFRxNEcxdkQxUzhGdHRsNUR2Umh0WlcwdjAtTFFGNmN6S0hNbFlBWWZ1OHp5alVPd2lfeXloSllKTEt1ZTZ3SS1TeFM0XzVXaU03RTJ0Sm1qejVxakhKd1BIcnBYVE0xQ0VwSE4tdzlB?oc=5",
+          "url_type": "intermediate",
+          "source": "PaidFreeDroid",
+          "source_url": "https://paidfreedroid.com",
+          "domain": "paidfreedroid.com",
+          "published_at": "2026-12-18T17:07:22Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUpjMEZkblVLUks0VnJEdUxwU3NlOE5XcDFGX3lxNXMybFdpeGZiM00wSzVfNlBlcExFWTdRWnRubC0wYUFtbFNXeDhubzdkTEpnU0V0UFRxNEcxdkQxUzhGdHRsNUR2Umh0WlcwdjAtTFFGNmN6S0hNbFlBWWZ1OHp5alVPd2lfeXloSllKTEt1ZTZ3SS1TeFM0XzVXaU03RTJ0Sm1qejVxakhKd1BIcnBYVE0xQ0VwSE4tdzlB?oc=5\" target=\"_blank\">Google Launches Gemini Helium: Pricing & Benchmarks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PaidFreeDroid</font>"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 for long-running agentic coding at the same $4/$20 price - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGoyei1VSnNvREZfendiSHdLMDlhbmxFSDN2VmU3b2NGMWxaZVlkN2RCRW0wZnFUd2tNblBGSmNHb0VGRnZNdWJLTzJSeENBcldFbTJJWGlkamhILUVOOFRic1NvSm5Vb0trZUFCWlhzRUVvWWhfdUZEcHM3Qjc2MUN6ZC04NUgzeDZTY2U4VTMwTXRiYm9GcDdzaw?oc=5",
+          "url_type": "intermediate",
+          "source": "OpenTools",
+          "source_url": "https://opentools.ai",
+          "domain": "opentools.ai",
+          "published_at": "2026-12-22T12:14:40Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGoyei1VSnNvREZfendiSHdLMDlhbmxFSDN2VmU3b2NGMWxaZVlkN2RCRW0wZnFUd2tNblBGSmNHb0VGRnZNdWJLTzJSeENBcldFbTJJWGlkamhILUVOOFRic1NvSm5Vb0trZUFCWlhzRUVvWWhfdUZEcHM3Qjc2MUN6ZC04NUgzeDZTY2U4VTMwTXRiYm9GcDdzaw?oc=5\" target=\"_blank\">Anthropic launches Claude Opus 5.6 for long-running agentic coding at the same $4/$20 price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OpenTools</font>"
+        },
+        {
+          "title": "Anthropic Launches Claude 5.6 Models With Strict New Limits on AI Research - Trak.in",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGphX093cFRxZVFxVDJHSDJycnRuYmhKZmJmbjhxVjNnZFVDcjJTS1lfeUc5WlB6UkU4SjN2UHc1eTdmTkxRZWRaekVZV1dXTFJySXNZYVF5dnF4TUtrVEZYeG5SU1J5X0s5djZvdnhLOVJWdlFmTThvbnNnd2pvM2lpbw?oc=5",
+          "url_type": "intermediate",
+          "source": "Trak.in",
+          "source_url": "https://trak.in",
+          "domain": "trak.in",
+          "published_at": "2026-12-24T08:53:05Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGphX093cFRxZVFxVDJHSDJycnRuYmhKZmJmbjhxVjNnZFVDcjJTS1lfeUc5WlB6UkU4SjN2UHc1eTdmTkxRZWRaekVZV1dXTFJySXNZYVF5dnF4TUtrVEZYeG5SU1J5X0s5djZvdnhLOVJWdlFmTThvbnNnd2pvM2lpbw?oc=5\" target=\"_blank\">Anthropic Launches Claude 5.6 Models With Strict New Limits on AI Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Trak.in</font>"
+        },
+        {
+          "title": "Google Launches Gemini Helium With Faster and Cheaper AI - 247news.com.pk",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlMlRNdW56RUZfcktzN2JrUDlWdC1sOXRXTkNsQm1obmh4ZWZxTDV1aUtjR3diWXlaSVAzbzcweHo5OHRybUE?oc=5",
+          "url_type": "intermediate",
+          "source": "247news.com.pk",
+          "source_url": "https://247news.com.pk",
+          "domain": "247news.com.pk",
+          "published_at": "2026-12-19T06:43:18Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFBlMlRNdW56RUZfcktzN2JrUDlWdC1sOXRXTkNsQm1obmh4ZWZxTDV1aUtjR3diWXlaSVAzbzcweHo5OHRybUE?oc=5\" target=\"_blank\">Google Launches Gemini Helium With Faster and Cheaper AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">247news.com.pk</font>"
+        },
+        {
+          "title": "LM Studio Launches Bionic for iPhone and iPad with AI Management - rswebsols",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR3J6VzVIWTdjN3VTLXpmd2MwNnRhdFQxd0ZtTE1kWWZoZTdYWjM3QUp6bnBMSkNzeGplTkg0VFVGaUZqWTJlc3g2emZrRVlZbEVTT2xPdmlxSWNsa3ZjRWRkNWhzYWRJNGRlX3BDbmFzQUZSaFFyNm5GSWV2U19EaVY2Q1RDbjFRakxEdS1sQWlERkdSdWlFUFpFT0lLX2dyS3Y3SlZfOU1TaWZpMVdKOEtXYm8ySTEwRGVGWGV3bjRYalpzWnNPcVZZeXlqZ2RUS3VtMksxbnJfZw?oc=5",
+          "url_type": "intermediate",
+          "source": "rswebsols",
+          "source_url": "https://www.rswebsols.com",
+          "domain": "rswebsols.com",
+          "published_at": "2026-12-24T09:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR3J6VzVIWTdjN3VTLXpmd2MwNnRhdFQxd0ZtTE1kWWZoZTdYWjM3QUp6bnBMSkNzeGplTkg0VFVGaUZqWTJlc3g2emZrRVlZbEVTT2xPdmlxSWNsa3ZjRWRkNWhzYWRJNGRlX3BDbmFzQUZSaFFyNm5GSWV2U19EaVY2Q1RDbjFRakxEdS1sQWlERkdSdWlFUFpFT0lLX2dyS3Y3SlZfOU1TaWZpMVdKOEtXYm8ySTEwRGVGWGV3bjRYalpzWnNPcVZZeXlqZ2RUS3VtMksxbnJfZw?oc=5\" target=\"_blank\">LM Studio Launches Bionic for iPhone and iPad with AI Management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">rswebsols</font>"
+        }
+      ],
+      "notes": ""
+    },
+    "newscatcher:A": {
+      "provider": "newscatcher",
+      "theme": "A",
+      "query": "new artificial intelligence model launch AI coding agent",
+      "request_url": "https://v3-api.newscatcherapi.com/api/search",
+      "params": {
+        "q": "new artificial intelligence model launch AI coding agent",
+        "lang": "en",
+        "page_size": 100
+      },
+      "error": "NewsCatcherAuthError: HTTP 401: autenticação/permissão.",
+      "returned_count": 0,
+      "in_window_count": 0,
+      "articles": [],
+      "credits_reported": null,
+      "notes": ""
+    },
+    "google:B": {
+      "provider": "google_news",
+      "query": "major scientific discovery technological breakthrough impact",
+      "request_url": "https://news.google.com/rss/search?q=major+scientific+discovery+technological+breakthrough+impact+after%3A2026-12-18+before%3A2026-12-25&hl=en",
+      "params": {
+        "hl": "en",
+        "after": "2026-12-18",
+        "before": "2026-12-25"
+      },
+      "status_code": 200,
+      "error": null,
+      "returned_count": 32,
+      "in_window_count": 32,
+      "articles": [
+        {
+          "title": "NSF in 2026: Advancing the frontiers of American science and engineering - U.S. National Science Foundation (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXZBMk81UWlrYy1oc3hRaHBzN0hnZnN1c19XZUV0N29yYXNJbW1saFlSSWRkSFk3bFFIZkVSbEdPWkY2eFN6SHpocVRzazNiT3luTmxiM0haR2FESEpVdWs1WGxKTVlvOVlHQzlLdFo1ZVJkT0dleXppa3JKX1JCY3hIaUdwQ0hJbVhlYjlEVFpFQzN2ZEFPQg?oc=5",
+          "url_type": "intermediate",
+          "source": "U.S. National Science Foundation (.gov)",
+          "source_url": "https://www.nsf.gov",
+          "domain": "nsf.gov",
+          "published_at": "2026-12-18T14:59:49Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXZBMk81UWlrYy1oc3hRaHBzN0hnZnN1c19XZUV0N29yYXNJbW1saFlSSWRkSFk3bFFIZkVSbEdPWkY2eFN6SHpocVRzazNiT3luTmxiM0haR2FESEpVdWs1WGxKTVlvOVlHQzlLdFo1ZVJkT0dleXppa3JKX1JCY3hIaUdwQ0hJbVhlYjlEVFpFQzN2ZEFPQg?oc=5\" target=\"_blank\">NSF in 2026: Advancing the frontiers of American science and engineering</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">U.S. National Science Foundation (.gov)</font>"
+        },
+        {
+          "title": "Argonne in 2026: Turning powerful ideas into national impact - Argonne National Laboratory (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXhUT0FVcnVGZFFkcFdSN3RibGYxV1RDTnFnbV9yVnpJNWlCekhCUVJZZ3c3alVtbkpkWXZnSk5RdlkwTnQ1bF9obmoxY2IwZlpfRnpweHhfXzVRcFE0X1E3dEtrNmxsdGFETnJEUnNJV19pSTB0MXpacGdfeXRjQVpxWnd3WC1Yc0FZZUZsbVA?oc=5",
+          "url_type": "intermediate",
+          "source": "Argonne National Laboratory (.gov)",
+          "source_url": "https://www.anl.gov",
+          "domain": "anl.gov",
+          "published_at": "2026-12-23T12:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXhUT0FVcnVGZFFkcFdSN3RibGYxV1RDTnFnbV9yVnpJNWlCekhCUVJZZ3c3alVtbkpkWXZnSk5RdlkwTnQ1bF9obmoxY2IwZlpfRnpweHhfXzVRcFE0X1E3dEtrNmxsdGFETnJEUnNJV19pSTB0MXpacGdfeXRjQVpxWnd3WC1Yc0FZZUZsbVA?oc=5\" target=\"_blank\">Argonne in 2026: Turning powerful ideas into national impact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Argonne National Laboratory (.gov)</font>"
+        },
+        {
+          "title": "The Ten Most Significant Science Stories of 2026 - Smithsonian Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjNpRkRMMXo1aG82QlVLM3NFYzZiS0x2WHFFT2pxcHJQV0xBcmctdjVMNkpscU43Y1VGcHlzWUhxMG15TldzTUE5RlJSclNBY1ZJV01yV1dNQTY1TmRfM1FZajRDMExuU29FZkI0SjBaVUhTSUdwUVo5b0lBeVN4WW04aU5MTndOR3M0LUtBdHNRRU9GMjR0S2ZHUFJ4bXFVNkRHeGFySWc?oc=5",
+          "url_type": "intermediate",
+          "source": "Smithsonian Magazine",
+          "source_url": "https://www.smithsonianmag.com",
+          "domain": "smithsonianmag.com",
+          "published_at": "2026-12-22T17:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjNpRkRMMXo1aG82QlVLM3NFYzZiS0x2WHFFT2pxcHJQV0xBcmctdjVMNkpscU43Y1VGcHlzWUhxMG15TldzTUE5RlJSclNBY1ZJV01yV1dNQTY1TmRfM1FZajRDMExuU29FZkI0SjBaVUhTSUdwUVo5b0lBeVN4WW04aU5MTndOR3M0LUtBdHNRRU9GMjR0S2ZHUFJ4bXFVNkRHeGFySWc?oc=5\" target=\"_blank\">The Ten Most Significant Science Stories of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Smithsonian Magazine</font>"
+        },
+        {
+          "title": "What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts - Stanford HAI",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjdxaU9UVC1XZVg3ZEF5blZoSTFlUHZFNjRlSWJldlBLU0d4cklsaTVlclZoaURxUWhJU3VMM0lPY19EUF9yS2tTVG1oSmcwc3NIR2FTclVTRjdxODhYWkJpbERadXFNdUtmRlkyTFdMWlFJLThXSmJ4OFh4UG9WLTg4ZTk2YUUzeGlCZXpBMV9PUDRkMXZSX2lhcUVROWFBNEw1MWI5TQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Stanford HAI",
+          "source_url": "https://hai.stanford.edu",
+          "domain": "hai.stanford.edu",
+          "published_at": "2026-12-18T17:30:23Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjdxaU9UVC1XZVg3ZEF5blZoSTFlUHZFNjRlSWJldlBLU0d4cklsaTVlclZoaURxUWhJU3VMM0lPY19EUF9yS2tTVG1oSmcwc3NIR2FTclVTRjdxODhYWkJpbERadXFNdUtmRlkyTFdMWlFJLThXSmJ4OFh4UG9WLTg4ZTk2YUUzeGlCZXpBMV9PUDRkMXZSX2lhcUVROWFBNEw1MWI5TQ?oc=5\" target=\"_blank\">What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stanford HAI</font>"
+        },
+        {
+          "title": "The 26 Coolest Scientific Achievements of 2026 - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
+          "url_type": "intermediate",
+          "source": "The New York Times",
+          "source_url": "https://www.nytimes.com",
+          "domain": "nytimes.com",
+          "published_at": "2026-12-23T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5\" target=\"_blank\">The 26 Coolest Scientific Achievements of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>"
+        },
+        {
+          "title": "The Real Breakthroughs of the Year - Fairfield Sun Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTG5oMURtVDhsa1k5YXpDZ3FLN3Itd1ZuSFR4UjFSZ1BQN0UtRDk3QnJRYU4ta0JMeml1TFhCN3Z0MDN0NEdiNUFSN0tLTHQ4Q050ak1FbGhCQ2UtQnpWT2MzRXdtTGY1X21nUDhRVFVnb2V6YkFKVXA2R1lUNU5DTUxidGtIQy1zcUw1Q1lrVFJ4Z25ZaXVUeVRROFZZbHZFV25rLW5wRXNsLXJweXU5MmRqMFpvSkRQcU1ENWdxU0tzdW1Q?oc=5",
+          "url_type": "intermediate",
+          "source": "Fairfield Sun Times",
+          "source_url": "https://www.fairfieldsuntimes.com",
+          "domain": "fairfieldsuntimes.com",
+          "published_at": "2026-12-22T14:57:09Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNTG5oMURtVDhsa1k5YXpDZ3FLN3Itd1ZuSFR4UjFSZ1BQN0UtRDk3QnJRYU4ta0JMeml1TFhCN3Z0MDN0NEdiNUFSN0tLTHQ4Q050ak1FbGhCQ2UtQnpWT2MzRXdtTGY1X21nUDhRVFVnb2V6YkFKVXA2R1lUNU5DTUxidGtIQy1zcUw1Q1lrVFJ4Z25ZaXVUeVRROFZZbHZFV25rLW5wRXNsLXJweXU5MmRqMFpvSkRQcU1ENWdxU0tzdW1Q?oc=5\" target=\"_blank\">The Real Breakthroughs of the Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fairfield Sun Times</font>"
+        },
+        {
+          "title": "25 inventions that changed the world - Live Science",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41VGxYeTN6QW11Q0EwN1JfTVhINl8ycVZkRjlOSEs3cTJHZGZGblNvWnBVMWZQT0ZZSWw3aDlRTUZoanVrQlN2c3N5OFoyNkJQOWRQZkduUzNiaTlWbU8zUFViMTFHR2ZSVjZPY0MtMVVMZmZzT1MwaUhn?oc=5",
+          "url_type": "intermediate",
+          "source": "Live Science",
+          "source_url": "https://www.livescience.com",
+          "domain": "livescience.com",
+          "published_at": "2026-12-21T16:29:02Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE41VGxYeTN6QW11Q0EwN1JfTVhINl8ycVZkRjlOSEs3cTJHZGZGblNvWnBVMWZQT0ZZSWw3aDlRTUZoanVrQlN2c3N5OFoyNkJQOWRQZkduUzNiaTlWbU8zUFViMTFHR2ZSVjZPY0MtMVVMZmZzT1MwaUhn?oc=5\" target=\"_blank\">25 inventions that changed the world</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Live Science</font>"
+        },
+        {
+          "title": "A pancreatic cancer drug is one of the biggest breakthroughs of 2026 - Scientific American",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDlSUFI2U21obS1vanQ1TE5sekUtc2M5dnl2ODh1MktkZ0FkS1dQZHJSa1o3Y2Q3Mm9ldldlNGJSU2p2M2ZyNlNYZWJTNHBVa0dLdEhwRTJ0aEtRYng5bl95MWVxaU9rcU9fS3pRRlp1M2V3WVBySkNJZ3hGazV3aHE3dTFBamJJR2VtNjNzNWpwNXlDeU1UUjE1VmRNQndsc01DN0RLWFVWS1cxdjFUeVVB?oc=5",
+          "url_type": "intermediate",
+          "source": "Scientific American",
+          "source_url": "https://www.scientificamerican.com",
+          "domain": "scientificamerican.com",
+          "published_at": "2026-12-22T12:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDlSUFI2U21obS1vanQ1TE5sekUtc2M5dnl2ODh1MktkZ0FkS1dQZHJSa1o3Y2Q3Mm9ldldlNGJSU2p2M2ZyNlNYZWJTNHBVa0dLdEhwRTJ0aEtRYng5bl95MWVxaU9rcU9fS3pRRlp1M2V3WVBySkNJZ3hGazV3aHE3dTFBamJJR2VtNjNzNWpwNXlDeU1UUjE1VmRNQndsc01DN0RLWFVWS1cxdjFUeVVB?oc=5\" target=\"_blank\">A pancreatic cancer drug is one of the biggest breakthroughs of 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scientific American</font>"
+        },
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
+          "url_type": "intermediate",
+          "source": "blog.google",
+          "source_url": "https://blog.google",
+          "domain": "blog.google",
+          "published_at": "2026-12-18T19:59:04Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5\" target=\"_blank\">Google’s 2026 year in review: Research breakthroughs for the agentic era</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">blog.google</font>"
+        },
+        {
+          "title": "We Asked Artificial Intelligence to Predict 2027 — Here's What It Foresees - USA Herald",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb3JzT3lyRndGTXpHVTBlSVk4bHM4WGdWenZEWk5jSTVYZEpYT0huZEFMRUdGb1J3d3RpcGtDdGI5N3phcng1aGpYUl9qTjNZcFBfQVVYeVFnZ1ZucUJ3dUJOVDhyckszVUIwdkV0YkxkM2M4SUJmWTd1cnRyVDJwOU9tcl8xLUdEejRpWkY1N051T3pibEJlNEF4V0dpRko0U1Z6SkprNkNDR1I2aE9XSXRtM2tlckl5NVQyQw?oc=5",
+          "url_type": "intermediate",
+          "source": "USA Herald",
+          "source_url": "https://usaherald.com",
+          "domain": "usaherald.com",
+          "published_at": "2026-12-24T18:22:07Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPb3JzT3lyRndGTXpHVTBlSVk4bHM4WGdWenZEWk5jSTVYZEpYT0huZEFMRUdGb1J3d3RpcGtDdGI5N3phcng1aGpYUl9qTjNZcFBfQVVYeVFnZ1ZucUJ3dUJOVDhyckszVUIwdkV0YkxkM2M4SUJmWTd1cnRyVDJwOU9tcl8xLUdEejRpWkY1N051T3pibEJlNEF4V0dpRko0U1Z6SkprNkNDR1I2aE9XSXRtM2tlckl5NVQyQw?oc=5\" target=\"_blank\">We Asked Artificial Intelligence to Predict 2027 — Here's What It Foresees</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Herald</font>"
+        },
+        {
+          "title": "Vietnam’s Ministry of Science and Technology and Vingroup to Provide Up to USD 1.5 Million in Funding for Each Outstanding Young Vietnamese Scientist Worldwide - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxObFNISjRyYVFLRzZRZ0JmNk9zZnN4Yk9TTWcta09na25jODZndHhTYW1lWUxRdUpKaEY1M09kUWVGdFV2OXpnZUhwU2p6MmtMVmN4MzF5aTJrMU5BLVNxclMtOUtKTHpCQ2hsTG00T013dmxRaTZDZmo2b2Nham85UklQRmNmYm5JVHZHU19qVHhMYnhzNnpBNEZaWFdJb0dncDVXRW5GSllkNVNGa2drenpKNXFyWFdLa2k5Y2Q3V3BJS2ZWZmVhWlRaNzBqUzJ2d3VXRndyQ3Z0YlFqX1JKSmNSSTVlc3NMeWVmT1hlTGNTVHR3YWRUNk9HVzBqa3FuUHUzckJIWjVqYVRKWWVPUTlmZktsWE5kM0pFYXNtWGF1bm9WYTE3aGd5bURheVBISkw2Q0Rjb1FUdw?oc=5",
+          "url_type": "intermediate",
+          "source": "The Detroit News",
+          "source_url": "https://www.detroitnews.com",
+          "domain": "detroitnews.com",
+          "published_at": "2026-12-24T14:32:08Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxObFNISjRyYVFLRzZRZ0JmNk9zZnN4Yk9TTWcta09na25jODZndHhTYW1lWUxRdUpKaEY1M09kUWVGdFV2OXpnZUhwU2p6MmtMVmN4MzF5aTJrMU5BLVNxclMtOUtKTHpCQ2hsTG00T013dmxRaTZDZmo2b2Nham85UklQRmNmYm5JVHZHU19qVHhMYnhzNnpBNEZaWFdJb0dncDVXRW5GSllkNVNGa2drenpKNXFyWFdLa2k5Y2Q3V3BJS2ZWZmVhWlRaNzBqUzJ2d3VXRndyQ3Z0YlFqX1JKSmNSSTVlc3NMeWVmT1hlTGNTVHR3YWRUNk9HVzBqa3FuUHUzckJIWjVqYVRKWWVPUTlmZktsWE5kM0pFYXNtWGF1bm9WYTE3aGd5bURheVBISkw2Q0Rjb1FUdw?oc=5\" target=\"_blank\">Vietnam’s Ministry of Science and Technology and Vingroup to Provide Up to USD 1.5 Million in Funding for Each Outstanding Young Vietnamese Scientist Worldwide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Detroit News</font>"
+        },
+        {
+          "title": "space exploration - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ybWJLbTV4dk9na1E5UG5NRDM0dllhdjViOW51aEhFUkRWVFV0YVV0V25vajBxRDM3cEhURnJoT1pXUkEyeUxzU1JkVkh5cTVJQS1xRklIY3ZmUlc1ZXFuVDdR?oc=5",
+          "url_type": "intermediate",
+          "source": "Britannica",
+          "source_url": "https://www.britannica.com",
+          "domain": "britannica.com",
+          "published_at": "2026-12-22T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ybWJLbTV4dk9na1E5UG5NRDM0dllhdjViOW51aEhFUkRWVFV0YVV0V25vajBxRDM3cEhURnJoT1pXUkEyeUxzU1JkVkh5cTVJQS1xRklIY3ZmUlc1ZXFuVDdR?oc=5\" target=\"_blank\">space exploration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>"
+        },
+        {
+          "title": "Zaya Younan, CEO of El Septimo, Sees His Four-Year Scientific Studies Validated by Major International Medical Academies and Universities, Marking a Potentially Historic Breakthrough in the Cigar and Tobacco Industry - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPOU1RTWhlell6UUJ6ODdaa2ZYUVZ4X0tRM0RuVkxkMU1KWG5XX1hNM3BPMXJVdWFRVWNrOTVINHV3X09Xdk9TZTkyLVpfcjBWcm8yU0l2c25EdThfemM4V2hZM3Q1Ny1DR29yMWVMUFoyR25pb01jWnN6NHpqSHlBQVRFN29yU2d6XzJUdW9LbWhyTWVQQ3ZsMFpyUlNZbzBuR3EtNll0MmNuMDBwLUF6b1RZUDhzTDRnd3V0cG1qMG5QQ3lkUnRBUmxuUFA1M29hQk5NOERWTkdZVVE5aWEweTRlOWlhVlZuRFpzUW5CY3dsRUZLWFc0ZzVIRmd1d0lDQ2x2bGN3dUdZbUVZUG1TOFdNQXAxV285MF9yenZ0ZGFad21rZTNVWHo3V2pvbktDcTAyZ2lqZ1h4NnJOOVNnQXp3UXBsZDRQUWdnb0dSeGo4dXBYZTRsbjk0Z2FnWGxHX1I4ejhEbTlxeldVSzZkUG9hc3Q4Zw?oc=5",
+          "url_type": "intermediate",
+          "source": "Business Insider",
+          "source_url": "https://markets.businessinsider.com",
+          "domain": "markets.businessinsider.com",
+          "published_at": "2026-12-22T15:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gJBVV95cUxPOU1RTWhlell6UUJ6ODdaa2ZYUVZ4X0tRM0RuVkxkMU1KWG5XX1hNM3BPMXJVdWFRVWNrOTVINHV3X09Xdk9TZTkyLVpfcjBWcm8yU0l2c25EdThfemM4V2hZM3Q1Ny1DR29yMWVMUFoyR25pb01jWnN6NHpqSHlBQVRFN29yU2d6XzJUdW9LbWhyTWVQQ3ZsMFpyUlNZbzBuR3EtNll0MmNuMDBwLUF6b1RZUDhzTDRnd3V0cG1qMG5QQ3lkUnRBUmxuUFA1M29hQk5NOERWTkdZVVE5aWEweTRlOWlhVlZuRFpzUW5CY3dsRUZLWFc0ZzVIRmd1d0lDQ2x2bGN3dUdZbUVZUG1TOFdNQXAxV285MF9yenZ0ZGFad21rZTNVWHo3V2pvbktDcTAyZ2lqZ1h4NnJOOVNnQXp3UXBsZDRQUWdnb0dSeGo4dXBYZTRsbjk0Z2FnWGxHX1I4ejhEbTlxeldVSzZkUG9hc3Q4Zw?oc=5\" target=\"_blank\">Zaya Younan, CEO of El Septimo, Sees His Four-Year Scientific Studies Validated by Major International Medical Academies and Universities, Marking a Potentially Historic Breakthrough in the Cigar and Tobacco Industry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>"
+        },
+        {
+          "title": "The programming language behind AI’s biggest math breakthroughs - Fast Company",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaW4xT2xFa2tFSTdqVU10TC01em44ZzZMVjNOM3pEdGlXM1RyRWFyeWV4VHVNMlByMXF5a1BBWURFYzJOSk9FeTUtRm15a1ltYTBwMTlhc1o2RS15Sl8wbzFyZkhzc3Q0M05Td0pGa0RGNVF6OHBSSG9CTTZsSnNZZFJkdHg0ZGdpRm5xLUVGRDRYcDlWVnBXMVk2czIxU1NJ?oc=5",
+          "url_type": "intermediate",
+          "source": "Fast Company",
+          "source_url": "https://www.fastcompany.com",
+          "domain": "fastcompany.com",
+          "published_at": "2026-12-22T11:06:56Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOaW4xT2xFa2tFSTdqVU10TC01em44ZzZMVjNOM3pEdGlXM1RyRWFyeWV4VHVNMlByMXF5a1BBWURFYzJOSk9FeTUtRm15a1ltYTBwMTlhc1o2RS15Sl8wbzFyZkhzc3Q0M05Td0pGa0RGNVF6OHBSSG9CTTZsSnNZZFJkdHg0ZGdpRm5xLUVGRDRYcDlWVnBXMVk2czIxU1NJ?oc=5\" target=\"_blank\">The programming language behind AI’s biggest math breakthroughs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fast Company</font>"
+        },
+        {
+          "title": "A Major Breakthrough in High-Temperature Superconductivity! - Medium",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzA0UmlRWkVjY3h6M1lFSWw0Q1pTeDZMN1oxOGxPRWJOTjhTV1VFZTlQenVNaGZWSUZWTmFaQXBnYl8wakkxX2JwZVV4ODZiUnBHSGxNSXliQzRVVHVQYW4zVlVqUlFwVjNabW1kZGNUMTB3R0F4cWR4Y2ZBcWxWbEthVHBnRXRBSFJ5S3hSQkNkdlowYmxJYzV2RUFsM3c?oc=5",
+          "url_type": "intermediate",
+          "source": "Medium",
+          "source_url": "https://medium.com",
+          "domain": "medium.com",
+          "published_at": "2026-12-24T03:53:43Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzA0UmlRWkVjY3h6M1lFSWw0Q1pTeDZMN1oxOGxPRWJOTjhTV1VFZTlQenVNaGZWSUZWTmFaQXBnYl8wakkxX2JwZVV4ODZiUnBHSGxNSXliQzRVVHVQYW4zVlVqUlFwVjNabW1kZGNUMTB3R0F4cWR4Y2ZBcWxWbEthVHBnRXRBSFJ5S3hSQkNkdlowYmxJYzV2RUFsM3c?oc=5\" target=\"_blank\">A Major Breakthrough in High-Temperature Superconductivity!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medium</font>"
+        },
+        {
+          "title": "How medical breakthroughs reach patients - Gulf Breeze News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZVBDZVJVVzJsZ1NMdlV0NTNhUk5ncTJ2Mk4xR1hCeXR6NmJWUnQtVllPWS1UeTMtWU9NR0hxRDZxVkEtSFBZLU1IUFF2b0tqeEVwS09LS0ZqQVRpVDdKZm9HUEprT0RUdVBYY183NjdoTUtwdXJXUUd6cURSMUtOakdEM3NDcE1PUGc?oc=5",
+          "url_type": "intermediate",
+          "source": "Gulf Breeze News",
+          "source_url": "https://news.gulfbreezenews.com",
+          "domain": "news.gulfbreezenews.com",
+          "published_at": "2026-12-23T13:37:38Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPZVBDZVJVVzJsZ1NMdlV0NTNhUk5ncTJ2Mk4xR1hCeXR6NmJWUnQtVllPWS1UeTMtWU9NR0hxRDZxVkEtSFBZLU1IUFF2b0tqeEVwS09LS0ZqQVRpVDdKZm9HUEprT0RUdVBYY183NjdoTUtwdXJXUUd6cURSMUtOakdEM3NDcE1PUGc?oc=5\" target=\"_blank\">How medical breakthroughs reach patients</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulf Breeze News</font>"
+        },
+        {
+          "title": "The science behind a more sustainable future - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazVwNkQzM2FJX3dpRDR0cVljNHJqbVdpUlZINDZ3TVVCNW9oajZXUVgySFNmd0xPOFN5NUxaWE1Rd0VHa2tYdG0tU2FJcVF1N211Mi1DeldDZXpTTlNzUFRPUUt1R29yN0hGbk5fOHFteldtbmkxLUFMbUdadnB1WVk0M3hLeDBXVm43cnN0VV9keVg5MlE?oc=5",
+          "url_type": "intermediate",
+          "source": "Euronews.com",
+          "source_url": "https://www.euronews.com",
+          "domain": "euronews.com",
+          "published_at": "2026-12-22T14:20:11Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNazVwNkQzM2FJX3dpRDR0cVljNHJqbVdpUlZINDZ3TVVCNW9oajZXUVgySFNmd0xPOFN5NUxaWE1Rd0VHa2tYdG0tU2FJcVF1N211Mi1DeldDZXpTTlNzUFRPUUt1R29yN0hGbk5fOHFteldtbmkxLUFMbUdadnB1WVk0M3hLeDBXVm43cnN0VV9keVg5MlE?oc=5\" target=\"_blank\">The science behind a more sustainable future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>"
+        },
+        {
+          "title": "Engineers create revolutionary new sound technology that could transform music - Science Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5McVVmTzd1MDRzei11TWFjOVJDT0JsSlFQWU5NeXI1YkhNVTNlMXpabERmQU1TQkRoMmtKQ24wV29fdG5rUmRycFJWLUMyRG5VTkZFYm1saC1fX0VnejF6UUozNDIwWG9xVXpTSlE5TQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Science Daily",
+          "source_url": "https://www.sciencedaily.com",
+          "domain": "sciencedaily.com",
+          "published_at": "2026-12-18T12:09:37Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5McVVmTzd1MDRzei11TWFjOVJDT0JsSlFQWU5NeXI1YkhNVTNlMXpabERmQU1TQkRoMmtKQ24wV29fdG5rUmRycFJWLUMyRG5VTkZFYm1saC1fX0VnejF6UUozNDIwWG9xVXpTSlE5TQ?oc=5\" target=\"_blank\">Engineers create revolutionary new sound technology that could transform music</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Science Daily</font>"
+        },
+        {
+          "title": "India's science leap in 2026: The breakthroughs that pushed new boundaries - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjRaVFdzekxIVk8xbjkyVmhjcUpySnFqSkt1dWo4c3NRX0hVOVNOZEhLcVJ1YW9aZGdFS2lZX2dOcC1ScHoyODc0UTVuTWE5TS1jY185d3Q4SURWTWV1d0FTV3pqVDVlYmFIZnYzZEg2OWlTSHRJS092eXRoTFgzUjBpSVpwZTFZSUhqWXRmRFJhdV9kZ0U3NnJGTllKYVYyd2tBZ3pBZkpERWxiOTQ4cnBqS3ZhNGhrXzhYNE5BcUhydjJmQVlmNmtVcm1iUExHX2h5NWdBb3JBZw?oc=5",
+          "url_type": "intermediate",
+          "source": "The Times of India",
+          "source_url": "https://timesofindia.indiatimes.com",
+          "domain": "timesofindia.indiatimes.com",
+          "published_at": "2026-12-22T13:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjRaVFdzekxIVk8xbjkyVmhjcUpySnFqSkt1dWo4c3NRX0hVOVNOZEhLcVJ1YW9aZGdFS2lZX2dOcC1ScHoyODc0UTVuTWE5TS1jY185d3Q4SURWTWV1d0FTV3pqVDVlYmFIZnYzZEg2OWlTSHRJS092eXRoTFgzUjBpSVpwZTFZSUhqWXRmRFJhdV9kZ0U3NnJGTllKYVYyd2tBZ3pBZkpERWxiOTQ4cnBqS3ZhNGhrXzhYNE5BcUhydjJmQVlmNmtVcm1iUExHX2h5NWdBb3JBZw?oc=5\" target=\"_blank\">India's science leap in 2026: The breakthroughs that pushed new boundaries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times of India</font>"
+        },
+        {
+          "title": "Space exploration - Milestones, Achievements, History - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wb0gtWkpQR3phcUhibTRVVlpORFBYbFFQLWY4c2UwV29FTHFrbXpDQ09GdkI2eW9ldWZmRjdGc3Fybi1mbUFJZ2pwLTVLbmlmellSWFdmNjdHMi1RYlJqelBxdDU2TG9NY1ZXQkF6TzFzakVKUnV4ag?oc=5",
+          "url_type": "intermediate",
+          "source": "Britannica",
+          "source_url": "https://www.britannica.com",
+          "domain": "britannica.com",
+          "published_at": "2026-12-22T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5Wb0gtWkpQR3phcUhibTRVVlpORFBYbFFQLWY4c2UwV29FTHFrbXpDQ09GdkI2eW9ldWZmRjdGc3Fybi1mbUFJZ2pwLTVLbmlmellSWFdmNjdHMi1RYlJqelBxdDU2TG9NY1ZXQkF6TzFzakVKUnV4ag?oc=5\" target=\"_blank\">Space exploration - Milestones, Achievements, History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>"
+        },
+        {
+          "title": "In 1978, an astronomer noticed a bump on photos of Pluto. It was a moon half Pluto’s size - Futura, le média qui explore le monde",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYW5FbkhSQmcxR1Q3QTlLcTlGSUp4SERHcVUzcW9oc2xFaS1FNVZKdVhWdjJpcDVEVXh4UWFDdk41bEJUUzFpNXNIcnV4bUJ1dmZwbW9yQnB6SG9XcXV3NWFlY2pjNDBDVHcxbGV6ZnVkWldQTDdVYk9TQ3lWQ0lpWG1JNWoxMFBVaVpYejlBeUVMNy1nWnpFU2tsR1I3RnJXOHNaQnNUNksyT2tqX1dEY1FrV012ZVh6NFhjSXNBd1lUUVl4UUZtRk9jQXM?oc=5",
+          "url_type": "intermediate",
+          "source": "Futura, le média qui explore le monde",
+          "source_url": "https://www.futura-sciences.com",
+          "domain": "futura-sciences.com",
+          "published_at": "2026-12-20T01:18:58Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNYW5FbkhSQmcxR1Q3QTlLcTlGSUp4SERHcVUzcW9oc2xFaS1FNVZKdVhWdjJpcDVEVXh4UWFDdk41bEJUUzFpNXNIcnV4bUJ1dmZwbW9yQnB6SG9XcXV3NWFlY2pjNDBDVHcxbGV6ZnVkWldQTDdVYk9TQ3lWQ0lpWG1JNWoxMFBVaVpYejlBeUVMNy1nWnpFU2tsR1I3RnJXOHNaQnNUNksyT2tqX1dEY1FrV012ZVh6NFhjSXNBd1lUUVl4UUZtRk9jQXM?oc=5\" target=\"_blank\">In 1978, an astronomer noticed a bump on photos of Pluto. It was a moon half Pluto’s size</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Futura, le média qui explore le monde</font>"
+        },
+        {
+          "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+          "url_type": "intermediate",
+          "source": "BioSpace",
+          "source_url": "https://www.biospace.com",
+          "domain": "biospace.com",
+          "published_at": "2026-12-21T20:45:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5\" target=\"_blank\">Layoff Tracker: Vistagen cuts staff for 3rd time this year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BioSpace</font>"
+        },
+        {
+          "title": "Google DeepMind | History, Innovations, & Controversies - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95ZVNmWXdZb241VlFiOU5WbnJxWXA1UzJpa1E1VkVZX1dJdk9TcmItUGRhemFCVUU1V3BsMWdyX0JwZ1otdGJqdDNyZnRCczRhTTczeVU2dlRVLWth?oc=5",
+          "url_type": "intermediate",
+          "source": "Britannica",
+          "source_url": "https://www.britannica.com",
+          "domain": "britannica.com",
+          "published_at": "2026-12-18T08:00:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE95ZVNmWXdZb241VlFiOU5WbnJxWXA1UzJpa1E1VkVZX1dJdk9TcmItUGRhemFCVUU1V3BsMWdyX0JwZ1otdGJqdDNyZnRCczRhTTczeVU2dlRVLWth?oc=5\" target=\"_blank\">Google DeepMind | History, Innovations, & Controversies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>"
+        },
+        {
+          "title": "China's Eight Departments Issue New Rules to Clear the \"Three Hurdles\" for Private Firms Entering National Major Projects - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SNkQ4REoyWWN0azdHS3RHaVo4ME5fZU9uY1FSQnBwTWg1UnJxZDJrZm1LVFJGeVN2VWlnbDVnOUwwWWpUZjFtcFZILVhqbUFtTzkwM2tnMks5T2JjU3dOb2piaXZJVjI2Nm4xZ3p2Wjctb29odGc?oc=5",
+          "url_type": "intermediate",
+          "source": "BigGo Finance",
+          "source_url": "https://finance.biggo.com",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-12-24T08:36:00Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5SNkQ4REoyWWN0azdHS3RHaVo4ME5fZU9uY1FSQnBwTWg1UnJxZDJrZm1LVFJGeVN2VWlnbDVnOUwwWWpUZjFtcFZILVhqbUFtTzkwM2tnMks5T2JjU3dOb2piaXZJVjI2Nm4xZ3p2Wjctb29odGc?oc=5\" target=\"_blank\">China's Eight Departments Issue New Rules to Clear the \"Three Hurdles\" for Private Firms Entering National Major Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>"
+        },
+        {
+          "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2phTlpTdE1RdDNrMl9IQ1VOODRZYU1ZMzZzd2ozeVZncDRQVjdxVU9VUDVYYnZjRGRsUl93VGdFc3hZQUdlXzhLWGFibTczT3pKemFrV0gwZmlFTDRqbGkweDdsVm96WktBdFlEak9xSDlRTFI4aWpLMjh4X3gtUlQwa25UQjFYdzd0ckNLQk1aY1ltSVdKQlNGMkN5MldwUEFORjBBYk5Gel9KZzVRMm9ZZ3p2TXcwelpLbmV5a2I3RWVlaWIxRkUwY055RExoNlhhUGExTdIB3AFBVV95cUxNWkVWMVhoVzJEOHJEYUhmV1ROZng5NTJ6enpPZ2ZXV09jRG1oVXNETHlreDRWOFB5bHNaM1RtZ0lOVURnYWg4LW1DVXZwb0t3TVo1Y3BFaEw5cXdseFhyVEstXzZWVnRPZzg0amxsam92cmk3WC1qdnAtX2JqRmJGX29XUGRlb2Vkc0JvS2dZU2VMVERyT2JfaGk0THRNWW9obERfNXozWlQ3a3o1X0NEeXpNUk1jRkdlRVE5cVppakN3blhnNlpSRmFCQ1d3SzRIWHBMUlRCZjdvTV9R?oc=5",
+          "url_type": "intermediate",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "domain": "business-standard.com",
+          "published_at": "2026-12-24T18:49:16Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2phTlpTdE1RdDNrMl9IQ1VOODRZYU1ZMzZzd2ozeVZncDRQVjdxVU9VUDVYYnZjRGRsUl93VGdFc3hZQUdlXzhLWGFibTczT3pKemFrV0gwZmlFTDRqbGkweDdsVm96WktBdFlEak9xSDlRTFI4aWpLMjh4X3gtUlQwa25UQjFYdzd0ckNLQk1aY1ltSVdKQlNGMkN5MldwUEFORjBBYk5Gel9KZzVRMm9ZZ3p2TXcwelpLbmV5a2I3RWVlaWIxRkUwY055RExoNlhhUGExTdIB3AFBVV95cUxNWkVWMVhoVzJEOHJEYUhmV1ROZng5NTJ6enpPZ2ZXV09jRG1oVXNETHlreDRWOFB5bHNaM1RtZ0lOVURnYWg4LW1DVXZwb0t3TVo1Y3BFaEw5cXdseFhyVEstXzZWVnRPZzg0amxsam92cmk3WC1qdnAtX2JqRmJGX29XUGRlb2Vkc0JvS2dZU2VMVERyT2JfaGk0THRNWW9obERfNXozWlQ3a3o1X0NEeXpNUk1jRkdlRVE5cVppakN3blhnNlpSRmFCQ1d3SzRIWHBMUlRCZjdvTV9R?oc=5\" target=\"_blank\">Technology@2026: AI breakthroughs, humanoid robots, space milestones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>"
+        },
+        {
+          "title": "2026: A Year of Scientific Breakthroughs and Emerging Challenges - Ratopati",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2ltVUpaMGgyMHFiYzR6UEZieVpNTjFqcGtJUXkwc0QzR1NUczRwZTdQdzZ4X3ZRYlZkY3hfcmZpSzhsUWRNTk5kZVBlR0tTelVVcmNwdUYwTGd5cDJySXE1ZkpXd042c0NIaXJQaHU0RDM0X3NSZ2lCTkVwUHpiVlBuLU1aN0E5dUFFZWc3eTlCUVBDOTNfamppdFBnQXFLMFdRVEVndjZlaXA1LVdyUVI4NU5zNkVEUnBTU3pWaW0wZndfZ1N4TkpEREhwcEFERTQxbDViSQ?oc=5",
+          "url_type": "intermediate",
+          "source": "Ratopati",
+          "source_url": "https://english.ratopati.com",
+          "domain": "english.ratopati.com",
+          "published_at": "2026-12-23T18:04:34Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2ltVUpaMGgyMHFiYzR6UEZieVpNTjFqcGtJUXkwc0QzR1NUczRwZTdQdzZ4X3ZRYlZkY3hfcmZpSzhsUWRNTk5kZVBlR0tTelVVcmNwdUYwTGd5cDJySXE1ZkpXd042c0NIaXJQaHU0RDM0X3NSZ2lCTkVwUHpiVlBuLU1aN0E5dUFFZWc3eTlCUVBDOTNfamppdFBnQXFLMFdRVEVndjZlaXA1LVdyUVI4NU5zNkVEUnBTU3pWaW0wZndfZ1N4TkpEREhwcEFERTQxbDViSQ?oc=5\" target=\"_blank\">2026: A Year of Scientific Breakthroughs and Emerging Challenges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ratopati</font>"
+        },
+        {
+          "title": "All the drama around AI’s takeover of mathematics - The Verge",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNEckh1SXVQTGtqbTI4OXRuaHRPc25iV1NtSUxGdUUwZG9oOFM1NzRoNmpzMjRMeFFvRDZHbzVtTW1JWU5UcjZkS0ZiUVphNVdUNW5wbHdxRlkyYjFhQTZnY1BWSE5rWHJ5anNzWnZLZzQyOEpPY3FoWUl3SUY1RFkxSEdZYmsyc3AxZGk1RDljLVJmUlNpdm8taHI?oc=5",
+          "url_type": "intermediate",
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com",
+          "domain": "theverge.com",
+          "published_at": "2026-12-23T15:13:22Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNEckh1SXVQTGtqbTI4OXRuaHRPc25iV1NtSUxGdUUwZG9oOFM1NzRoNmpzMjRMeFFvRDZHbzVtTW1JWU5UcjZkS0ZiUVphNVdUNW5wbHdxRlkyYjFhQTZnY1BWSE5rWHJ5anNzWnZLZzQyOEpPY3FoWUl3SUY1RFkxSEdZYmsyc3AxZGk1RDljLVJmUlNpdm8taHI?oc=5\" target=\"_blank\">All the drama around AI’s takeover of mathematics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>"
+        },
+        {
+          "title": "2026: A Year of Breakthroughs and Progress - News of Bahrain",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFBIek1WbXJuM2tCUEZ2cGpaaVd2OFFKWDJVMElFVkhva2dHQTN5cFpPX0VCV2NSbTZWM2RVVDZndkpvNWRYbTNZSjZlYzRxYXdfYU9vYmsxOUZnWmVXVXRHenFjRk4wbmF0dGRpNGh1dmFTMHJFVDU5Zks0ejdjdlJZUzJWN2xUMFE?oc=5",
+          "url_type": "intermediate",
+          "source": "News of Bahrain",
+          "source_url": "https://www.newsofbahrain.com",
+          "domain": "newsofbahrain.com",
+          "published_at": "2026-12-23T12:17:26Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFBIek1WbXJuM2tCUEZ2cGpaaVd2OFFKWDJVMElFVkhva2dHQTN5cFpPX0VCV2NSbTZWM2RVVDZndkpvNWRYbTNZSjZlYzRxYXdfYU9vYmsxOUZnWmVXVXRHenFjRk4wbmF0dGRpNGh1dmFTMHJFVDU5Zks0ejdjdlJZUzJWN2xUMFE?oc=5\" target=\"_blank\">2026: A Year of Breakthroughs and Progress</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">News of Bahrain</font>"
+        },
+        {
+          "title": "ICGEB hosts curtain raiser for ESTIC 2026, highlights potential of synthetic biology - DD News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbktybzhtYndPVUVOam5OSUxCMjlKLU5lbU1fVU43a0JEZXRWaFVBZEt6ZlJIZDJSaTJHTUV6ZkZXOGdrbDFFZ3dNZjNvdXdaRTJkN05STmdYZ0IxcEZuanBOWm1nck5hT2hJN2ZqM3NfdFhibG85QjQ1dHYxekR6T3ZJZUQ1dDZvc0ZKQjJfYUlIY3g3QlhaenNNUW1TZnFrTER0S1BnN1lvTE11Wmc?oc=5",
+          "url_type": "intermediate",
+          "source": "DD News",
+          "source_url": "https://ddnews.gov.in",
+          "domain": "ddnews.gov.in",
+          "published_at": "2026-12-24T11:06:36Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPbktybzhtYndPVUVOam5OSUxCMjlKLU5lbU1fVU43a0JEZXRWaFVBZEt6ZlJIZDJSaTJHTUV6ZkZXOGdrbDFFZ3dNZjNvdXdaRTJkN05STmdYZ0IxcEZuanBOWm1nck5hT2hJN2ZqM3NfdFhibG85QjQ1dHYxekR6T3ZJZUQ1dDZvc0ZKQjJfYUlIY3g3QlhaenNNUW1TZnFrTER0S1BnN1lvTE11Wmc?oc=5\" target=\"_blank\">ICGEB hosts curtain raiser for ESTIC 2026, highlights potential of synthetic biology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DD News</font>"
+        },
+        {
+          "title": "AI \"fairy godmother\": Abundant opportunities, but also present challenges. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWcjhFT0YwcGljbFlpRWljeENONFcyN19RenpHeWpDdjMzZV95ZS16aTNfbUM4am9ibGZtUGlkVWJxbk1xazd0NE1yU1lBazV6QmE0TXlpLTV2akVNanJCX2M2eWdwblpiUG9lc2xUcmprRkEwUHRLU3phNA?oc=5",
+          "url_type": "intermediate",
+          "source": "Vietnam.vn",
+          "source_url": "https://www.vietnam.vn",
+          "domain": "vietnam.vn",
+          "published_at": "2026-12-18T10:38:01Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBWcjhFT0YwcGljbFlpRWljeENONFcyN19RenpHeWpDdjMzZV95ZS16aTNfbUM4am9ibGZtUGlkVWJxbk1xazd0NE1yU1lBazV6QmE0TXlpLTV2akVNanJCX2M2eWdwblpiUG9lc2xUcmprRkEwUHRLU3phNA?oc=5\" target=\"_blank\">AI \"fairy godmother\": Abundant opportunities, but also present challenges.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
+        },
+        {
+          "title": "The race to find technological breakthroughs to protect the planet. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTU9DQ1c5b1NmTVg4c0VLckxqNUtRSnJXVmVSckoyUFg2N19kd2hHREJ4aE81MXdFa3hVZXZnWFJraVNjN0pDVWl6Y2tIa1RBLXBRMWZHMTJrcU5lTHJYZG1ZcVlMVDJuSWh0RnpEbG00blFDTmV2U0NEOE83UlBTTlJfUlM?oc=5",
+          "url_type": "intermediate",
+          "source": "Vietnam.vn",
+          "source_url": "https://www.vietnam.vn",
+          "domain": "vietnam.vn",
+          "published_at": "2026-12-23T10:15:53Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOTU9DQ1c5b1NmTVg4c0VLckxqNUtRSnJXVmVSckoyUFg2N19kd2hHREJ4aE81MXdFa3hVZXZnWFJraVNjN0pDVWl6Y2tIa1RBLXBRMWZHMTJrcU5lTHJYZG1ZcVlMVDJuSWh0RnpEbG00blFDTmV2U0NEOE83UlBTTlJfUlM?oc=5\" target=\"_blank\">The race to find technological breakthroughs to protect the planet.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
+        },
+        {
+          "title": "China May Be Concealing Major Breakthroughs in Quantum Computing, US Experts Warn - Vision Times",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORU82Y2xuMVllcUtwMXJxV01lRlhkZjdKUnVZSDRDY1E0UWVROTVneXFqQ1JnNExFYU9TckxVUG9EbnltdzhJV3ZiSHVpQVkwSlFEaXJieTBQeVVCYk43eUVVVW1WNk5XNzl6QXl1eHJoQzMwWUptb2J4TVVmQ2dpVlAyU1FYcTkzcmJESEw2TUhCWWhXTW5tcktILVBpcmVZZm4zeExHZktKQmJDRU83dTFMaEEtWEc4TVdEZzFBWERwZw?oc=5",
+          "url_type": "intermediate",
+          "source": "Vision Times",
+          "source_url": "https://www.visiontimes.com",
+          "domain": "visiontimes.com",
+          "published_at": "2026-12-22T15:37:06Z",
+          "language": "en",
+          "language_note": "idioma da consulta (hl=en); o RSS não informa idioma por item",
+          "provider": "google_news",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxORU82Y2xuMVllcUtwMXJxV01lRlhkZjdKUnVZSDRDY1E0UWVROTVneXFqQ1JnNExFYU9TckxVUG9EbnltdzhJV3ZiSHVpQVkwSlFEaXJieTBQeVVCYk43eUVVVW1WNk5XNzl6QXl1eHJoQzMwWUptb2J4TVVmQ2dpVlAyU1FYcTkzcmJESEw2TUhCWWhXTW5tcktILVBpcmVZZm4zeExHZktKQmJDRU83dTFMaEEtWEc4TVdEZzFBWERwZw?oc=5\" target=\"_blank\">China May Be Concealing Major Breakthroughs in Quantum Computing, US Experts Warn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vision Times</font>"
+        }
+      ],
+      "notes": ""
+    },
+    "newscatcher:B": {
+      "provider": "newscatcher",
+      "theme": "B",
+      "query": "major scientific discovery technological breakthrough impact",
+      "request_url": "https://v3-api.newscatcherapi.com/api/search",
+      "params": {
+        "q": "major scientific discovery technological breakthrough impact",
+        "lang": "en",
+        "page_size": 100
+      },
+      "error": "NewsCatcherAuthError: HTTP 401: autenticação/permissão.",
+      "returned_count": 0,
+      "in_window_count": 0,
+      "articles": [],
+      "credits_reported": null,
+      "notes": ""
+    }
+  },
+  "diversity": {
+    "google:A": {
+      "unique_domains": 45,
+      "top_domains": [
+        [
+          "emergent.sh",
+          13
+        ],
+        [
+          "felloai.com",
+          5
+        ],
+        [
+          "venturebeat.com",
+          3
+        ],
+        [
+          "finance.biggo.com",
+          3
+        ],
+        [
+          "urdupoint.com",
+          3
+        ],
+        [
+          "industryodisha.com",
+          2
+        ],
+        [
+          "appdevelopermagazine.com",
+          2
+        ],
+        [
+          "karlobag.eu",
+          2
+        ],
+        [
+          "siliconangle.com",
+          1
+        ],
+        [
+          "anthropic.com",
+          1
+        ]
+      ]
+    },
+    "newscatcher:A": {
+      "unique_domains": 0,
+      "top_domains": []
+    },
+    "google:B": {
+      "unique_domains": 29,
+      "top_domains": [
+        [
+          "britannica.com",
+          3
+        ],
+        [
+          "vietnam.vn",
+          2
+        ],
+        [
+          "nsf.gov",
+          1
+        ],
+        [
+          "anl.gov",
+          1
+        ],
+        [
+          "smithsonianmag.com",
+          1
+        ],
+        [
+          "hai.stanford.edu",
+          1
+        ],
+        [
+          "nytimes.com",
+          1
+        ],
+        [
+          "fairfieldsuntimes.com",
+          1
+        ],
+        [
+          "livescience.com",
+          1
+        ],
+        [
+          "scientificamerican.com",
+          1
+        ]
+      ]
+    },
+    "newscatcher:B": {
+      "unique_domains": 0,
+      "top_domains": []
+    }
+  },
+  "stories": {
+    "newscatcher:A": {
+      "articles_with_story": 0,
+      "articles_without_story": 0,
+      "unique_story_ids": 0,
+      "largest_stories": []
+    },
+    "newscatcher:B": {
+      "articles_with_story": 0,
+      "articles_without_story": 0,
+      "unique_story_ids": 0,
+      "largest_stories": []
+    }
+  },
+  "missing_fields": {
+    "google:A": {
+      "title": {
+        "missing": 0,
+        "present": 70
+      },
+      "url": {
+        "missing": 0,
+        "present": 70
+      },
+      "source": {
+        "missing": 0,
+        "present": 70
+      },
+      "domain": {
+        "missing": 0,
+        "present": 70
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 70
+      },
+      "language": {
+        "missing": 0,
+        "present": 70
+      },
+      "summary": {
+        "missing": 0,
+        "present": 70
+      }
+    },
+    "newscatcher:A": {
+      "title": {
+        "missing": 0,
+        "present": 0
+      },
+      "url": {
+        "missing": 0,
+        "present": 0
+      },
+      "source": {
+        "missing": 0,
+        "present": 0
+      },
+      "domain": {
+        "missing": 0,
+        "present": 0
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 0
+      },
+      "language": {
+        "missing": 0,
+        "present": 0
+      },
+      "id": {
+        "missing": 0,
+        "present": 0
+      },
+      "story": {
+        "missing": 0,
+        "present": 0
+      },
+      "content_type": {
+        "missing": 0,
+        "present": 0
+      },
+      "country": {
+        "missing": 0,
+        "present": 0
+      },
+      "entities": {
+        "missing": 0,
+        "present": 0
+      },
+      "summary": {
+        "missing": 0,
+        "present": 0
+      }
+    },
+    "google:B": {
+      "title": {
+        "missing": 0,
+        "present": 32
+      },
+      "url": {
+        "missing": 0,
+        "present": 32
+      },
+      "source": {
+        "missing": 0,
+        "present": 32
+      },
+      "domain": {
+        "missing": 0,
+        "present": 32
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 32
+      },
+      "language": {
+        "missing": 0,
+        "present": 32
+      },
+      "summary": {
+        "missing": 0,
+        "present": 32
+      }
+    },
+    "newscatcher:B": {
+      "title": {
+        "missing": 0,
+        "present": 0
+      },
+      "url": {
+        "missing": 0,
+        "present": 0
+      },
+      "source": {
+        "missing": 0,
+        "present": 0
+      },
+      "domain": {
+        "missing": 0,
+        "present": 0
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 0
+      },
+      "language": {
+        "missing": 0,
+        "present": 0
+      },
+      "id": {
+        "missing": 0,
+        "present": 0
+      },
+      "story": {
+        "missing": 0,
+        "present": 0
+      },
+      "content_type": {
+        "missing": 0,
+        "present": 0
+      },
+      "country": {
+        "missing": 0,
+        "present": 0
+      },
+      "entities": {
+        "missing": 0,
+        "present": 0
+      },
+      "summary": {
+        "missing": 0,
+        "present": 0
+      }
+    }
+  },
+  "sample_groups": {
+    "google:A": 20,
+    "google:B": 20
+  }
+}

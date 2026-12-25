@@ -1,0 +1,199 @@
+# Teste de resolução de links intermediários do Google News
+
+- Gerado em: 2026-12-25T13:57:02Z
+- Fonte: `output/pilot_results.json` (`records.google_news`, 125 registros)
+- Critério de seleção: 5 registros de idiomas/veículos diferentes
+  (`_query_language` + `source`): pt/O GLOBO, en/Anthropic, en/Reuters,
+  es/Infobae e fr/BBC.
+- Método: HEAD com redirects (limite 10 redirects, timeout 10s);
+  se não resolvesse, um único GET com `stream=True`, sem ler nem salvar o corpo
+  (resposta fechada antes de qualquer leitura). Sem retries; pausa de 1.0s entre registros.
+- Sem consultas adicionais ao Google News; nenhuma página HTML baixada/armazenada;
+  nenhuma alteração em módulos existentes.
+
+## Resumo
+
+- Resolvido: 0/5
+- Não resolvido: 5/5
+- Inconclusivo: 0/5
+
+## Detalhes por publicação
+
+### 1. OpenAI dará a clientes selecionados acesso a modelos avançados de IA ainda não lançados - O GLOBO
+
+- Veículo (`source`): O GLOBO
+- Idioma da consulta (`_query_language`): pt
+- Publicado em: 2026-12-22T00:43:46Z
+- URL intermediária: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5
+- Código HTTP: 200
+- URL final: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5&hl=en-US&gl=US&ceid=US:en
+- Domínio final: news.google.com
+- Domínios esperados para o veículo (hipótese a verificar): oglobo.globo.com
+- Resultado: **não resolvido**
+
+Tentativas:
+
+- HEAD: HTTP 200 em 0.53s; URL final: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5&hl=en-US&gl=US&ceid=US:en
+- GET: HTTP 200 em 0.31s; URL final: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5&hl=en-US&gl=US&ceid=US:en
+
+Cadeia de redirects (HEAD):
+
+- `302 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5 -> https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Cadeia de redirects (GET):
+
+- `302 https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5 -> https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2UtMWpEbHJvbG03dW9nUVU1VVMwbHZHZ0xzUURHcURKNW5CYkplUWd5TnhFOUZMQ1lwZVVqZExWSTd1RVNhd0hSaXVzeVR2dF9Ndm5oYmJXVnRlLXVaWm1xQ2swb0pnTmRhZlVOczQtQ2MtTk5wUUV0alZ2LVVKaUNaQmdzMksyUmVGNzgtZU1aZXVFVFBzdE1tdFhvS1Rya21FOXFJV3N6QnNZTGdWem1odTktN1BnT0VfMDk1ZGs4RzB2U1IxTVpOMS02b3NhOTlaelAyYk00eGpfSEVN0gHuAUFVX3lxTFBxcDlOSFBHYU9zUGYxR1Joc0ZVT0FINGhyRVExeDVUdm92U2xXd2RXcjA0cUNRN29xLWFjbjFwQ3V5bG9GcnZmMjZZZzh0c0EzWXloYnhCM3pfZEJsNzRMaGNkeGdlWUJ4VTEzdUVyVlY3MWxUYWRnWVBFYy03UzFpbG9mc1l4WUZjcDNETFNPQ0xIUE9hVHhhNjJXTk1tN2NiZUF4eFd5eVE5eXBfLXVTcGx6M21zVGJYeTVRU1dxbXVZNDdXdWtpRnppSFRhZ29WdF9IQkNuS3RvY01MZ2FReDBBeUpQaHpzdXlZS3c?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Observações: URL permaneceu no domínio do Google News após os redirects.
+
+### 27. Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic
+
+- Veículo (`source`): Anthropic
+- Idioma da consulta (`_query_language`): en
+- Publicado em: 2026-12-22T03:31:56Z
+- URL intermediária: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5
+- Código HTTP: 200
+- URL final: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5&hl=en-US&gl=US&ceid=US:en
+- Domínio final: news.google.com
+- Domínios esperados para o veículo (hipótese a verificar): anthropic.com
+- Resultado: **não resolvido**
+
+Tentativas:
+
+- HEAD: HTTP 200 em 0.57s; URL final: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5&hl=en-US&gl=US&ceid=US:en
+- GET: HTTP 200 em 0.48s; URL final: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5&hl=en-US&gl=US&ceid=US:en
+
+Cadeia de redirects (HEAD):
+
+- `302 https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5 -> https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Cadeia de redirects (GET):
+
+- `302 https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5 -> https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Observações: URL permaneceu no domínio do Google News após os redirects.
+
+### 29. OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters
+
+- Veículo (`source`): Reuters
+- Idioma da consulta (`_query_language`): en
+- Publicado em: 2026-12-21T13:54:00Z
+- URL intermediária: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5
+- Código HTTP: 200
+- URL final: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5&hl=en-US&gl=US&ceid=US:en
+- Domínio final: news.google.com
+- Domínios esperados para o veículo (hipótese a verificar): reuters.com
+- Resultado: **não resolvido**
+
+Tentativas:
+
+- HEAD: HTTP 200 em 0.41s; URL final: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5&hl=en-US&gl=US&ceid=US:en
+- GET: HTTP 200 em 0.47s; URL final: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5&hl=en-US&gl=US&ceid=US:en
+
+Cadeia de redirects (HEAD):
+
+- `302 https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5 -> https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Cadeia de redirects (GET):
+
+- `302 https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5 -> https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Observações: URL permaneceu no domínio do Google News após os redirects.
+
+### 84. Elon Musk lanza 4 cursos gratis en Grok University para liderar agentes de IA en 2027 - Infobae
+
+- Veículo (`source`): Infobae
+- Idioma da consulta (`_query_language`): es
+- Publicado em: 2026-12-23T12:07:00Z
+- URL intermediária: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5
+- Código HTTP: 200
+- URL final: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5&hl=en-US&gl=US&ceid=US:en
+- Domínio final: news.google.com
+- Domínios esperados para o veículo (hipótese a verificar): infobae.com
+- Resultado: **não resolvido**
+
+Tentativas:
+
+- HEAD: HTTP 200 em 0.57s; URL final: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5&hl=en-US&gl=US&ceid=US:en
+- GET: HTTP 200 em 0.59s; URL final: https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5&hl=en-US&gl=US&ceid=US:en
+
+Cadeia de redirects (HEAD):
+
+- `302 https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5 -> https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Cadeia de redirects (GET):
+
+- `302 https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5 -> https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTRMYXJWQmx3aENyZWRXc2FmVk5wQ3ZqY3BzODJ2MFNMRXM1Z29kWnV6VHhsYnlyZzBOdmNOcnlxTlZrUGdyVUdTUkhpaGdxZ1l2NUNhOEpkelJzNHpRSlQzVW5nS1Bib05vem9LTHhEUnBEcWpFVGxVb3U3UjNQMGRXZVNKTTM3cC1NWXJjdUZPT09PM1JxOG5WWnN3V29tQ1JKekRQSlNnN3lmUzk5b0xkN1EtZXRpeGYzY0tpVlpSYWhPY2fSAeABQVVfeXFMTjVBU3RMN25iU1RWREh3VnZuUlZGYjBXV0kyMnVXc2Z2M3ptTXBzUXhCRlY3S0ZUdFNES1BVclBYcWtUQ1hWemRsWl9iUWp1TW9mV3JkaE1SNTZoOUt2WjdZQlR4TEQ4Yk5XbklPVW0tandnWDRSWEYzSVl5ODVYS2d4NkFYMnhQQWNBOG0yc0FBdGpZa3ZFeGJqY0tPWVJLWGx4aWRhS2xqTV9mUXZNUzdkS1hTaWlvN0pRNWdVNWk0b3VpUWdZU0pfNXlMdjExZDB0YUt6VzFWRlNEUHlMcE8?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Observações: URL permaneceu no domínio do Google News após os redirects.
+
+### 105. Comment le monde a-t-il changé depuis le lancement de ChatGPT ? - BBC
+
+- Veículo (`source`): BBC
+- Idioma da consulta (`_query_language`): fr
+- Publicado em: 2026-12-22T14:28:28Z
+- URL intermediária: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5
+- Código HTTP: 200
+- URL final: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Domínio final: news.google.com
+- Domínios esperados para o veículo (hipótese a verificar): bbc.com, bbc.co.uk
+- Resultado: **não resolvido**
+
+Tentativas:
+
+- HEAD: HTTP 200 em 0.59s; URL final: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5&hl=en-US&gl=US&ceid=US:en
+- GET: HTTP 200 em 0.6s; URL final: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5&hl=en-US&gl=US&ceid=US:en
+
+Cadeia de redirects (HEAD):
+
+- `302 https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5 -> https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Cadeia de redirects (GET):
+
+- `302 https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5 -> https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWFAyRXgtaWtmVHRRaU1kYnpLaFlCV1Y1Zmx3T1ZmVmlZNGJQRTNxWUlKNmc4VlAxTEJVNGRTUkY0VXBfSTZPcjluT2g0bEFxSm5Eb2Zuam13aXhIUFZj0gFkQVVfeXFMTWRMYmFkRE5wOGJJbWI0bmNWdE9Cc3RlZ2M5b1JnODRZRmc3XzZrWFRWSHBDWXFKaTJ0ejl5aTNoRG1ablpLd2ZkWVZBLU85RzhOeFpxSnlqdURCMVVLb2RsM1Q2Yg?oc=5&hl=en-US&gl=US&ceid=US:en`
+
+Observações: URL permaneceu no domínio do Google News após os redirects.
+
+## Diferenças observadas entre HEAD e GET
+
+- Nenhuma diferença funcional observada nos cinco casos: HEAD e GET retornaram
+  o mesmo código HTTP (200), a mesma URL final (ainda em `news.google.com`,
+  com `hl=en-US&gl=US&ceid=US:en` acrescentados) e a mesma cadeia de um único
+  redirect `302` interno do Google. Nenhum dos dois métodos saiu para o domínio
+  do veículo.
+- Os tempos de resposta foram semelhantes (HEAD: 0,41–0,59s; GET: 0,31–0,60s);
+  a diferença é apenas de latência, sem impacto na resolução.
+- Observação importante: o corpo da resposta do GET **não foi lido** (por
+  desenho do teste — `stream=True` + fechamento imediato), portanto não se pode
+  afirmar, a partir desta sondagem, se a página intermediária do Google News
+  contém a URL original embutida (por exemplo, em markup/link). Essa hipótese
+  não foi testada porque examiná-la exigiria consumir/analisar HTML, o que está
+  fora do escopo e das restrições deste teste (sem scraping, sem armazenar HTML).
+
+## Conclusão: viabilidade como etapa opcional do coletor
+
+**Não viável como resolução por redirects HTTP, nos termos testados.** Nos
+cinco registros selecionados (pt/O GLOBO, en/Anthropic, en/Reuters,
+es/Infobae, fr/BBC), HEAD e GET com redirects (limite de 10, timeout de 10s)
+resultaram em HTTP 200 **dentro de `news.google.com`**, após um único `302`
+interno que apenas acrescenta parâmetros de localidade (`hl/gl/ceid`). Nenhuma
+URL final pertenceu ao domínio do veículo indicado em `source`; logo, por
+redirects HTTP simples, a URL original **não** é obtida — resultado: 0
+resolvidos, 5 não resolvidos, 0 inconclusivos, e nenhum HTTP 429 (a rodada não
+precisou ser interrompida).
+
+Se uma etapa futura de resolução for considerada, ela **não** deve se basear
+apenas em seguir redirects de HEAD/GET. Limites mínimos a impor caso a ideia
+seja retomada por outra via (fora do escopo deste teste):
+
+- Teto de requisições por rodada e por domínio, com intervalo mínimo entre
+  chamadas, sem retries automáticos e parada imediata em HTTP 429;
+- Timeout curto por requisição (ex.: 10s) e limite rígido de redirects;
+- Tratamento de falhas por registro: manter a URL intermediária quando a
+  resolução falhar, registrando o erro sem invalidar o restante da coleta;
+- Validação explícita do domínio final contra o veículo esperado — nunca
+  presumir a URL original a partir de um redirect para um terceiro domínio;
+- Separação clara entre "URL intermediária" e "URL resolvida" no modelo de
+  dados, para não comprometer a deduplicação por URL canônica existente.
+
+Nenhum código de produção foi alterado neste teste.
