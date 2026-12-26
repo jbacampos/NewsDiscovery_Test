@@ -4,4 +4,5 @@ __pycache__/
 .ruff_cache/
 output/*.json
 !output/.gitkeep
+output/pilot_prospective_14d/runs/
 local_secrets.py

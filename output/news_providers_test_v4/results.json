@@ -1,0 +1,2440 @@
+{
+  "meta": {
+    "executed_at_utc": "2026-12-26T11:33:32.430234Z",
+    "window_start_utc": "2026-11-27T00:00:00Z",
+    "window_end_exclusive_utc": "2026-12-04T00:00:00Z",
+    "window_end_exclusive": true,
+    "google_window": {
+      "days": 7,
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-03",
+      "end_offset": "2026-12-04",
+      "start_at": "2026-11-27T00:00:00Z",
+      "end_at": "2026-12-03T23:59:59.999999Z"
+    },
+    "window_note": "Google News: 7 dias completos UTC [2026-11-27, 2026-12-04) via after:/before:. NewsCatcher /search nao documenta datas absolutas (from_date/to_date sao so de /articles; verificado na docs oficial em 2026-12-26): usado search_window=30d (janela movel do instante da chamada, window.from~2026-11-26T11:33Z) + filtro local por published_at; limite 50 truncou a coleta (8/50 no Tema A e 9/50 no Tema B dentro da janela-alvo). Equivalencia NAO afirmada.",
+    "language": "en",
+    "google_limit": 100,
+    "newscatcher_limit": 50,
+    "newscatcher_search_window": "30d",
+    "newscatcher_local_filter": "published_at em [2026-11-27T00:00:00Z, 2026-12-04T00:00:00Z)",
+    "effort": "low",
+    "sample_per_group_max": 20,
+    "known_plan": "platform_free (assinatura v2; sem nova consulta nesta rodada)",
+    "known_balance_before": 9980,
+    "credits_reported_total": null,
+    "credits_notes": "Saldo inicial conhecido (v2): 9980, plano platform_free; credits_per_search {low:1, medium:5, high:10}. As respostas v4 nao informaram creditos; previsao de ate 2 creditos nao confirmada empiricamente; saldo final nao reconsultado (sem consulta extra).",
+    "stopped_429": false,
+    "newscatcher_note": "POST https://api.newscatcherapi.com/news-api/search, x-api-key, payload minimo {q, effort:low, limit:50, languages:[en], search_window:30d}; filtro local por published_at; sem paginacao; sem nova consulta de assinatura.",
+    "google_note": "URLs intermediarias do Google News; nao resolvidas por scraping. Registros preservados sem descarte por similaridade; contagens editoriais usam apenas artigos dentro da janela-alvo.",
+    "docs_checked": "2026-12-26: docs oficiais (news/filters, quickstart, response-fields, articles, stories) - /search sem from_date/to_date (so /articles); search_window relativo; entities = campo Enterprise (include), ausente no plano gratuito."
+  },
+  "searches": {
+    "google:A": {
+      "provider": "google_news",
+      "theme": "A",
+      "query": "new artificial intelligence model launch AI coding agent",
+      "request_url": "https://news.google.com/rss/search",
+      "params": {
+        "hl": "en",
+        "after": "2026-11-27",
+        "before": "2026-12-04"
+      },
+      "window_start_utc": "2026-11-27T00:00:00Z",
+      "window_end_exclusive_utc": "2026-12-04T00:00:00Z",
+      "status_code": 200,
+      "error": null,
+      "returned_count": 64,
+      "in_window_count": 54,
+      "outside_window_count": 10,
+      "articles": [
+        {
+          "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks - IT Pro",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWQ0SWNMdGdMb2hWN1pwZGhYbFB4OXU1ZVV4TW1haXBHa1VnckhiQzhVREQ2VUNIUW9xMHhseXFXU01KeGpVeUlNbU8wY01QcG9tOXNNNnJLb0QzcDhiR0QydXFhci1aZ3BwejVsSFRkeTRyMW9pOTBJbkROTk9UUHR1VE1mNUtYTkhlemxTcUxOeHl6X2VraWowSklWRnV4VFkyQjlhY0lUcmlHdEdfNDRDeGhPaDY3QWprdnlOZHMwS3Z6VXF1bHVKdDFrdXhf?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWQ0SWNMdGdMb2hWN1pwZGhYbFB4OXU1ZVV4TW1haXBHa1VnckhiQzhVREQ2VUNIUW9xMHhseXFXU01KeGpVeUlNbU8wY01QcG9tOXNNNnJLb0QzcDhiR0QydXFhci1aZ3BwejVsSFRkeTRyMW9pOTBJbkROTk9UUHR1VE1mNUtYTkhlemxTcUxOeHl6X2VraWowSklWRnV4VFkyQjlhY0lUcmlHdEdfNDRDeGhPaDY3QWprdnlOZHMwS3Z6VXF1bHVKdDFrdXhf?oc=5",
+          "source": "IT Pro",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks IT Pro",
+          "normalized_title": "aws unveils amazon ergo a new open weight ai model for agentic coding tasks it pro",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUl5V291X1FacC1qcG15cEVHNjl6b2NLelFyLU1TaEVyR1lMaU5QeU9CVzlqY0NPbXRhWVhod1ZKUFFPYnNZdnduUzVMZlhDQ3BMYWV0UVJJczZmSDVUb3c1aE9GM0pzMVRWRnBGNGsyUGhhSU0zX1g4Vk9Ob2psMjlkUmdVR3hVN2pjRDRqelN2WHcxQ2g0dGd6N3VObHk0RERuUHMyZkhpWGtUZDRicnAzMUNoYnVBdzZuM1R6SEVqbHV2LTh0WEI4TDlFUDBaY0NkRU94WQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRUl5V291X1FacC1qcG15cEVHNjl6b2NLelFyLU1TaEVyR1lMaU5QeU9CVzlqY0NPbXRhWVhod1ZKUFFPYnNZdnduUzVMZlhDQ3BMYWV0UVJJczZmSDVUb3c1aE9GM0pzMVRWRnBGNGsyUGhhSU0zX1g4Vk9Ob2psMjlkUmdVR3hVN2pjRDRqelN2WHcxQ2g0dGd6N3VObHk0RERuUHMyZkhpWGtUZDRicnAzMUNoYnVBdzZuM1R6SEVqbHV2LTh0WEI4TDlFUDBaY0NkRU94WQ?oc=5",
+          "source": "SiliconANGLE",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents SiliconANGLE",
+          "normalized_title": "at re invent aws accelerates agentic coding with mathematical bug hunting tools and self learning agents siliconangle",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1doQk93TzRiUWRWeG44bjFTOEZsSHVkeUdUbHlGNEE3MUN6M0ROVVNGZFB4cnVhNktYVy1mYnk4LXNxZHY0SXQzY0NLMEZnMVBJd3lrZE1Scjg2ZkUxUkZMMzdJNW56bXlKaTZ2RnhnQUNiX1Qyc2QtaGdDNEJyZW1NUkp6eXI3ZWNiLU9kNXdSQnBJ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1doQk93TzRiUWRWeG44bjFTOEZsSHVkeUdUbHlGNEE3MUN6M0ROVVNGZFB4cnVhNktYVy1mYnk4LXNxZHY0SXQzY0NLMEZnMVBJd3lrZE1Scjg2ZkUxUkZMMzdJNW56bXlKaTZ2RnhnQUNiX1Qyc2QtaGdDNEJyZW1NUkp6eXI3ZWNiLU9kNXdSQnBJ?oc=5",
+          "source": "Yahoo Finance",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent Yahoo Finance",
+          "normalized_title": "amazon com unveils ergo ai model and agent security tools at aws re invent yahoo finance",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUFhacExBVDZONW42Wm1Lbm8xZ0o4LS1RV1ZmWkRfV1pCeVR2UmFPdzZudTJpSEJuQlZtSGF5MGc5X1RKVWxLQ0xiS3g5Z0twRzBQSDI4MFAxMEM5TzhLUTBVUWdHRWNEQ1k2ejNKbUlTZ2560gF6QVVfeXFMTngzMG5xTkRpRlJBeGpYMTZadENSVHhiUU41U1k2QWhlWjloRDh1V1FqMVJfa3M0QnB5aWszbW9NOEJmUjF3UXF0cVVuUEJMQ1BENzhpanp0R014TFh3LTA1RkJ1cTVGMUJwRkptTzRqa0R2SVBhUTlrRHc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUFhacExBVDZONW42Wm1Lbm8xZ0o4LS1RV1ZmWkRfV1pCeVR2UmFPdzZudTJpSEJuQlZtSGF5MGc5X1RKVWxLQ0xiS3g5Z0twRzBQSDI4MFAxMEM5TzhLUTBVUWdHRWNEQ1k2ejNKbUlTZ2560gF6QVVfeXFMTngzMG5xTkRpRlJBeGpYMTZadENSVHhiUU41U1k2QWhlWjloRDh1V1FqMVJfa3M0QnB5aWszbW9NOEJmUjF3UXF0cVVuUEJMQ1BENzhpanp0R014TFh3LTA1RkJ1cTVGMUJwRkptTzRqa0R2SVBhUTlrRHc?oc=5",
+          "source": "CNBC",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm CNBC",
+          "normalized_title": "nvidia announces nemotron 4 with open model champion huang back at the helm cnbc",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "New Amazon Web Services tool enables app launch in under one minute - Chain Store Age",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTdTMXlwb2h6cDcyLUNKUHd6OXdac0ozVWNhdk1zV196R1RZWTEtaUVsNjhCV0pkQnJ5c1RYclRXQUc2QkZHUVQ4eTAxRG4yWVdaYXB3Z0RXaVFjalRHQW9LUVh2TW9kTGRGcVFmSmFHWEpLZFV2dDVDR19nNk54T2NDRkFKT0otc3kwaWw5RnFSQldC?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQTdTMXlwb2h6cDcyLUNKUHd6OXdac0ozVWNhdk1zV196R1RZWTEtaUVsNjhCV0pkQnJ5c1RYclRXQUc2QkZHUVQ4eTAxRG4yWVdaYXB3Z0RXaVFjalRHQW9LUVh2TW9kTGRGcVFmSmFHWEpLZFV2dDVDR19nNk54T2NDRkFKT0otc3kwaWw5RnFSQldC?oc=5",
+          "source": "Chain Store Age",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "New Amazon Web Services tool enables app launch in under one minute Chain Store Age",
+          "normalized_title": "new amazon web services tool enables app launch in under one minute chain store age",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+          "source": "Beinsure",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon launches Ergo, an US open-weights AI model for coding and agents Beinsure",
+          "normalized_title": "amazon launches ergo an us open weights ai model for coding and agents beinsure",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon’s Ergo targets fast, cheap AI with open weights - The Rundown AI",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKUTBncWdyMzZibC1hOWRlb2V5UFZxRlZBRGcyb2M4Q3ZaTkZyOGhRb0pwTXJBSUhaZXZXMVpUc0Z5aHc1N005dnRDNDAzaUJkam5PakFxS3o0SV9kR3ZTeDNMRjNOVTZlelRRaUw3MEFmRm1Sd3c?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKUTBncWdyMzZibC1hOWRlb2V5UFZxRlZBRGcyb2M4Q3ZaTkZyOGhRb0pwTXJBSUhaZXZXMVpUc0Z5aHc1N005dnRDNDAzaUJkam5PakFxS3o0SV9kR3ZTeDNMRjNOVTZlelRRaUw3MEFmRm1Sd3c?oc=5",
+          "source": "The Rundown AI",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon’s Ergo targets fast, cheap AI with open weights The Rundown AI",
+          "normalized_title": "amazon s ergo targets fast cheap ai with open weights the rundown ai",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Introducing Amazon Ergo: A fast, cost-effective open-weights model About Amazon",
+          "normalized_title": "introducing amazon ergo a fast cost effective open weights model about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVJVXzJGQUVGZlU2dERDZEhJTy1IcE1sNVBFUXFfYVNTZl9mWkU0dFhMRWNrZzNrNzJhZXhvWE5sLVdMWmJ6Ni1vQjZQYXY4dmVfSHQ3THZjUEIzUW5BWDRvejktRG1tZE5lMlZIX1V6WV9tTlBoVFNKQnB4Z3o0WmpHU3VaMUVGWnBYNUstY1pCWDQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVJVXzJGQUVGZlU2dERDZEhJTy1IcE1sNVBFUXFfYVNTZl9mWkU0dFhMRWNrZzNrNzJhZXhvWE5sLVdMWmJ6Ni1vQjZQYXY4dmVfSHQ3THZjUEIzUW5BWDRvejktRG1tZE5lMlZIX1V6WV9tTlBoVFNKQnB4Z3o0WmpHU3VaMUVGWnBYNUstY1pCWDQ?oc=5",
+          "source": "Unite.AI",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing Unite.AI",
+          "normalized_title": "artificial analysis launches tokedex for benchmark based ai routing unite ai",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "A survival guide to the words behind the AI boom - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01RVRucm5xYktrV0V4YVlxZkFLV0o3ODJ1QmktTlcxYndadThBcUZKUjBwSkdfZHBqT1dSSkpFcFVwRmZLblRhZFlZSDlCZzVZRGVzZUlaZnhMd2xpYWp4Zmx5M3NoRllaTUdWNVF3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01RVRucm5xYktrV0V4YVlxZkFLV0o3ODJ1QmktTlcxYndadThBcUZKUjBwSkdfZHBqT1dSSkpFcFVwRmZLblRhZFlZSDlCZzVZRGVzZUlaZnhMd2xpYWp4Zmx5M3NoRllaTUdWNVF3?oc=5",
+          "source": "Business Insider",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "A survival guide to the words behind the AI boom Business Insider",
+          "normalized_title": "a survival guide to the words behind the ai boom business insider",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS Launches Shared Kiro Crew for AI Coding Teams - TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83M3dDR1I5NVk4SklJZkJ0V2xpVmttZTBTQUVUa2w0MDEwbkwtQnBLWjJnNGc1M2djYlloUnhZVWp0dExtdWZUWTYxb3Z0ZjBMMEhfekVVZXBrNU5nUnNDbW9Sa3VBZHJ2YmFpakh6VTg?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83M3dDR1I5NVk4SklJZkJ0V2xpVmttZTBTQUVUa2w0MDEwbkwtQnBLWjJnNGc1M2djYlloUnhZVWp0dExtdWZUWTYxb3Z0ZjBMMEhfekVVZXBrNU5nUnNDbW9Sa3VBZHJ2YmFpakh6VTg?oc=5",
+          "source": "TechRepublic",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "AWS Launches Shared Kiro Crew for AI Coding Teams TechRepublic",
+          "normalized_title": "aws launches shared kiro crew for ai coding teams techrepublic",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS Unveils AI Tools for Single Developer to Run Software Factory - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTR4VG93UFBYV01ObGZGbmxqTEM3SWhpMHVoY2VqaDVMVEdKX1VPNFNYNmd0UWttN3FFb2s5SHJwSnNRMzBRMjJVb2ZseDQ2NVdkRnFpdTYxTGs3UzVtZ2w5X2pubE9IRUdyd3d3T1JONFE3MXI5TTNQR1RkX3ZKRnhERWpBTnpx?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTR4VG93UFBYV01ObGZGbmxqTEM3SWhpMHVoY2VqaDVMVEdKX1VPNFNYNmd0UWttN3FFb2s5SHJwSnNRMzBRMjJVb2ZseDQ2NVdkRnFpdTYxTGs3UzVtZ2w5X2pubE9IRUdyd3d3T1JONFE3MXI5TTNQR1RkX3ZKRnhERWpBTnpx?oc=5",
+          "source": "조선일보",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AWS Unveils AI Tools for Single Developer to Run Software Factory 조선일보",
+          "normalized_title": "aws unveils ai tools for single developer to run software factory",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdna9IBgwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdnaw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdna9IBgwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdnaw?oc=5",
+          "source": "MarkTechPost",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding MarkTechPost",
+          "normalized_title": "amazon releases ergo 1 1t open weight moe model for agentic coding marktechpost",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Nvidia expands open-model ambitions with Nemotron 4, targets next generation of AI agents - Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDh4WHJkSmtSaDRDalJmbTVWOFFNaXVKRC1zRm85aThwUzRvOW5PMG1iZFZuQkhNLTFYZWdsVHpSOUl2YzY3TFhCMENZSjQ5bElzTkZFNVQzbTNJWGkzRTFjZTdlU1lxaS1UZHgyWmJjd3NHTTBSTUZ3RG1JR2lTQm83WlpXSnI2VU56dXJIV1NmbFgtUUtXVzdwN0NVV0lFa2lkX3pvN05ZN04tRzBxd0ViUHBOWU9rYmRaY0tzZm5uZ1JzOVJMVmFRNzAyZ9IB0wFBVV95cUxNNUVNeFJ2YzhxWk5xTERpRTFoTzR2cE1iQlMzeWRqa2ZvZzRSVFVwUm5WbWJGcTIxUkdOb3lnOWtmRzZwSURlMmxHTUdOeVo4bHBWQkJ0OXhSVEpRdzg2WWkwRlVLQjBjTWJELS1PaDcyQnFBclJ5Y3VTOVRBcTFZQ2RqanpPUmtVcWR2X21sUy1CMXhpWXduNmtoTklmMHh1VWdzVzd6cHhJbVVhRUdoNS12UW5ZN3Vmc2ZKNzBHajNiWU8xUUoxSl9XSmhBUlpkb0Nj?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDh4WHJkSmtSaDRDalJmbTVWOFFNaXVKRC1zRm85aThwUzRvOW5PMG1iZFZuQkhNLTFYZWdsVHpSOUl2YzY3TFhCMENZSjQ5bElzTkZFNVQzbTNJWGkzRTFjZTdlU1lxaS1UZHgyWmJjd3NHTTBSTUZ3RG1JR2lTQm83WlpXSnI2VU56dXJIV1NmbFgtUUtXVzdwN0NVV0lFa2lkX3pvN05ZN04tRzBxd0ViUHBOWU9rYmRaY0tzZm5uZ1JzOVJMVmFRNzAyZ9IB0wFBVV95cUxNNUVNeFJ2YzhxWk5xTERpRTFoTzR2cE1iQlMzeWRqa2ZvZzRSVFVwUm5WbWJGcTIxUkdOb3lnOWtmRzZwSURlMmxHTUdOeVo4bHBWQkJ0OXhSVEpRdzg2WWkwRlVLQjBjTWJELS1PaDcyQnFBclJ5Y3VTOVRBcTFZQ2RqanpPUmtVcWR2X21sUy1CMXhpWXduNmtoTklmMHh1VWdzVzd6cHhJbVVhRUdoNS12UW5ZN3Vmc2ZKNzBHajNiWU8xUUoxSl9XSmhBUlpkb0Nj?oc=5",
+          "source": "Firstpost",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Nvidia expands open-model ambitions with Nemotron 4, targets next generation of AI agents Firstpost",
+          "normalized_title": "nvidia expands open model ambitions with nemotron 4 targets next generation of ai agents firstpost",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ29RNFlBeVhFNzJTNVg1Y25JQlhKWlI4VHpIallBVkpkYmEySDJ0cjZ1akNmQXJfS21vLVpIaGNDRmJNZGR3RThkNGk4SUs3TkRVYjlqNUJfa2R4NTNjYzVpYm5fS2tnODR3SS13NGZ6NW5jVXl3bUduTHZ2UE5uTE84Vk9aODFmMXJYSnBWUXQ0VVpqN2VNdktVUzZ1czdXalgtQS1vNkZFQnRBNlhSbWtIYW1GdUN3WmpsQ2Zmck5wNFlQUHlXVXZtdw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ29RNFlBeVhFNzJTNVg1Y25JQlhKWlI4VHpIallBVkpkYmEySDJ0cjZ1akNmQXJfS21vLVpIaGNDRmJNZGR3RThkNGk4SUs3TkRVYjlqNUJfa2R4NTNjYzVpYm5fS2tnODR3SS13NGZ6NW5jVXl3bUduTHZ2UE5uTE84Vk9aODFmMXJYSnBWUXQ0VVpqN2VNdktVUzZ1czdXalgtQS1vNkZFQnRBNlhSbWtIYW1GdUN3WmpsQ2Zmck5wNFlQUHlXVXZtdw?oc=5",
+          "source": "SiliconANGLE",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents SiliconANGLE",
+          "normalized_title": "subquadratic releases savant ai model to bring low cost ultra long context reasoning to agents siliconangle",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Anthropic Denies Training Claude to Sabotage Users’ Work - Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
+          "source": "Unite.AI",
+          "domain": "news.google.com",
+          "published_at": "2026-11-27T08:00:00Z",
+          "summary": "Anthropic Denies Training Claude to Sabotage Users’ Work Unite.AI",
+          "normalized_title": "anthropic denies training claude to sabotage users work unite ai",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yQ1lQdWJXYUFncEZLQUdra3ZCSmNiZGNadkhJR3BuT2UzOUFpeW5WcXJzYVBOM3lpbi1STlNfajA3bFJNSGMxcFJPa1FiQWRESUV5WWh6Nm81b19QM1E5VjZBZXNlenpvcUYxRmtJVG1hV0Z1Qkh1RllxNVU3QQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yQ1lQdWJXYUFncEZLQUdra3ZCSmNiZGNadkhJR3BuT2UzOUFpeW5WcXJzYVBOM3lpbi1STlNfajA3bFJNSGMxcFJPa1FiQWRESUV5WWh6Nm81b19QM1E5VjZBZXNlenpvcUYxRmtJVG1hV0Z1Qkh1RllxNVU3QQ?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster About Amazon",
+          "normalized_title": "kiro launches a shared self learning ai workspace to help teams ship software faster about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "New Relic unveils cloud SAP observability plus AWS integrations for incident response and AI coding - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMVZJcHl0RjA1RS13SFJpanZyZmMtU0VSeGVPMTYtRU14VEVYY08zTWRoem42UXV6U2NsTWlGM3lSaTVhNGlONk14MEk4RUJNN1hzUU5QX2xxYUVDc1FmYVpUd2drRjNhLU5nYWpEVG1NQWpaUXdUejdpSkxOc3JQczU0Vlk0dHZZdEpXbEhhR3UwTmVvVmJYMDVKQjNXRDdmZmZ2NnN5M3Jya0J1Z3N2WjljdC05cFZKbFhZNVFDSzhLNWRaMWk4emVDbUszVVNpaGc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMVZJcHl0RjA1RS13SFJpanZyZmMtU0VSeGVPMTYtRU14VEVYY08zTWRoem42UXV6U2NsTWlGM3lSaTVhNGlONk14MEk4RUJNN1hzUU5QX2xxYUVDc1FmYVpUd2drRjNhLU5nYWpEVG1NQWpaUXdUejdpSkxOc3JQczU0Vlk0dHZZdEpXbEhhR3UwTmVvVmJYMDVKQjNXRDdmZmZ2NnN5M3Jya0J1Z3N2WjljdC05cFZKbFhZNVFDSzhLNWRaMWk4emVDbUszVVNpaGc?oc=5",
+          "source": "SiliconANGLE",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "New Relic unveils cloud SAP observability plus AWS integrations for incident response and AI coding SiliconANGLE",
+          "normalized_title": "new relic unveils cloud sap observability plus aws integrations for incident response and ai coding siliconangle",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business Bloomberg.com",
+          "normalized_title": "amazon angles to take on nvidia with its own ai chip business bloomberg com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Ergo enters open-weight AI race with 1.1-trillion-parameter model - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVFBNcXZDcGpDSHZoaDA0M0pmeVJhSkc4NzkwSm5YbFM5TkpIb1M2Umltb2ZuZW9ab0RZVlNPV0lNVG8wZWl2Z1NINHhLdHYwWXRYTXh0alFwZnJ2enp4SEpRaFRzM0tyOTJiNC1aS21jbmU1WUdrM25NQzNmZk1BTUwwVE1qcy0wY0h3WWUtOGhsOVoxaUVsR2Rqc2dNLVR6R1dTSE1tM2RKRS1YZWRUdm16cW9kaWtOTzV1UjZ4bURFSXRpbTctcGxYNkFoYlp4ZDREQ0YzQl9rd3pRdzhyNtIB5gFBVV95cUxQVHhHWlFkWFJyU29aQXpReU9RUGJzV0x5RGJrQVJUblRUVlcwYTdpZFFCZWhoSkpGRkRRNDZnNWJOWGN2aXg3SnZaalRaTnNPQWQ0MnBSR0l0OUxaVlFzanFyT21KTW9RU1ZSaVdFRG5qMkdpZm5KZTdzTDNBM2FJNmZJRjNzY25Td1I0VkNaYjktd3dQc08wUXZ6VzJLT3p1ZU1Ocm52RldwOVVmWmtpM3F2MFRHeUVJSlZPUHZNWkdPRC1wakZ2S2paSHhjU0RtTVhEZG1FQ2huVVVxNHdPMlFUZmJRZw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVFBNcXZDcGpDSHZoaDA0M0pmeVJhSkc4NzkwSm5YbFM5TkpIb1M2Umltb2ZuZW9ab0RZVlNPV0lNVG8wZWl2Z1NINHhLdHYwWXRYTXh0alFwZnJ2enp4SEpRaFRzM0tyOTJiNC1aS21jbmU1WUdrM25NQzNmZk1BTUwwVE1qcy0wY0h3WWUtOGhsOVoxaUVsR2Rqc2dNLVR6R1dTSE1tM2RKRS1YZWRUdm16cW9kaWtOTzV1UjZ4bURFSXRpbTctcGxYNkFoYlp4ZDREQ0YzQl9rd3pRdzhyNtIB5gFBVV95cUxQVHhHWlFkWFJyU29aQXpReU9RUGJzV0x5RGJrQVJUblRUVlcwYTdpZFFCZWhoSkpGRkRRNDZnNWJOWGN2aXg3SnZaalRaTnNPQWQ0MnBSR0l0OUxaVlFzanFyT21KTW9RU1ZSaVdFRG5qMkdpZm5KZTdzTDNBM2FJNmZJRjNzY25Td1I0VkNaYjktd3dQc08wUXZ6VzJLT3p1ZU1Ocm52RldwOVVmWmtpM3F2MFRHeUVJSlZPUHZNWkdPRC1wakZ2S2paSHhjU0RtTVhEZG1FQ2huVVVxNHdPMlFUZmJRZw?oc=5",
+          "source": "Business Standard",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon Ergo enters open-weight AI race with 1.1-trillion-parameter model Business Standard",
+          "normalized_title": "amazon ergo enters open weight ai race with 1 1 trillion parameter model business standard",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Tools Now Help Set Employee Salaries and Pay Raises - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WFdveGxuOFFoWHNLMExuRVk2TnFsYjhyTHhKM00xQ3U0ZkdoNU93ZTlxdERSUkJlQ1QweC1HWk1OQkkzbjRCUkozQTRvQldDNlFoODlYNTBZNEpQcDV5WDdxb2ZuaUtxdi1ZR2lqNkhjZVFyNVM4?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WFdveGxuOFFoWHNLMExuRVk2TnFsYjhyTHhKM00xQ3U0ZkdoNU93ZTlxdERSUkJlQ1QweC1HWk1OQkkzbjRCUkozQTRvQldDNlFoODlYNTBZNEpQcDV5WDdxb2ZuaUtxdi1ZR2lqNkhjZVFyNVM4?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AI Tools Now Help Set Employee Salaries and Pay Raises Emergent",
+          "normalized_title": "ai tools now help set employee salaries and pay raises emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon announces Ergo open-weight AI model for software development workflows - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTdTeTdnZllpUTR3cjctZkx5X0FUVlNKaFluVDZWcXhJdkJGa2QzRWtFTFFmMGxueHZTeG9ZSkdITjhiSUdINVRCTWdhUGJwYmk0Q2Q5cGZ3OGhBYUREcUtGc21nb0J4WUlLSGlQQ080VExrcERkc3BHNlIyWjREU1F0RUpmaUxWM3FaQThxNmdtcmVwTkU5YVFFc2Z5LXd1eC1BMU1kNVBqc3dxOHZQUEh3djJDZ9IBuwFBVV95cUxPYmo2eXE4dU0wTWZ3NzkzTmVXSjY0bkF1WC02bl9GTUNQMnF1aFRsRWxjZkdFOVhBb05WMGF0eEk5NXNUYS15TldIRmxvb3ZCcGEwOUlaZnJKeFdLaEd5YmVXU2Nwc1Z5OTVmQlh0bG1SZzl2OEFqN1Q1aHB5cDktakItbE8yTXB0Zlp4UE5aLXk3U21zVnZBNnV0WEM2c2V1TkV3NXg3TGdHQmwxME92YlI1UTJTYUpoVGc0?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTdTeTdnZllpUTR3cjctZkx5X0FUVlNKaFluVDZWcXhJdkJGa2QzRWtFTFFmMGxueHZTeG9ZSkdITjhiSUdINVRCTWdhUGJwYmk0Q2Q5cGZ3OGhBYUREcUtGc21nb0J4WUlLSGlQQ080VExrcERkc3BHNlIyWjREU1F0RUpmaUxWM3FaQThxNmdtcmVwTkU5YVFFc2Z5LXd1eC1BMU1kNVBqc3dxOHZQUEh3djJDZ9IBuwFBVV95cUxPYmo2eXE4dU0wTWZ3NzkzTmVXSjY0bkF1WC02bl9GTUNQMnF1aFRsRWxjZkdFOVhBb05WMGF0eEk5NXNUYS15TldIRmxvb3ZCcGEwOUlaZnJKeFdLaEd5YmVXU2Nwc1Z5OTVmQlh0bG1SZzl2OEFqN1Q1aHB5cDktakItbE8yTXB0Zlp4UE5aLXk3U21zVnZBNnV0WEM2c2V1TkV3NXg3TGdHQmwxME92YlI1UTJTYUpoVGc0?oc=5",
+          "source": "TechGig",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Amazon announces Ergo open-weight AI model for software development workflows TechGig",
+          "normalized_title": "amazon announces ergo open weight ai model for software development workflows techgig",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Flint 1.1 arrives, the local coding model that now works in Claude Code - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSDhHU05yTXRrQ0NLcWFHZVluSjdWZ253cElHY2RtQW1kSnVPM05VeTlLOGNiV09ORFJHUmlkQklTZXotUFJiR1RVZFVhaG5TVTdrZkhBSGJfT1dZVDZVRFNadHNuX0d3a3ZfX01TWktSeUc0aF9pVGZZcEE3SU5hM1hIeFlSNEJfWGV1VmJtRFNHYzZhZkE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSDhHU05yTXRrQ0NLcWFHZVluSjdWZ253cElHY2RtQW1kSnVPM05VeTlLOGNiV09ORFJHUmlkQklTZXotUFJiR1RVZFVhaG5TVTdrZkhBSGJfT1dZVDZVRFNadHNuX0d3a3ZfX01TWktSeUc0aF9pVGZZcEE3SU5hM1hIeFlSNEJfWGV1VmJtRFNHYzZhZkE?oc=5",
+          "source": "Pasquale Pillitteri",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Flint 1.1 arrives, the local coding model that now works in Claude Code Pasquale Pillitteri",
+          "normalized_title": "flint 1 1 arrives the local coding model that now works in claude code pasquale pillitteri",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon launches Ergo open-weight AI model and Trainium3SR chip to take on OpenAI and Anthropic - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDNVUmI1YWR6NG52dU50eUlnaVR6RGpYS0dtMk0wX2tReC0tSm9BYUxHRzNQR0tETDFBRmI3OU83algxXzlyeGpLcUhnR2t4a2toZHB5Y2lyengwTzA2TTlMemwtVUZIdEtfX1MxTVlkVnpSTEozc0luRE1rRURNbE9hTUtfaFh2WWtzMW9kSTBxNjFEREZOa0N1dm9namxBMElpZlJ4OUFXMUliaElzeU5nQ19kQ0dNSnl2a1BqdHJnLTlaaXI4VDVTLXFxSFNlUm8zSWNXLWZhZ9IB3wFBVV95cUxNY0QyUV9MdGhkOXZxSHczVFdfMTJSb0VsdHVlYXFhOW9UdEwxSmRMOU05NmpZTW1lVVVXM2xuaTFsclBYcXF3ZUhST053QnpJZnM1T255RWo1SUFMRGdMOXM0RmluQ2lJblczTFNadTJON19zYktUUFVLdXZrUFdtY3FoQlFmMVV2bUNNbmRzbTNvTWVlVUJRVW1qZUR6aFVqWWplLVktQTJpNUNTMFN6TTBrd0I5cFpRMUJKZDkzRUg0elliVmRMWi1jcVJSQkd4ZE9acUpaNVZ4a0xiRFRn?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDNVUmI1YWR6NG52dU50eUlnaVR6RGpYS0dtMk0wX2tReC0tSm9BYUxHRzNQR0tETDFBRmI3OU83algxXzlyeGpLcUhnR2t4a2toZHB5Y2lyengwTzA2TTlMemwtVUZIdEtfX1MxTVlkVnpSTEozc0luRE1rRURNbE9hTUtfaFh2WWtzMW9kSTBxNjFEREZOa0N1dm9namxBMElpZlJ4OUFXMUliaElzeU5nQ19kQ0dNSnl2a1BqdHJnLTlaaXI4VDVTLXFxSFNlUm8zSWNXLWZhZ9IB3wFBVV95cUxNY0QyUV9MdGhkOXZxSHczVFdfMTJSb0VsdHVlYXFhOW9UdEwxSmRMOU05NmpZTW1lVVVXM2xuaTFsclBYcXF3ZUhST053QnpJZnM1T255RWo1SUFMRGdMOXM0RmluQ2lJblczTFNadTJON19zYktUUFVLdXZrUFdtY3FoQlFmMVV2bUNNbmRzbTNvTWVlVUJRVW1qZUR6aFVqWWplLVktQTJpNUNTMFN6TTBrd0I5cFpRMUJKZDkzRUg0elliVmRMWi1jcVJSQkd4ZE9acUpaNVZ4a0xiRFRn?oc=5",
+          "source": "Livemint",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon launches Ergo open-weight AI model and Trainium3SR chip to take on OpenAI and Anthropic Livemint",
+          "normalized_title": "amazon launches ergo open weight ai model and trainium3sr chip to take on openai and anthropic livemint",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWtwVWpEM21TRWZTOVp0aEF5TXY3UWhWdGxfeldRQXctclZUZmxXTVBZVGNsWlkxdHVXeVlQMnFPTVZhVkpSR1E4encxSFhocDBXQW1Ca0o5ekpHa1pncHFzUVRnOWtVTmtKOTBpblZReC1DUGNxa25RX21VOG1HdFVBMzF4M0k?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWtwVWpEM21TRWZTOVp0aEF5TXY3UWhWdGxfeldRQXctclZUZmxXTVBZVGNsWlkxdHVXeVlQMnFPTVZhVkpSR1E4encxSFhocDBXQW1Ca0o5ekpHa1pncHFzUVRnOWtVTmtKOTBpblZReC1DUGNxa25RX21VOG1HdFVBMzF4M0k?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed About Amazon",
+          "normalized_title": "aws continuum now provides end to end security for ai agents and software at machine speed about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Personal AI agents arrive in EU as OpenAI launches Dots in Europe - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUk5ycWFYNk9IRWRuYzc2SFgtU2VzNmN5OUs4azFrZk1abUJmNVB0ejBXRi1odTNYQjJXWW5Tem15UHUzQnZlS0paTElIRVpSc0d2OFBZekliczUwU2JoRHFYMFVqd1c1YVlDcGhKOFJSdTdFVjZmeDc3S2t1bmx1eS1sdGlNRzRFdWo1RGJfRXBKODA2OVpvMjJ4dU1WWVc1Wl9xTml0RUZWQlJPNzlab05odzh5SjA5WV9BNFdkMFBiSDl3TU94TGQ5OEZqQWVXbmVuSmhHOFZUYXpXZnVtLVlB0gHnAUFVX3lxTE1GR2stcXQyWXZfM2R5WERwYTFZcUZ0Mll6U3lvbnpDU3E0bThKLUZHYzFwTHJ2Qi0zWjVId0Voek4xUUphVUtDUmljUkNGRGYxSjRhMXRldnZ2TUtWWXFNYnptSHZDbGxISFgwUGhGLXRYVDI1clQ2SjFfQ3EwZU1LMzFDTU9tanpNcmpMdWJPLTN5akJzQWpqTEhDeE40Mm9vMkdwOFhPa3BqX1VGb0M1MmhFZ2Izcmk0WW14dXowNlhIS2tnZTQ5OExEa25Eci0zeU5yZHpWcXRXSjBSNFpPci0tSW9Ebw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUk5ycWFYNk9IRWRuYzc2SFgtU2VzNmN5OUs4azFrZk1abUJmNVB0ejBXRi1odTNYQjJXWW5Tem15UHUzQnZlS0paTElIRVpSc0d2OFBZekliczUwU2JoRHFYMFVqd1c1YVlDcGhKOFJSdTdFVjZmeDc3S2t1bmx1eS1sdGlNRzRFdWo1RGJfRXBKODA2OVpvMjJ4dU1WWVc1Wl9xTml0RUZWQlJPNzlab05odzh5SjA5WV9BNFdkMFBiSDl3TU94TGQ5OEZqQWVXbmVuSmhHOFZUYXpXZnVtLVlB0gHnAUFVX3lxTE1GR2stcXQyWXZfM2R5WERwYTFZcUZ0Mll6U3lvbnpDU3E0bThKLUZHYzFwTHJ2Qi0zWjVId0Voek4xUUphVUtDUmljUkNGRGYxSjRhMXRldnZ2TUtWWXFNYnptSHZDbGxISFgwUGhGLXRYVDI1clQ2SjFfQ3EwZU1LMzFDTU9tanpNcmpMdWJPLTN5akJzQWpqTEhDeE40Mm9vMkdwOFhPa3BqX1VGb0M1MmhFZ2Izcmk0WW14dXowNlhIS2tnZTQ5OExEa25Eci0zeU5yZHpWcXRXSjBSNFpPci0tSW9Ebw?oc=5",
+          "source": "The Economic Times",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Personal AI agents arrive in EU as OpenAI launches Dots in Europe The Economic Times",
+          "normalized_title": "personal ai agents arrive in eu as openai launches dots in europe the economic times",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFajVsVHBGejQyRGl4ejdaYi1fMFVXb2h6MHVYd2VBejE4Q1k5N1pvaC1UajVoWFlEYmo4bnRSVFJhMEVaRnRZZFlFOEdocHdPdkxGUHNPM0NmV2NiQUtHZEpHT3ZMeUhyU2NvNzM2cG95Ujk3UVBtWHhIbw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFajVsVHBGejQyRGl4ejdaYi1fMFVXb2h6MHVYd2VBejE4Q1k5N1pvaC1UajVoWFlEYmo4bnRSVFJhMEVaRnRZZFlFOEdocHdPdkxGUHNPM0NmV2NiQUtHZEpHT3ZMeUhyU2NvNzM2cG95Ujk3UVBtWHhIbw?oc=5",
+          "source": "Decrypt",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "What Is Qwen? A Guide to Alibaba’s AI Model Family Decrypt",
+          "normalized_title": "what is qwen a guide to alibaba s ai model family decrypt",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Nvidia launches Nemotron 4 as Jensen Huang returns as CEO: What the new AI models can do? - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXlVekhmNHdVdURzYlppd1Z0ZkE0ZW02czhSSklxYlRkY3NuUldmRFE4cldWcXdLSlJxbjB5R0QwVHZQUTBJbFlUOU1HMm1aWmtLMDNUWjIyRmJyZGFRQ3FNd29qTVk5RHZac2ZsZEtha2xKWXJtTEFPdmsyVTlwZkxtLVhid2RMWHB5anJLX0xEVThod0UyUnNybDJxMkgzdEU4RkJDbE9IcjAxRS1ZWGs5N0VIX1M2LW04d3ZraklpT2c1U0R2dVVTNEJEVnA40gHWAUFVX3lxTE1KYUc0Z2ZCNmhVenlXU05Jb2poLVhscmZhNkFTVW5lQUV4SDg1andpZ1F5QTAxU25sU0E5aXc4TUZ6clVKaUc3eWZWYmwtbGtGR2YzVVdJZlRoN2JsTjZFWnUtdHJGRlFZSE9hT29jWnJkY2Z3WmNuYTE4eXVCaWZuZkpkTHV3dWdoMW9rRVNRWlZmN3B6WUpYVXl5UTFuWnpWeXczbjJRSTFGWmJMMHo2c2c2RG9BSHRPLUgxSDYtMU5zb0VhaTlMWjdoNTQ0S0JFellia1E?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXlVekhmNHdVdURzYlppd1Z0ZkE0ZW02czhSSklxYlRkY3NuUldmRFE4cldWcXdLSlJxbjB5R0QwVHZQUTBJbFlUOU1HMm1aWmtLMDNUWjIyRmJyZGFRQ3FNd29qTVk5RHZac2ZsZEtha2xKWXJtTEFPdmsyVTlwZkxtLVhid2RMWHB5anJLX0xEVThod0UyUnNybDJxMkgzdEU4RkJDbE9IcjAxRS1ZWGs5N0VIX1M2LW04d3ZraklpT2c1U0R2dVVTNEJEVnA40gHWAUFVX3lxTE1KYUc0Z2ZCNmhVenlXU05Jb2poLVhscmZhNkFTVW5lQUV4SDg1andpZ1F5QTAxU25sU0E5aXc4TUZ6clVKaUc3eWZWYmwtbGtGR2YzVVdJZlRoN2JsTjZFWnUtdHJGRlFZSE9hT29jWnJkY2Z3WmNuYTE4eXVCaWZuZkpkTHV3dWdoMW9rRVNRWlZmN3B6WUpYVXl5UTFuWnpWeXczbjJRSTFGWmJMMHo2c2c2RG9BSHRPLUgxSDYtMU5zb0VhaTlMWjdoNTQ0S0JFellia1E?oc=5",
+          "source": "Livemint",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Nvidia launches Nemotron 4 as Jensen Huang returns as CEO: What the new AI models can do? Livemint",
+          "normalized_title": "nvidia launches nemotron 4 as jensen huang returns as ceo what the new ai models can do livemint",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "New DeepMind Chief Reveals for First Time: Gemini's Strong Comeback Rests on \"AI Building AI\" - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLNC1iSTlteXZXTEZ5TERLMUdPOHJDZ19uZjFIRXRmUWZBYWNCWXd0S1p4ZHlxa0xENUpHeGVJa3k3SzBBc3dWendRU1JWbHZhX3pnOUVMcnJMMWhIS2YzWV9jV2ZXSVpKUjltaDl0dFdCa3pJX2c?oc=5",
+          "source": "BigGo Finance",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "New DeepMind Chief Reveals for First Time: Gemini's Strong Comeback Rests on \"AI Building AI\" BigGo Finance",
+          "normalized_title": "new deepmind chief reveals for first time gemini s strong comeback rests on ai building ai biggo finance",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSYmxHb01sd2pkZ0lXYTJ2Wl9CVVQ0R01VT0VyLTc5azNEbndFMmlPUDNlcTVpT1I0OEVLUHZQOGRxYjl1cGN5cGtYR0FsUUkwRTlPc2o4amVpVko5VVFTdXQ4VGFPTUNPUXhBWlBRdmxEeGZqYU1KbjRqRGRYZw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSYmxHb01sd2pkZ0lXYTJ2Wl9CVVQ0R01VT0VyLTc5azNEbndFMmlPUDNlcTVpT1I0OEVLUHZQOGRxYjl1cGN5cGtYR0FsUUkwRTlPc2o4amVpVko5VVFTdXQ4VGFPTUNPUXhBWlBRdmxEeGZqYU1KbjRqRGRYZw?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AWS and OpenAI partner to help enterprises secure, build, and scale AI About Amazon",
+          "normalized_title": "aws and openai partner to help enterprises secure build and scale ai about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI About Amazon",
+          "normalized_title": "aws and anthropic extend partnership to help even more organizations expand their use of ai about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Kimi vs. Qwen: Benchmarks, Pricing, and Coding - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSVFfcVRfWk5RVTZ5N000ZE1TdEE5NHhVaHdUSmNmcVE0dnNkaTFZMXR3Z0xKUWlWRmJuYU54c2dLTDJGMHB2dm9lTVFDSnc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSVFfcVRfWk5RVTZ5N000ZE1TdEE5NHhVaHdUSmNmcVE0dnNkaTFZMXR3Z0xKUWlWRmJuYU54c2dLTDJGMHB2dm9lTVFDSnc?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Kimi vs. Qwen: Benchmarks, Pricing, and Coding Emergent",
+          "normalized_title": "kimi vs qwen benchmarks pricing and coding emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon unveils Ergo, custom hardware to fuel agentic cloud era - YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVS1oeEltcHViRmxFdTEzc0xadlBhbm1Da1VJWHBoMkpsaHRjczdham5LcllPTFpfQjA1NXJqTFB2bzVyTE1QRDRzekFoSXBEVTE3N2h5MlczbHkwVnpSTV9zcVhPOFVYWDNvenplYUIzdEt2SDVBWkJ2ZUFwaEg0Y0lGRFQzMTAxWTFtTDJ0ejI4eTBoUlE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVS1oeEltcHViRmxFdTEzc0xadlBhbm1Da1VJWHBoMkpsaHRjczdham5LcllPTFpfQjA1NXJqTFB2bzVyTE1QRDRzekFoSXBEVTE3N2h5MlczbHkwVnpSTV9zcVhPOFVYWDNvenplYUIzdEt2SDVBWkJ2ZUFwaEg0Y0lGRFQzMTAxWTFtTDJ0ejI4eTBoUlE?oc=5",
+          "source": "YourStory.com",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon unveils Ergo, custom hardware to fuel agentic cloud era YourStory.com",
+          "normalized_title": "amazon unveils ergo custom hardware to fuel agentic cloud era yourstory com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Elon Musk Criticizes AI Pioneer Yann LeCun in Public Spat - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ISzVqZkg5ckRXQmxYN0dvWjVteUxfOURESjFiNUhES3ctNmZ4RWJuRlJvMmdCajFoMmFreDI0N0stbUM2UVBNSEtlckFhNjFTTXFOM1lvbUh4emxLeXVwX2RSZHNQaC1CNUlSVEp6ZDhwb2kxWEE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ISzVqZkg5ckRXQmxYN0dvWjVteUxfOURESjFiNUhES3ctNmZ4RWJuRlJvMmdCajFoMmFreDI0N0stbUM2UVBNSEtlckFhNjFTTXFOM1lvbUh4emxLeXVwX2RSZHNQaC1CNUlSVEp6ZDhwb2kxWEE?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "Elon Musk Criticizes AI Pioneer Yann LeCun in Public Spat Emergent",
+          "normalized_title": "elon musk criticizes ai pioneer yann lecun in public spat emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS rebuilding its stack to position the agent as the customer - ARNnet",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTlCS0ZhQkFpdlpCNUhXeVlpYl9Mc09NekJqTVZ3UURNZXdDYkJxclRSOElVeVl5WkdGazlkWW8wOUxwSkplT0N0TFhXWHRwdjM0c2RGVENPSmNVeEFDNkZNaVB1NjZHNWs3WU44dklpdHBpU21kVFExdFBGYjRyWkpwV25jV2dfSnBrQkV2MmdMX0RtS2V4MlB6cTFqYUhObWdodUFnRF9kT253ZVE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTlCS0ZhQkFpdlpCNUhXeVlpYl9Mc09NekJqTVZ3UURNZXdDYkJxclRSOElVeVl5WkdGazlkWW8wOUxwSkplT0N0TFhXWHRwdjM0c2RGVENPSmNVeEFDNkZNaVB1NjZHNWs3WU44dklpdHBpU21kVFExdFBGYjRyWkpwV25jV2dfSnBrQkV2MmdMX0RtS2V4MlB6cTFqYUhObWdodUFnRF9kT253ZVE?oc=5",
+          "source": "ARNnet",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "AWS rebuilding its stack to position the agent as the customer ARNnet",
+          "normalized_title": "aws rebuilding its stack to position the agent as the customer arnnet",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Kimi K3 vs. Claude Fable 5: Open Weights vs. Frontier AI - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zVU9Da3lGbEFTM1NlczFVelNhM1ZhUHVYazNnLUgtS0d5cThfUnFtcjNaOHdNV2FMS1d6Ym5pcDhWR3Z5SlkxOEljNlR4VXBLMS1ycTZMeUFqZ3JQbVBPeQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zVU9Da3lGbEFTM1NlczFVelNhM1ZhUHVYazNnLUgtS0d5cThfUnFtcjNaOHdNV2FMS1d6Ym5pcDhWR3Z5SlkxOEljNlR4VXBLMS1ycTZMeUFqZ3JQbVBPeQ?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-11-27T08:00:00Z",
+          "summary": "Kimi K3 vs. Claude Fable 5: Open Weights vs. Frontier AI Emergent",
+          "normalized_title": "kimi k3 vs claude fable 5 open weights vs frontier ai emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Bionic Eye Breakthrough Could Help Restore Sight - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4WFpoR3BVN3U4bFRsQ3dvcUhtR0FZMF9aNHRxSUxKQUpIQUNEVG12YldVeUxZR2tkWE9vWHJIajRVaDFFdUIxYVctLXdtOGZQczRPSllqcnN5SWVIWFJvZE81M1pMdUpIWE5FTzI1UXJMYU5lc3FTRlV3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4WFpoR3BVN3U4bFRsQ3dvcUhtR0FZMF9aNHRxSUxKQUpIQUNEVG12YldVeUxZR2tkWE9vWHJIajRVaDFFdUIxYVctLXdtOGZQczRPSllqcnN5SWVIWFJvZE81M1pMdUpIWE5FTzI1UXJMYU5lc3FTRlV3?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI Bionic Eye Breakthrough Could Help Restore Sight Emergent",
+          "normalized_title": "ai bionic eye breakthrough could help restore sight emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "GitHub Copilot code review launches new multi-agent tiers - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdm00MHRUS1BKX1RxakxsUFdPUjlnQVVYeW90Q21PX2pGYUVISTl0cmR4XzI2TjNmOHEyM0g3dVVNd2kwaEFiSHBwdTF3Sm9KdnU4T2dzSVVfZTRsWjljRENOeGJNYWE4ZU9NVGFXemZocGpnSXgxTnhreXltdnNJcm41QURjQkNVVHBIQkduS0g0dlV6a1pDQ3F4NNIBoAFBVV95cUxONVNKMlY2ckd6aHVGMjkteVAxbkVJQWRCUnE1cTFSMzdDczVEeXJ6Z25JZ2xScDhmY2RKeV9zSXJselFjMm5lcFIzVEEyRHkyb3Q4WDVRUEVOVFBjaGxDRWtSX2hSRnhDeGstZ2t5bHUxbWVIQk9CMHpOejNiaWEtYnJsaFVkRWo4MGdBbHdQRENlOGRCWFM3U1dXQTZNcllX?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdm00MHRUS1BKX1RxakxsUFdPUjlnQVVYeW90Q21PX2pGYUVISTl0cmR4XzI2TjNmOHEyM0g3dVVNd2kwaEFiSHBwdTF3Sm9KdnU4T2dzSVVfZTRsWjljRENOeGJNYWE4ZU9NVGFXemZocGpnSXgxTnhreXltdnNJcm41QURjQkNVVHBIQkduS0g0dlV6a1pDQ3F4NNIBoAFBVV95cUxONVNKMlY2ckd6aHVGMjkteVAxbkVJQWRCUnE1cTFSMzdDczVEeXJ6Z25JZ2xScDhmY2RKeV9zSXJselFjMm5lcFIzVEEyRHkyb3Q4WDVRUEVOVFBjaGxDRWtSX2hSRnhDeGstZ2t5bHUxbWVIQk9CMHpOejNiaWEtYnJsaFVkRWo4MGdBbHdQRENlOGRCWFM3U1dXQTZNcllX?oc=5",
+          "source": "TechGig",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "GitHub Copilot code review launches new multi-agent tiers TechGig",
+          "normalized_title": "github copilot code review launches new multi agent tiers techgig",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Sonnet 4.6 vs Opus 4.6: Is the Cheaper Model Good Enough? - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XVzBsVTJnOFBBTmNfdWl5c1JMd3hLbU9aWEJzd1czVzVoU0k0cnkwNWhDNG9lRzhjbjN1eVE0d0xfYkRScWNqTGdGMmc4aTFKbnFyaGJDOWNpWUNi?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XVzBsVTJnOFBBTmNfdWl5c1JMd3hLbU9aWEJzd1czVzVoU0k0cnkwNWhDNG9lRzhjbjN1eVE0d0xfYkRScWNqTGdGMmc4aTFKbnFyaGJDOWNpWUNi?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-11-27T08:00:00Z",
+          "summary": "Sonnet 4.6 vs Opus 4.6: Is the Cheaper Model Good Enough? Emergent",
+          "normalized_title": "sonnet 4 6 vs opus 4 6 is the cheaper model good enough emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "New Relic launches AWS integrations for Kiro & SAP - IT Brief Australia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTDEyblN6b1h4UnFYbEtITkZLakxXNzJNbjl0WFJuY3FaWGNFZlhJcm9qQmdDZEp1N1lpTjVydHZlMHJxdUlpR1lIejZTZHhRNzhWU21uV0MtMTFNdGFOVHY2eW9rdjd6SXFqWDJTUlhzTTZqbjlFRWxTMzRGTU4wTDlKSQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTDEyblN6b1h4UnFYbEtITkZLakxXNzJNbjl0WFJuY3FaWGNFZlhJcm9qQmdDZEp1N1lpTjVydHZlMHJxdUlpR1lIejZTZHhRNzhWU21uV0MtMTFNdGFOVHY2eW9rdjd6SXFqWDJTUlhzTTZqbjlFRWxTMzRGTU4wTDlKSQ?oc=5",
+          "source": "IT Brief Australia",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "New Relic launches AWS integrations for Kiro & SAP IT Brief Australia",
+          "normalized_title": "new relic launches aws integrations for kiro sap it brief australia",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Cursor becomes Grok Build as Elon Musk's SpaceX steps up AI coding push - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUng4c0txa1lKZ0huZGJsNmRPazMydUJ3eFY3QUs0U0VKV0FOTWl0TkZiWHJDQVlRVm93Y1U1cnZzbFBRd21qbjZKQnVZRzRmQnlSZWpXclhpS0I4c0RzVVdqcjg5SDhHMGg2bWxlWkVUdFlEV3lDM3dtT21XeWRJbDlWMkljc1MzVUpjc2JqRHYzZWxLbG9WV1g1c1R2dTRoQk9xcnlGc1RJSElQNnQ3RGVNSE9RZnJNSGs3cGNXQllzcHc2SGFxMkRVVUF5UHgxdzJ0elFrUlhDeWxxUGRz0gHkAUFVX3lxTE9wVFpnODMyV3VSVFFIQTBnUkdwMU1wVkNiNm5TQXM4SkNXNzdBOWJCckZlZ1pYeTZMNzNvNkpzLTdnNW42OHUyNWJhdE1HY1JDN0t1YnlDYm4zbFQzRllTQzdqUWdULUMyLXlsSTZqYjhKV2ZRZ3lzeUxWZUhLc0lvQXZYc3RNOU5pZ29kUk5WNGYxRzlFanU5OFVwRmktSDY4LWhtYTdaOTNQOFVqVGpQdHlVeWNTT1oyaXhwRF8zYWl6d0pjdnBEbnBGbTM4dXpJb1JxNktwUHhaOEpkMGctTDJLQg?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUng4c0txa1lKZ0huZGJsNmRPazMydUJ3eFY3QUs0U0VKV0FOTWl0TkZiWHJDQVlRVm93Y1U1cnZzbFBRd21qbjZKQnVZRzRmQnlSZWpXclhpS0I4c0RzVVdqcjg5SDhHMGg2bWxlWkVUdFlEV3lDM3dtT21XeWRJbDlWMkljc1MzVUpjc2JqRHYzZWxLbG9WV1g1c1R2dTRoQk9xcnlGc1RJSElQNnQ3RGVNSE9RZnJNSGs3cGNXQllzcHc2SGFxMkRVVUF5UHgxdzJ0elFrUlhDeWxxUGRz0gHkAUFVX3lxTE9wVFpnODMyV3VSVFFIQTBnUkdwMU1wVkNiNm5TQXM4SkNXNzdBOWJCckZlZ1pYeTZMNzNvNkpzLTdnNW42OHUyNWJhdE1HY1JDN0t1YnlDYm4zbFQzRllTQzdqUWdULUMyLXlsSTZqYjhKV2ZRZ3lzeUxWZUhLc0lvQXZYc3RNOU5pZ29kUk5WNGYxRzlFanU5OFVwRmktSDY4LWhtYTdaOTNQOFVqVGpQdHlVeWNTT1oyaXhwRF8zYWl6d0pjdnBEbnBGbTM4dXpJb1JxNktwUHhaOEpkMGctTDJLQg?oc=5",
+          "source": "Moneycontrol.com",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Cursor becomes Grok Build as Elon Musk's SpaceX steps up AI coding push Moneycontrol.com",
+          "normalized_title": "cursor becomes grok build as elon musk s spacex steps up ai coding push moneycontrol com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "SCX.ai lands deal with $25bn AI giant - The Australian",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTFoxc0V0TXByVmhibXhwOXhHU0FNU2RQenFzS0VPQ2U2aFc3WFNVakZQZUtBUTRXbVBfbEJUUGlsdHJTVFFpSUpLaE5OQnRqT1dqc0VXQVNUSkRRZkZBMzA1OFhqMXdCUzQ2UDhVMlB0NTRaellBeVNCblg4UGZQOEQ2aEpNNWtyLVJHN1hjRWgwU1A0OURYSmQyNWROLWhJUXJnYlFKdS1BcTQwOWZYbGZZeDB3MHFXOE1SZUdTY3RXaEZKZjdoTFg4cVdpTFBlbGJIMm5GZjlQNm9PUFJwbTJVOG0waS1hbGZHbk92S1RPcE5mdVE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTFoxc0V0TXByVmhibXhwOXhHU0FNU2RQenFzS0VPQ2U2aFc3WFNVakZQZUtBUTRXbVBfbEJUUGlsdHJTVFFpSUpLaE5OQnRqT1dqc0VXQVNUSkRRZkZBMzA1OFhqMXdCUzQ2UDhVMlB0NTRaellBeVNCblg4UGZQOEQ2aEpNNWtyLVJHN1hjRWgwU1A0OURYSmQyNWROLWhJUXJnYlFKdS1BcTQwOWZYbGZZeDB3MHFXOE1SZUdTY3RXaEZKZjdoTFg4cVdpTFBlbGJIMm5GZjlQNm9PUFJwbTJVOG0waS1hbGZHbk92S1RPcE5mdVE?oc=5",
+          "source": "The Australian",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "SCX.ai lands deal with $25bn AI giant The Australian",
+          "normalized_title": "scx ai lands deal with 25bn ai giant the australian",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Grok Build brings Cursor into a unified AI coding suite - KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGRJTE8xc1dLVGh4QzJDcVcxaHA2MmJna2JFRDVuMEFCVEV4SVdtN2pROFExVUhHai04cDJhTGduNnFJbGVjTld2eEZTU2Y0ZE8wY3htMS1UZzQ1dlE4djQtS2RNR0hBWlVqV2k2bzdzOHlXQ3VLNUdmSTltNW9RdGtGdXVzdy1nYlhCNFE1M2E1Q1lGazltbzV3Tzh6VkNScEZRbWhNeHpXa1pZTTBEbXFPNXBFMFlobG1XbVBR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGRJTE8xc1dLVGh4QzJDcVcxaHA2MmJna2JFRDVuMEFCVEV4SVdtN2pROFExVUhHai04cDJhTGduNnFJbGVjTld2eEZTU2Y0ZE8wY3htMS1UZzQ1dlE4djQtS2RNR0hBWlVqV2k2bzdzOHlXQ3VLNUdmSTltNW9RdGtGdXVzdy1nYlhCNFE1M2E1Q1lGazltbzV3Tzh6VkNScEZRbWhNeHpXa1pZTTBEbXFPNXBFMFlobG1XbVBR?oc=5",
+          "source": "KarloBag.eu",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Grok Build brings Cursor into a unified AI coding suite KarloBag.eu",
+          "normalized_title": "grok build brings cursor into a unified ai coding suite karlobag eu",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AWS re:Invent 2026: Amazon Unveils Ergo AI Model, Trainium3SR Chip, And Tools To Control AI Agents - ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWVFpUkpMejNZck9teTMtaEN1QmZwYUJKU1Z2Rko2R1EwN2gtZEVlQ3lVLVotTUlhdTB0MF93dkFpa3RhSW1rZ21FLW9HM3B4ZTN3YVNIak5laGphd1JQdzFodzZMQ1cyQ0Rtd09UY2RUb1d6VkxFd3E3azAzcVFFZlU3SmlkUDNXZmZyMzlrSkVJUmQ3Wk1mSkdPUzQySmNiTnZUZGtsTEdtRUJSR1Z0bEptX2xmMGoxQTN5ZVFDaFJkZW1RZDlnQjdraWQ2aE83d01adEVPMDd3U1NVdnJsYkhsVDdtYXAyM0dwSEdDOU_SAfYBQVVfeXFMUG02dUpFclNXQV92T0FRYTI5R00xeDhNaHRmb3ljVjRZTkRlR1pYRjh3M0VmSkRSQ2JWUGNSWFVWVGZKTEU2MnI3WHBpVHBCVnlZSVhZTkZoOEphR1E4aFcxZ25RbWpzUUZoZ2xTRVNfNDhFTnBuNXlBSkU0ME5nRVQ5b0oySHh4ckliQVZmV1BvV0Q0RTlocEZUWDN1UXl0MFNPWjJ3Q25iajdad0k0R3l6STc5aGcyUUowNk0xSlJmTEQ4R2JpZkFFNHVONUVuYm1EZFQtVGRqdWJfRmVIczBHMW5kUnd6OENuUXdKYWZaRTdobUpB?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWVFpUkpMejNZck9teTMtaEN1QmZwYUJKU1Z2Rko2R1EwN2gtZEVlQ3lVLVotTUlhdTB0MF93dkFpa3RhSW1rZ21FLW9HM3B4ZTN3YVNIak5laGphd1JQdzFodzZMQ1cyQ0Rtd09UY2RUb1d6VkxFd3E3azAzcVFFZlU3SmlkUDNXZmZyMzlrSkVJUmQ3Wk1mSkdPUzQySmNiTnZUZGtsTEdtRUJSR1Z0bEptX2xmMGoxQTN5ZVFDaFJkZW1RZDlnQjdraWQ2aE83d01adEVPMDd3U1NVdnJsYkhsVDdtYXAyM0dwSEdDOU_SAfYBQVVfeXFMUG02dUpFclNXQV92T0FRYTI5R00xeDhNaHRmb3ljVjRZTkRlR1pYRjh3M0VmSkRSQ2JWUGNSWFVWVGZKTEU2MnI3WHBpVHBCVnlZSVhZTkZoOEphR1E4aFcxZ25RbWpzUUZoZ2xTRVNfNDhFTnBuNXlBSkU0ME5nRVQ5b0oySHh4ckliQVZmV1BvV0Q0RTlocEZUWDN1UXl0MFNPWjJ3Q25iajdad0k0R3l6STc5aGcyUUowNk0xSlJmTEQ4R2JpZkFFNHVONUVuYm1EZFQtVGRqdWJfRmVIczBHMW5kUnd6OENuUXdKYWZaRTdobUpB?oc=5",
+          "source": "ETV Bharat",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "AWS re:Invent 2026: Amazon Unveils Ergo AI Model, Trainium3SR Chip, And Tools To Control AI Agents ETV Bharat",
+          "normalized_title": "aws re invent 2026 amazon unveils ergo ai model trainium3sr chip and tools to control ai agents etv bharat",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Cursor becomes part of the new Grok Build coding platform - KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0VRRkxBODhSYi1IZDBTMFZuNDgwbzQ1aE1vdnB2cE1JRHBWMUNFQlZpYnBiS08zaTRVQnNSMTZKSUpfVEtDeXQ5cHNISWpTQkhkT1Z4LWhqWVhwVi1vNTY3UGQ3Qk1tVC1ZSUFVb25KTzRBZWtxYnlfelBib0NoaGllSnk4LTBNaDBEclc4MkNsLXFxcmFxUTh4Y1FGOHIzYUcyMnRjcHVSUnNzU2xIcm5WbEZHdW1TTE83RlV3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0VRRkxBODhSYi1IZDBTMFZuNDgwbzQ1aE1vdnB2cE1JRHBWMUNFQlZpYnBiS08zaTRVQnNSMTZKSUpfVEtDeXQ5cHNISWpTQkhkT1Z4LWhqWVhwVi1vNTY3UGQ3Qk1tVC1ZSUFVb25KTzRBZWtxYnlfelBib0NoaGllSnk4LTBNaDBEclc4MkNsLXFxcmFxUTh4Y1FGOHIzYUcyMnRjcHVSUnNzU2xIcm5WbEZHdW1TTE83RlV3?oc=5",
+          "source": "KarloBag.eu",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "Cursor becomes part of the new Grok Build coding platform KarloBag.eu",
+          "normalized_title": "cursor becomes part of the new grok build coding platform karlobag eu",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Ergo AI Model Launched: 1.1 Trillion Parameters & Features - thedigitalbriefnews.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11R2p1R3F5ei01M29rZEZfQXhxMXpNQVkxdWV1SUt0TmtWMEh2LXkzUVdDaWJmcy1henU3TTBwdnI0NUJqT0NrSjNWODNWZjNmdy1PLUtFdjk0ODFsYmQxMmtZT1ZIbTVDLTFqM2p3X2pOQVU?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11R2p1R3F5ei01M29rZEZfQXhxMXpNQVkxdWV1SUt0TmtWMEh2LXkzUVdDaWJmcy1henU3TTBwdnI0NUJqT0NrSjNWODNWZjNmdy1PLUtFdjk0ODFsYmQxMmtZT1ZIbTVDLTFqM2p3X2pOQVU?oc=5",
+          "source": "thedigitalbriefnews.com",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon Ergo AI Model Launched: 1.1 Trillion Parameters & Features thedigitalbriefnews.com",
+          "normalized_title": "amazon ergo ai model launched 1 1 trillion parameters features thedigitalbriefnews com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Crypto Coins to Watch in 2026: Top AI Tokens - CoinDCX",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtODIzdGxCOFJTbUMxRUx1aDNOTkZ1OEVrMjdSejExUVJVMDlFRlY5NU5sSTBDNm5uelktTGFSQ2k2OEF6RU03QjlQaWowallkSzRuZnptcWw0VHlvRmdSUUhaR0l4OWgySm45VnNaQkc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtODIzdGxCOFJTbUMxRUx1aDNOTkZ1OEVrMjdSejExUVJVMDlFRlY5NU5sSTBDNm5uelktTGFSQ2k2OEF6RU03QjlQaWowallkSzRuZnptcWw0VHlvRmdSUUhaR0l4OWgySm45VnNaQkc?oc=5",
+          "source": "CoinDCX",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "AI Crypto Coins to Watch in 2026: Top AI Tokens CoinDCX",
+          "normalized_title": "ai crypto coins to watch in 2026 top ai tokens coindcx",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "20 New Technology Trends in 2027 You Should Know - Simplilearn.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Qlh1S3htejlyck9TZjZacklqZ0dpMUpwRWJxMWtkQkVpSUl6c0I0S0M5MWdfV0JQOU0yZkpfVVFUN3kwZGFyMHFlWWdaYnIwWmpDOGxIOG96NFNYS2JfWi1VcjJxTGVzSEppUVpScGlqTksy?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Qlh1S3htejlyck9TZjZacklqZ0dpMUpwRWJxMWtkQkVpSUl6c0I0S0M5MWdfV0JQOU0yZkpfVVFUN3kwZGFyMHFlWWdaYnIwWmpDOGxIOG96NFNYS2JfWi1VcjJxTGVzSEppUVpScGlqTksy?oc=5",
+          "source": "Simplilearn.com",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "20 New Technology Trends in 2027 You Should Know Simplilearn.com",
+          "normalized_title": "20 new technology trends in 2027 you should know simplilearn com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Coding Agent Development Cost: Enterprise Pricing, Architecture & ROI Guide (2026) - Appinventiv",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FWU91bkRZSU9aMVpwVEEtLWR2MHpMc0RrbXBfSDZMaG9OZnJHZlYyRWVlNHYwaW5qcl9HSWwtSUJmdl9nbl83XzlWZW1UT0tLbkZ5dnRqaVZNek56OFREMWIybG1XaDFFQ1l4a1A0bw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FWU91bkRZSU9aMVpwVEEtLWR2MHpMc0RrbXBfSDZMaG9OZnJHZlYyRWVlNHYwaW5qcl9HSWwtSUJmdl9nbl83XzlWZW1UT0tLbkZ5dnRqaVZNek56OFREMWIybG1XaDFFQ1l4a1A0bw?oc=5",
+          "source": "Appinventiv",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AI Coding Agent Development Cost: Enterprise Pricing, Architecture & ROI Guide (2026) Appinventiv",
+          "normalized_title": "ai coding agent development cost enterprise pricing architecture roi guide 2026 appinventiv",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Releases Ergo Open-Weights Model for Coding Agents - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTBMRFpTZldIelloSEgwOWI5bjA3akVZVEZBd05LVU5ZdTZ0TVVoODFVdTM5XzVnX1pMRnV0WkFMbUFfckkzam1YNlZaNEZOYmtNR3FBWnc5cERvTElxR2tLMG5ORzhuRTVPdlNveFZVUWNuODFwSk5YMzR4cHNxNmtvbWtubFQwTXVzLUp3QXpfTkJwRTN1eU4zSlRvcGJHbUx0V1FNMEViaDlqbUxnNE1GWFBYVGJpQ3dKOUZ6YU1DWV9XWjFhUXI0T29sWnBQc2dWZg?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMTBMRFpTZldIelloSEgwOWI5bjA3akVZVEZBd05LVU5ZdTZ0TVVoODFVdTM5XzVnX1pMRnV0WkFMbUFfckkzam1YNlZaNEZOYmtNR3FBWnc5cERvTElxR2tLMG5ORzhuRTVPdlNveFZVUWNuODFwSk5YMzR4cHNxNmtvbWtubFQwTXVzLUp3QXpfTkJwRTN1eU4zSlRvcGJHbUx0V1FNMEViaDlqbUxnNE1GWFBYVGJpQ3dKOUZ6YU1DWV9XWjFhUXI0T29sWnBQc2dWZg?oc=5",
+          "source": "UrduPoint",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon Releases Ergo Open-Weights Model for Coding Agents UrduPoint",
+          "normalized_title": "amazon releases ergo open weights model for coding agents urdupoint",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Launches Ergo AI Model With 1.1 Trillion Parameters: Features, Speed, Price and India Availability - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEIyM1lTV28tN05BNkhyWExmcTdta3hiSkRENG5FSTNDaGVfdk9fX1dpakV5Y0pVaWlSOEZlMmxIeGtrSFFTT3RnMFZSY2tWQmhfVDJPbmJER3VCcU44eTdfOS1YLTVHbFQ3aENYQ08yYnRnSnVscS1PUlo0OWpyTGtpQ2xuU01tbEdoQ2JqM0VPb3llSnc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEIyM1lTV28tN05BNkhyWExmcTdta3hiSkRENG5FSTNDaGVfdk9fX1dpakV5Y0pVaWlSOEZlMmxIeGtrSFFTT3RnMFZSY2tWQmhfVDJPbmJER3VCcU44eTdfOS1YLTVHbFQ3aENYQ08yYnRnSnVscS1PUlo0OWpyTGtpQ2xuU01tbEdoQ2JqM0VPb3llSnc?oc=5",
+          "source": "theopenpress.in",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "Amazon Launches Ergo AI Model With 1.1 Trillion Parameters: Features, Speed, Price and India Availability theopenpress.in",
+          "normalized_title": "amazon launches ergo ai model with 1 1 trillion parameters features speed price and india availability theopenpress in",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Cursor Is Now Grok Build as SpaceX Unifies Coding Tools - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVUtMWVlWSUticnZQZXgzYnJTSkZ5Y3ZnVXpFYWFjc2wtSHphX0tKd3VONHpZOXdkSm50SjhBc01rMGt4cGVzTjlUamV5c2JtdkFqa3NYeEFGRjdDTHpwTkk2M1dfS2FQZkp1NFZCdHVuMW93aFk4a1duMVhxdDZOa3czSVNRWE5KMEFRb0N6ZHEwbEFkeEZhWTE1bE05MEFITjZmZ0tRYWFZeGlxVjNkb2tBSG5hOWJyNmhpQ0h0MTZXOEpPZVI3enpDQWo1M2dFWFE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVUtMWVlWSUticnZQZXgzYnJTSkZ5Y3ZnVXpFYWFjc2wtSHphX0tKd3VONHpZOXdkSm50SjhBc01rMGt4cGVzTjlUamV5c2JtdkFqa3NYeEFGRjdDTHpwTkk2M1dfS2FQZkp1NFZCdHVuMW93aFk4a1duMVhxdDZOa3czSVNRWE5KMEFRb0N6ZHEwbEFkeEZhWTE1bE05MEFITjZmZ0tRYWFZeGlxVjNkb2tBSG5hOWJyNmhpQ0h0MTZXOEpPZVI3enpDQWo1M2dFWFE?oc=5",
+          "source": "UrduPoint",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Cursor Is Now Grok Build as SpaceX Unifies Coding Tools UrduPoint",
+          "normalized_title": "cursor is now grok build as spacex unifies coding tools urdupoint",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon unveils Ergo, its inaugural open-weight AI model designed for programming and AI agents - rswebsols",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3hudTVXR1IzbmtrMTJpVVhGRkM1T1pHbzBDWEN1cDByNURRcDFldU1wVzRvdThmeFlqNHR2R0IzTzdFMXo5M1NyU3MxWm9SNFNDTVdxaVNNQmkzd0xpN2VpZVFsWVZFNGlZUW1odjdqdHAwNU5HZktyMWJQeG9rN1RCczc0MWZram1qdzJibldycWEwTnpST0RtUGNmWjU1Y25vaHRVWG1VNmIwLXVIVVFXZFh0RktLanJWLVdjSEcyMXM?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN3hudTVXR1IzbmtrMTJpVVhGRkM1T1pHbzBDWEN1cDByNURRcDFldU1wVzRvdThmeFlqNHR2R0IzTzdFMXo5M1NyU3MxWm9SNFNDTVdxaVNNQmkzd0xpN2VpZVFsWVZFNGlZUW1odjdqdHAwNU5HZktyMWJQeG9rN1RCczc0MWZram1qdzJibldycWEwTnpST0RtUGNmWjU1Y25vaHRVWG1VNmIwLXVIVVFXZFh0RktLanJWLVdjSEcyMXM?oc=5",
+          "source": "rswebsols",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Amazon unveils Ergo, its inaugural open-weight AI model designed for programming and AI agents rswebsols",
+          "normalized_title": "amazon unveils ergo its inaugural open weight ai model designed for programming and ai agents rswebsols",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Ergo launches in Kiro as a flexible model for coding agents - RS Web Solutions",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDVHNFN4RmFvMkViLV9yYl92bmVLcWpiOHhEbm9pS2NEdEhWa1l1OUNRcnNrMlFfRWdHbktIUU5WWHNNWXhLZEdGblNZZlBad1hqQ0YwU0NMeXlkUS1FN2hPdkVEaHZkdDhUUnd3VTcxa2llaWdfeldTLVVfb3Zmc0NHLUU3UFNqMzBrY1AyclZ0YldKSWVRX09XVW95cUk?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDVHNFN4RmFvMkViLV9yYl92bmVLcWpiOHhEbm9pS2NEdEhWa1l1OUNRcnNrMlFfRWdHbktIUU5WWHNNWXhLZEdGblNZZlBad1hqQ0YwU0NMeXlkUS1FN2hPdkVEaHZkdDhUUnd3VTcxa2llaWdfeldTLVVfb3Zmc0NHLUU3UFNqMzBrY1AyclZ0YldKSWVRX09XVW95cUk?oc=5",
+          "source": "RS Web Solutions",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Amazon Ergo launches in Kiro as a flexible model for coding agents RS Web Solutions",
+          "normalized_title": "amazon ergo launches in kiro as a flexible model for coding agents rs web solutions",
+          "provider": "google_news",
+          "language": ""
+        }
+      ],
+      "articles_outside_window": [
+        {
+          "title": "Emergent Launches Google Ads AI Agent for Small Businesses - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54YUFGRDZ3MVZ1TGM2cEQ2RE5lVWJhbm0zc0g4anRHXzNnMlhERm9TRXNOd1BPR1JtdXRTb2lMMlp3QTlfYlZpeXp3RzQxQXpJLURXWi1iVnB4VEY1aTFZcG9WdE5RQk9fVUhONVhKT1Q2Vkh4N2p3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54YUFGRDZ3MVZ1TGM2cEQ2RE5lVWJhbm0zc0g4anRHXzNnMlhERm9TRXNOd1BPR1JtdXRTb2lMMlp3QTlfYlZpeXp3RzQxQXpJLURXWi1iVnB4VEY1aTFZcG9WdE5RQk9fVUhONVhKT1Q2Vkh4N2p3?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Emergent Launches Google Ads AI Agent for Small Businesses Emergent",
+          "normalized_title": "emergent launches google ads ai agent for small businesses emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Superlogical Opens Rex Terminal for Coding Agents - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EcnNHaXJROS1JRklDUWxLb1JBWUlVbDlDbk5kaW5QX09pMFZuNmlqckhIazJfdzJoRG4wdmI4N0VQdDg4bVRWcnUwY1NmVHdEdVhaUDdwNzEtZmhDQU1xVklaUzlfX1Jncm9kc3JxekFzb2pOWXZWb09B?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EcnNHaXJROS1JRklDUWxLb1JBWUlVbDlDbk5kaW5QX09pMFZuNmlqckhIazJfdzJoRG4wdmI4N0VQdDg4bVRWcnUwY1NmVHdEdVhaUDdwNzEtZmhDQU1xVklaUzlfX1Jncm9kc3JxekFzb2pOWXZWb09B?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Superlogical Opens Rex Terminal for Coding Agents Emergent",
+          "normalized_title": "superlogical opens rex terminal for coding agents emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Baseten Raises Three Billion Dollars - App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTE5WMnF6bjgzdDFGQmZNVU00T3BaTndKWlpYQ09MVzBERzI0RF94bVRjVGIzbEVSVmFDTmQ0bEVHT0dvS01SYUs1X3FVTnIyc0VQaDB1WFJFYWxEWjgtVmYybTNvSHM1UWl3VG4wclNOb2pPVFF3ZHN3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTE5WMnF6bjgzdDFGQmZNVU00T3BaTndKWlpYQ09MVzBERzI0RF94bVRjVGIzbEVSVmFDTmQ0bEVHT0dvS01SYUs1X3FVTnIyc0VQaDB1WFJFYWxEWjgtVmYybTNvSHM1UWl3VG4wclNOb2pPVFF3ZHN3?oc=5",
+          "source": "App Developer Magazine",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Baseten Raises Three Billion Dollars App Developer Magazine",
+          "normalized_title": "baseten raises three billion dollars app developer magazine",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "SOV-Omni-1-Mini: Salesforce's Open Voice Agent on Gemma 4 - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5feFpudERzdkw2bFlybWQ3b1pMby1mTWI4ZDE3LThtbjRJRmhLZXFYb0EtMXdZVlFGLXZfaVR1WEEzeWRwUm1PU1BCYkJiU0ljUGp6X01MVkZuNFMzTHFEaDBOSHZmRjNZMlRQa3VXeXM3T2d6N2NpZUl3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5feFpudERzdkw2bFlybWQ3b1pMby1mTWI4ZDE3LThtbjRJRmhLZXFYb0EtMXdZVlFGLXZfaVR1WEEzeWRwUm1PU1BCYkJiU0ljUGp6X01MVkZuNFMzTHFEaDBOSHZmRjNZMlRQa3VXeXM3T2d6N2NpZUl3?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "SOV-Omni-1-Mini: Salesforce's Open Voice Agent on Gemma 4 Emergent",
+          "normalized_title": "sov omni 1 mini salesforce s open voice agent on gemma 4 emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches - About Amazon",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5",
+          "source": "About Amazon",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches About Amazon",
+          "normalized_title": "2026 aws re invent news briefing ai innovations aws news and launches about amazon",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Emerging Market Stocks Slide as AI Doubts Grow - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSFFNdGNrSk05cF9XazVfN3BnSnRDWWVwWUJqUHRfb012MmpnTUlldW9XZjZHMGdOeGJVSzZBN1hHT0FhbHBsRTE3bFg2aWh6ZFYyQk9tNWNLMk02QVZKSUxCamJMWFVTMXVZWjJsUzUzSVNybGFZ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qSFFNdGNrSk05cF9XazVfN3BnSnRDWWVwWUJqUHRfb012MmpnTUlldW9XZjZHMGdOeGJVSzZBN1hHT0FhbHBsRTE3bFg2aWh6ZFYyQk9tNWNLMk02QVZKSUxCamJMWFVTMXVZWjJsUzUzSVNybGFZ?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Emerging Market Stocks Slide as AI Doubts Grow Emergent",
+          "normalized_title": "emerging market stocks slide as ai doubts grow emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Soika Labs to showcase the future of AI-powered business operations at GITEX GLOBAL 2026 - Gulf Business",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWlB3c1c5WDROY0tVUlV1YXU2eGl2alBRRjJVU2g3Y3ROcGRmZDFxYTJWN01qQ0NCOWU4ZHNsVVJWcDl0MmNnTEI4WUJ2YmxWNzZYS0xIS3FqTU93OTR6bFd3Y0RRZmNJV1NwMjJ2UzVaNXplaUhYcFljZjYxX0NGX2MySGRxSlNNMlItcldURWY?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWlB3c1c5WDROY0tVUlV1YXU2eGl2alBRRjJVU2g3Y3ROcGRmZDFxYTJWN01qQ0NCOWU4ZHNsVVJWcDl0MmNnTEI4WUJ2YmxWNzZYS0xIS3FqTU93OTR6bFd3Y0RRZmNJV1NwMjJ2UzVaNXplaUhYcFljZjYxX0NGX2MySGRxSlNNMlItcldURWY?oc=5",
+          "source": "Gulf Business",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Soika Labs to showcase the future of AI-powered business operations at GITEX GLOBAL 2026 Gulf Business",
+          "normalized_title": "soika labs to showcase the future of ai powered business operations at gitex global 2026 gulf business",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTg3d24ybWRGRE1BYk1tNURwNVhHT0RPVVI4VnUtWExfWUtQNXpIdWhELXRrU2pZOWxGeFA2Y0J5d0Zuc1JLMVRUTTlpZmhDcXBPTE9DV3dpNlJzX1RDeUFydkFQTGNOLWxsZFB5T25Qak9kcVFSWkptOVZCZ3BBcFBxdFVWcUtpbTlZbURrc0prZUpwLTRvMVQxRHE2M3VsSGtBONIBqgFBVV95cUxNTUpNOU5jQVlzdHhkQ3V6VWh2VGJhZ2szWm9CeFRDMzVUNF9zRWM5c0VjTmIwYkNQdzFiYnpLd2lxdXZ6WEx3V1dYb3JZZDFqTFQ4TncwZmtwZnAwR1EzMGYwU010UW5HbVBaRk1QWHVxSnVLMGNkbUt3c2gtcUpMb2hPNVdVM19RVF81dE9QM2xCZVlyVGlRNk1iNjBXdUJqZFFKaDJfcXQxQQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTg3d24ybWRGRE1BYk1tNURwNVhHT0RPVVI4VnUtWExfWUtQNXpIdWhELXRrU2pZOWxGeFA2Y0J5d0Zuc1JLMVRUTTlpZmhDcXBPTE9DV3dpNlJzX1RDeUFydkFQTGNOLWxsZFB5T25Qak9kcVFSWkptOVZCZ3BBcFBxdFVWcUtpbTlZbURrc0prZUpwLTRvMVQxRHE2M3VsSGtBONIBqgFBVV95cUxNTUpNOU5jQVlzdHhkQ3V6VWh2VGJhZ2szWm9CeFRDMzVUNF9zRWM5c0VjTmIwYkNQdzFiYnpLd2lxdXZ6WEx3V1dYb3JZZDFqTFQ4TncwZmtwZnAwR1EzMGYwU010UW5HbVBaRk1QWHVxSnVLMGNkbUt3c2gtcUpMb2hPNVdVM19RVF81dE9QM2xCZVlyVGlRNk1iNjBXdUJqZFFKaDJfcXQxQQ?oc=5",
+          "source": "The Hans India",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Amazon Launches Ergo AI Model to Challenge OpenAI and Nvidia The Hans India",
+          "normalized_title": "amazon launches ergo ai model to challenge openai and nvidia the hans india",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "DeepSeek May Restrict Downloads of Its Most Powerful AI Models Over Safety Concerns - Convergence Now",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNODFqR0kxaDNBS3ZLRzRaTzVhSU1tT3F6Yks5OGFmMVJVQmxpUFgxUzYtejdpZE9QMGZHZHRWVG5EVHJTemJFN2xtNmxhTFhkWU8wRk11MFJXR0toMjl5RUtCNFI4ZTFHZHVWM19KMVhIQXVadmoyYjgtVXRXWGtfVUlOcEVEYmtUODIwdFJOdG15c3l6ZTc3VjE0emE3RTRwdWxkS2FQVF83S3RSQTg0aFpFbEs5QzVNcGFnYVBWVXFReGhlU3g4QWN6SlZ1Qnh3bEJTQ1hGNA?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNODFqR0kxaDNBS3ZLRzRaTzVhSU1tT3F6Yks5OGFmMVJVQmxpUFgxUzYtejdpZE9QMGZHZHRWVG5EVHJTemJFN2xtNmxhTFhkWU8wRk11MFJXR0toMjl5RUtCNFI4ZTFHZHVWM19KMVhIQXVadmoyYjgtVXRXWGtfVUlOcEVEYmtUODIwdFJOdG15c3l6ZTc3VjE0emE3RTRwdWxkS2FQVF83S3RSQTg0aFpFbEs5QzVNcGFnYVBWVXFReGhlU3g4QWN6SlZ1Qnh3bEJTQ1hGNA?oc=5",
+          "source": "Convergence Now",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "DeepSeek May Restrict Downloads of Its Most Powerful AI Models Over Safety Concerns Convergence Now",
+          "normalized_title": "deepseek may restrict downloads of its most powerful ai models over safety concerns convergence now",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Amazon Ergo Open-Weight AI Model Targets Coding and Agents - RS Web Solutions",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXlYbEVzN05INmpEbGlIU2ZUNlRRaEtCa3BQaXRud3ZPZ0MxbWMwWkpfX2ZwNlBhUEs5QmtiLXA2TEdGTWI0NmZ1cUZ0YVdINU9qTjRvaHBDUF81eHRCZDNpS09uNmdDLVlkX3BPRXZRa2hqQmlGODF6V1p1Tzd5MjV6TU1CVENSOEV0TlpTYTd6RGpIVC14QkQ1MTBZc2Vl?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXlYbEVzN05INmpEbGlIU2ZUNlRRaEtCa3BQaXRud3ZPZ0MxbWMwWkpfX2ZwNlBhUEs5QmtiLXA2TEdGTWI0NmZ1cUZ0YVdINU9qTjRvaHBDUF81eHRCZDNpS09uNmdDLVlkX3BPRXZRa2hqQmlGODF6V1p1Tzd5MjV6TU1CVENSOEV0TlpTYTd6RGpIVC14QkQ1MTBZc2Vl?oc=5",
+          "source": "RS Web Solutions",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T00:00:00Z",
+          "summary": "Amazon Ergo Open-Weight AI Model Targets Coding and Agents RS Web Solutions",
+          "normalized_title": "amazon ergo open weight ai model targets coding and agents rs web solutions",
+          "provider": "google_news",
+          "language": ""
+        }
+      ],
+      "notes": ""
+    },
+    "newscatcher:A": {
+      "provider": "newscatcher",
+      "theme": "A",
+      "query": "new artificial intelligence model launch AI coding agent",
+      "request_url": "https://api.newscatcherapi.com/news-api/search",
+      "params": {
+        "q": "new artificial intelligence model launch AI coding agent",
+        "effort": "low",
+        "limit": 50,
+        "languages": [
+          "en"
+        ],
+        "search_window": "30d"
+      },
+      "target_window": {
+        "start_inclusive_utc": "2026-11-27T00:00:00Z",
+        "end_exclusive_utc": "2026-12-04T00:00:00Z"
+      },
+      "search_window_applied": "30d",
+      "window_reported": {
+        "search_window": "30d",
+        "hours": 720.0,
+        "from": "2026-11-26T11:33:24.418297+00:00",
+        "to": "2026-12-26T11:33:24.418297+00:00"
+      },
+      "status_code": 200,
+      "error": null,
+      "returned_count": 50,
+      "in_window_count": 8,
+      "outside_window_count": 42,
+      "articles": [
+        {
+          "id": "ffd45a95c4159cdd4eef5992f5ee8afc",
+          "title": "Cognition Reaches $78 Billion Valuation in Third Funding Round This Year",
+          "url": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year",
+          "url_type": "original_as_returned",
+          "source": "PYMNTS",
+          "source_domain": "pymnts.com",
+          "domain": "pymnts.com",
+          "published_at": "2026-12-03T21:54:10+00:00",
+          "crawled_at": "2026-12-03T21:57:33+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "180e49d7ba3f0a97d038eb3e97bd0882",
+            "newsrooms": 42
+          },
+          "story_id": "180e49d7ba3f0a97d038eb3e97bd0882",
+          "story_newsrooms": 42,
+          "score": 28.4351,
+          "content_type": "news_report",
+          "country": "US",
+          "entities": null,
+          "snippet": "Artificial intelligence coding startup Cognition raised over $3 billion at a $78 billion valuation in a new funding round, the company said in a Thursday",
+          "summary": "AI coding startup Cognition raised over $3 billion in a new funding round, bringing its valuation to $78 billion."
+        },
+        {
+          "id": "f6df67ac63c5faa8ce2599b0128065c9",
+          "title": "Jensen Huang effect: Nvidia launches Nemotron 4, open AI for coding and making robots smarter",
+          "url": "https://www.indiatoday.in/technology/news/story/jensen-huang-effect-nvidia-launches-nemotron-4-open-ai-for-coding-and-making-robots-smarter-3051377-2026-12-01",
+          "url_type": "original_as_returned",
+          "source": "India Today",
+          "source_domain": "indiatoday.in",
+          "domain": "indiatoday.in",
+          "published_at": "2026-12-01T12:49:08+00:00",
+          "crawled_at": "2026-12-01T12:50:56+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "069d0de289be5bf716d1fd88cf087f77",
+            "newsrooms": 11
+          },
+          "story_id": "069d0de289be5bf716d1fd88cf087f77",
+          "story_newsrooms": 11,
+          "score": 28.1259,
+          "content_type": "news_report",
+          "country": "IN",
+          "entities": null,
+          "snippet": "Nvidia has announced Nemotron 4, a new family of open-weight AI models designed for coding, AI agents and enterprise tasks. The company is also expanding its AI portfolio with specialised models for…",
+          "summary": "Nvidia announced the Nemotron 4 open-weight AI model family alongside specialized models for robotics, healthcare, and autonomous vehicles."
+        },
+        {
+          "id": "268026abd1dfdda63141e7ccfcfa1080",
+          "title": "IIIT-Hyderabad Develops Open-Source Tool ‘AutoSE' to Run AI Coding Agents Locally",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/iiit-hyderabad-develops-open-source-tool-autose-to-run-ai-coding-agents-locally-2009852",
+          "url_type": "original_as_returned",
+          "source": "Deccan Chronicle",
+          "source_domain": "deccanchronicle.com",
+          "domain": "deccanchronicle.com",
+          "published_at": "2026-12-01T17:39:11+00:00",
+          "crawled_at": "2026-12-01T17:39:23+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "268026abd1dfdda63141e7ccfcfa1080",
+            "newsrooms": 1
+          },
+          "story_id": "268026abd1dfdda63141e7ccfcfa1080",
+          "story_newsrooms": 1,
+          "score": 24.9585,
+          "content_type": "news_report",
+          "country": "IN",
+          "entities": null,
+          "snippet": "Models like LLMs have become extremely popular: Reports",
+          "summary": "Researchers at IIIT Hyderabad developed AutoSE, an open-source tool that enables AI agents to perform software engineering tasks locally using open-source models."
+        },
+        {
+          "id": "1fc4380b936b68d1785bae43c80b1929",
+          "title": "AI coding: Cursor folds into Grok Build",
+          "url": "https://www.heise.de/en/news/AI-coding-Cursor-folds-into-Grok-Build-11544347.html",
+          "url_type": "original_as_returned",
+          "source": "heise online",
+          "source_domain": "heise.de",
+          "domain": "heise.de",
+          "published_at": "2026-12-01T11:33:00+00:00",
+          "crawled_at": "2026-12-01T11:49:39+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "911dfa7b9ef66b3bf6acb82cc6babe24",
+            "newsrooms": 1
+          },
+          "story_id": "911dfa7b9ef66b3bf6acb82cc6babe24",
+          "story_newsrooms": 1,
+          "score": 24.4715,
+          "content_type": "news_report",
+          "country": "DE",
+          "entities": null,
+          "snippet": "SpaceX combines AI coding tools Cursor and Grok Build under the latter name and gives them a shared technical foundation.",
+          "summary": "SpaceXSI is merging its AI coding tools Cursor and Grok Build under the Grok Build name using Cursor's technology as a foundation."
+        },
+        {
+          "id": "ff50d97a9fb78454b7d034e42b5778c5",
+          "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+          "url_type": "original_as_returned",
+          "source": "Bloomberg",
+          "source_domain": "bloomberg.com",
+          "domain": "bloomberg.com",
+          "published_at": "2026-12-03T15:52:13+00:00",
+          "crawled_at": "2026-12-03T16:07:33+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "ff50d97a9fb78454b7d034e42b5778c5",
+            "newsrooms": 2
+          },
+          "story_id": "ff50d97a9fb78454b7d034e42b5778c5",
+          "story_newsrooms": 2,
+          "score": 23.7906,
+          "content_type": "news_report",
+          "country": "US",
+          "entities": null,
+          "snippet": "MiniMax Group Inc. launched its latest foundation model, marking the first major upgrade from a Chinese lab since the US slapped new curbs on the country's access to cutting-edge AI accelerators.",
+          "summary": "MiniMax Group Inc. launched its M4 foundation model featuring 2.7 trillion parameters to compete in coding and agentic tasks."
+        },
+        {
+          "id": "a4b555fd19912a087375e7e36b45b664",
+          "title": "Ramp's CTO Says AI Agents Now Write, Review and Approve Code—Humans Still Own the Merge",
+          "url": "https://finance.biggo.com/news/766b9dd94f37fe08",
+          "url_type": "original_as_returned",
+          "source": "BigGo",
+          "source_domain": "biggo.com",
+          "domain": "biggo.com",
+          "published_at": "2026-12-02T18:08:30+00:00",
+          "crawled_at": "2026-12-02T18:28:57+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "a4b555fd19912a087375e7e36b45b664",
+            "newsrooms": 1
+          },
+          "story_id": "a4b555fd19912a087375e7e36b45b664",
+          "story_newsrooms": 1,
+          "score": 21.9446,
+          "content_type": "interview",
+          "country": "US",
+          "entities": null,
+          "snippet": "Ramp CTO Rahul Sengottuvelu merges more than 100 pull requests a month and spends half his time as an individual contributor, a productivity jump he…",
+          "summary": "Ramp CTO Rahul Sengottuvelu merges over 100 pull requests monthly using AI agents to increase engineering productivity."
+        },
+        {
+          "id": "aedb2a5d30825d6dde87798f1e3edeb4",
+          "title": "KTCorporation to Launch New In-House AI Model with Enhanced Inference and Coding Capabilities by the End of the Year",
+          "url": "https://en.edaily.co.kr/news/eda202611305209",
+          "url_type": "original_as_returned",
+          "source": "이데일리",
+          "source_domain": "edaily.co.kr",
+          "domain": "edaily.co.kr",
+          "published_at": "2026-11-30T01:21:37+00:00",
+          "crawled_at": "2026-11-30T01:24:25+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "aedb2a5d30825d6dde87798f1e3edeb4",
+            "newsrooms": 4
+          },
+          "story_id": "aedb2a5d30825d6dde87798f1e3edeb4",
+          "story_newsrooms": 4,
+          "score": 18.2846,
+          "content_type": "news_report",
+          "country": "KR",
+          "entities": null,
+          "snippet": "(Photo courtesy of KTCorporation) KTCorporation(030200)has unveiled its proprietary artificial intelligence (AI) model, 'Belief K 3.0 Pro,' which features enhanced reasoning capabilities for solvi…",
+          "summary": "KTCorporation unveiled 'Mideum K 3.0 Pro,' a proprietary AI model featuring enhanced reasoning, coding, and task-automation capabilities designed for efficient business use."
+        },
+        {
+          "id": "3c52aa5d0d8ce8db75d9e15ae27e50de",
+          "title": "Nvidia unveils open AI models for coding and agents — CNBC",
+          "url": "https://ua.news/en/dovkolo-svitu/nvidia-predstavila-vidkriti-shi-modeli-dlia-programuvannia-ta-agentiv-cnbc",
+          "url_type": "original_as_returned",
+          "source": "UaNews",
+          "source_domain": "ua.news",
+          "domain": "ua.news",
+          "published_at": "2026-12-01T12:49:22+00:00",
+          "crawled_at": "2026-12-01T11:28:53+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "A",
+          "query": "new artificial intelligence model launch AI coding agent",
+          "story": {
+            "id": "069d0de289be5bf716d1fd88cf087f77",
+            "newsrooms": 11
+          },
+          "story_id": "069d0de289be5bf716d1fd88cf087f77",
+          "story_newsrooms": 11,
+          "score": 27.1275,
+          "content_type": "news_report",
+          "country": "UA",
+          "entities": null,
+          "snippet": "Nvidia unveiled open-weight Nemotron 4 AI models for coding and agents, as well as its first decision-making model, Nemotron Decision.",
+          "summary": "Nvidia unveiled open-weight Nemotron 4 AI models for coding and agents, alongside its first decision-making model, Nemotron Decision."
+        }
+      ],
+      "articles_outside_window_count": 42,
+      "credits_reported": null,
+      "count_reported": 50,
+      "took_ms": 823,
+      "effort_reported": "low",
+      "response_top_level_keys": [
+        "query",
+        "effort",
+        "sort_by",
+        "took_ms",
+        "window",
+        "count",
+        "results"
+      ],
+      "notes": "Janela 30d movel + filtro local por published_at; limite 50 truncado pelo ranking no periodo completo de 30d."
+    },
+    "google:B": {
+      "provider": "google_news",
+      "theme": "B",
+      "query": "major scientific discovery technological breakthrough impact",
+      "request_url": "https://news.google.com/rss/search",
+      "params": {
+        "hl": "en",
+        "after": "2026-11-27",
+        "before": "2026-12-04"
+      },
+      "window_start_utc": "2026-11-27T00:00:00Z",
+      "window_end_exclusive_utc": "2026-12-04T00:00:00Z",
+      "status_code": 200,
+      "error": null,
+      "returned_count": 42,
+      "in_window_count": 36,
+      "outside_window_count": 6,
+      "articles": [
+        {
+          "title": "Protecting America’s S&T Ecosystem - Federation of American Scientists",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDOENvbDhHYUtoWEZlNzlfTlE3MEZlZTFWcHpZQVhhZThnZ1k5ZjZMRFJiNUlHdmRZSGNLd1puYlgzS0pfLXZlWC1pdy0xZk1fVnhUOVloQXJMX0drakkwTVVFazlkcEdFMlNON1ZR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDOENvbDhHYUtoWEZlNzlfTlE3MEZlZTFWcHpZQVhhZThnZ1k5ZjZMRFJiNUlHdmRZSGNLd1puYlgzS0pfLXZlWC1pdy0xZk1fVnhUOVloQXJMX0drakkwTVVFazlkcEdFMlNON1ZR?oc=5",
+          "source": "Federation of American Scientists",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Protecting America’s S&T Ecosystem Federation of American Scientists",
+          "normalized_title": "protecting america s s t ecosystem federation of american scientists",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Does AI threaten cryptography? Here’s what you need to know - Science | AAAS",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnZvdjlhNElIY2JEMGhsWEhBWmQtOXBpN085dWV5UERVVW9UMGc1UGVvUy1fNlE3ZG5WRC1jbmV6ZEJ0UW1fdEl1c2ltWC0xTzhnWFNHQW9zc0QtT2pKOUlid0NtMWpJRmc2NXpWd1dIMjVjdThMdE5yMzlIVnBIZjFKakZCTW81Zk8zSFJ2dUpEUG13RGJrRW5YTQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnZvdjlhNElIY2JEMGhsWEhBWmQtOXBpN085dWV5UERVVW9UMGc1UGVvUy1fNlE3ZG5WRC1jbmV6ZEJ0UW1fdEl1c2ltWC0xTzhnWFNHQW9zc0QtT2pKOUlid0NtMWpJRmc2NXpWd1dIMjVjdThMdE5yMzlIVnBIZjFKakZCTW81Zk8zSFJ2dUpEUG13RGJrRW5YTQ?oc=5",
+          "source": "Science | AAAS",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Does AI threaten cryptography? Here’s what you need to know Science | AAAS",
+          "normalized_title": "does ai threaten cryptography here s what you need to know science aaas",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Our 2027 Innovators Under 35 competition is now open - MIT Technology Review",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVC1ZQUN4TGN5MTVVVzZDMVZBTDBRTUE5WTNpbjZheE5FM0kwQVlLbFBrNDZoWU1qVkVTcHZnZmduWEpYSmV2elV2ZmJRSlhpd0lZQ0J4RkJrYTZ4dU9MN0tubEtVUWluTS15VDV0bmg4M0xSb2FObTc2eVQwSUluMm1FaVNRZ2FDZ0MwQVFaOGpEaXRXN2VjMzNzMUlhdWfSAaQBQVVfeXFMUDlFTzg5bHA0a0FzUEZCOFI3aEItM0lBeVdQcmZHNVZNRVd6YTM3aHNqOGJfdmtyYlFJTEFSZ0tSMjU3dkhaM0NjLVdMOThIRzluR0RmRFY2SzNuaVhBWEk3Wi0zRUQybG5GRVJDVDAySHNMOGtxMDlRaXMwQ25PU0R3TWhkVElGNFJJQ1Z4Q1NSRUdNWlkzVTVPNW1oeThjcTVlaDc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVC1ZQUN4TGN5MTVVVzZDMVZBTDBRTUE5WTNpbjZheE5FM0kwQVlLbFBrNDZoWU1qVkVTcHZnZmduWEpYSmV2elV2ZmJRSlhpd0lZQ0J4RkJrYTZ4dU9MN0tubEtVUWluTS15VDV0bmg4M0xSb2FObTc2eVQwSUluMm1FaVNRZ2FDZ0MwQVFaOGpEaXRXN2VjMzNzMUlhdWfSAaQBQVVfeXFMUDlFTzg5bHA0a0FzUEZCOFI3aEItM0lBeVdQcmZHNVZNRVd6YTM3aHNqOGJfdmtyYlFJTEFSZ0tSMjU3dkhaM0NjLVdMOThIRzluR0RmRFY2SzNuaVhBWEk3Wi0zRUQybG5GRVJDVDAySHNMOGtxMDlRaXMwQ25PU0R3TWhkVElGNFJJQ1Z4Q1NSRUdNWlkzVTVPNW1oeThjcTVlaDc?oc=5",
+          "source": "MIT Technology Review",
+          "domain": "news.google.com",
+          "published_at": "2026-11-27T08:00:00Z",
+          "summary": "Our 2027 Innovators Under 35 competition is now open MIT Technology Review",
+          "normalized_title": "our 2027 innovators under 35 competition is now open mit technology review",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Ohio State continues climb in national research rankings - The Ohio State University",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM09FdFFJUFpUTnpVY0xkUmZTYTFXdVh5d3hGN2tIZHByNXlfbkpUSE13aTIwQWVYcWMzNllCNGNvQUh6c2k3YWktVm1BeldFNTNVOGNsbm5qZjJaRmp5a3lydUx1MHcxbzNRVmJ4REdVbERTRDFCWmp2RW9wWXh6Z0phbw?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM09FdFFJUFpUTnpVY0xkUmZTYTFXdVh5d3hGN2tIZHByNXlfbkpUSE13aTIwQWVYcWMzNllCNGNvQUh6c2k3YWktVm1BeldFNTNVOGNsbm5qZjJaRmp5a3lydUx1MHcxbzNRVmJ4REdVbERTRDFCWmp2RW9wWXh6Z0phbw?oc=5",
+          "source": "The Ohio State University",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Ohio State continues climb in national research rankings The Ohio State University",
+          "normalized_title": "ohio state continues climb in national research rankings the ohio state university",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit - Scientific American",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVBLYzV3VHhxcUJqMTVVUHNqenRQQWttc2VJeXFTNUZXRjNCNTU3X0duc25DY0J1ZkQzMjFJalJuektFT190MnRGSzlOQV9Rc0Fja3lGVW82WkFjTF9DQV9jOHh0VklSS1VRakZfZ3ZzTDZmOFBOc0UyY1lMRHFDMEN0U1dmU1ZHcWJrTS11Y1BMeERiMGZaQnplTkZ3Slg5TU9ZWTc4eFd6NTg?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVBLYzV3VHhxcUJqMTVVUHNqenRQQWttc2VJeXFTNUZXRjNCNTU3X0duc25DY0J1ZkQzMjFJalJuektFT190MnRGSzlOQV9Rc0Fja3lGVW82WkFjTF9DQV9jOHh0VklSS1VRakZfZ3ZzTDZmOFBOc0UyY1lMRHFDMEN0U1dmU1ZHcWJrTS11Y1BMeERiMGZaQnplTkZ3Slg5TU9ZWTc4eFd6NTg?oc=5",
+          "source": "Scientific American",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit Scientific American",
+          "normalized_title": "anthropic ai reveals major weakness in encryption that quantum computers can exploit scientific american",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU8taVpla19YVHRIZkJTcDRuS0MzVWlPMnNhalNvc19wQUx2LTI3LW16ak1Zd2xjdFpjRHN5ZTVLemEyT21tQzViaHFlRzdkTjVqV2hmZGpDb1NYaEJvbWlQcXg4SUJsek9GcVhvRnJ3RjZlZlZ3NmFRc29xSk1MaTQ2VjFwVlFZa19TVE10QlczWGpqZElzS00wM3JkQ0swTktSWWh4ekJnUzZmNHgzV01XUUN6V2NsSS1yVkJKN1Q?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU8taVpla19YVHRIZkJTcDRuS0MzVWlPMnNhalNvc19wQUx2LTI3LW16ak1Zd2xjdFpjRHN5ZTVLemEyT21tQzViaHFlRzdkTjVqV2hmZGpDb1NYaEJvbWlQcXg4SUJsek9GcVhvRnJ3RjZlZlZ3NmFRc29xSk1MaTQ2VjFwVlFZa19TVE10QlczWGpqZElzS00wM3JkQ0swTktSWWh4ekJnUzZmNHgzV01XUUN6V2NsSS1yVkJKN1Q?oc=5",
+          "source": "PBS",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount PBS",
+          "normalized_title": "tech companies back u s call to upgrade encryption systems as cybersecurity fears mount pbs",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Berkeley Lab Scientists Develop First 6 Tesla High-Temperature Superconducting Dipole Magnet - AZoM",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNU9CdE94bEVpVUpNSzd4M0NBc0E4T2JrZlpLZF9BYVNIUTUzLXRFcGpJUGFSQU9FNDB0SVpVUVRKNFc3LWxiUXNDNVBfby1kSjhzbk93?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNU9CdE94bEVpVUpNSzd4M0NBc0E4T2JrZlpLZF9BYVNIUTUzLXRFcGpJUGFSQU9FNDB0SVpVUVRKNFc3LWxiUXNDNVBfby1kSjhzbk93?oc=5",
+          "source": "AZoM",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T07:47:00Z",
+          "summary": "Berkeley Lab Scientists Develop First 6 Tesla High-Temperature Superconducting Dipole Magnet AZoM",
+          "normalized_title": "berkeley lab scientists develop first 6 tesla high temperature superconducting dipole magnet azom",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+          "source": "The Guardian",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe The Guardian",
+          "normalized_title": "ai labs sitting on bombshell revelations that could cause global chaos experts believe the guardian",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "NSA urges faster encryption upgrades as AI discovery raises security risks - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YaFVwZEwwd3lEQ1VRZUwxVlFQcU1ZcnU4UHU2NGVrX3p2RzVMSHQ3OUdJUFR1NmxTVDUyQnhBbms4QmhBclJBUXM3emtTaVlGNU1VYzNQR1pHWmp4VTN1U2JCMGFNYnlkYVRITzZQWGJxWmpaUDhQUFRaNVlNbzTSAYQBQVVfeXFMTmZsWTQtZUlHeUt2STZwLUs4YmltcTVBWGQ0NlBMdDVVYVlIblh0VTROTENrUjlxSEgxRHJ6N0VLaW9LUXhLY2RHUHVaakMyUUJZbG9sWEVXQVpKSU56R00wS2hkR1ZVMG5OcmthT1NyWVZOS3dMS0hhZFJzNnZBbVEtZFE4?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YaFVwZEwwd3lEQ1VRZUwxVlFQcU1ZcnU4UHU2NGVrX3p2RzVMSHQ3OUdJUFR1NmxTVDUyQnhBbms4QmhBclJBUXM3emtTaVlGNU1VYzNQR1pHWmp4VTN1U2JCMGFNYnlkYVRITzZQWGJxWmpaUDhQUFRaNVlNbzTSAYQBQVVfeXFMTmZsWTQtZUlHeUt2STZwLUs4YmltcTVBWGQ0NlBMdDVVYVlIblh0VTROTENrUjlxSEgxRHJ6N0VLaW9LUXhLY2RHUHVaakMyUUJZbG9sWEVXQVpKSU56R00wS2hkR1ZVMG5OcmthT1NyWVZOS3dMS0hhZFJzNnZBbVEtZFE4?oc=5",
+          "source": "CNBC",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:00:00Z",
+          "summary": "NSA urges faster encryption upgrades as AI discovery raises security risks CNBC",
+          "normalized_title": "nsa urges faster encryption upgrades as ai discovery raises security risks cnbc",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI is Coming for Science’s Biggest Unsolved Mysteries - LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjgwYnZuLVR6YjB5V3hOT2l5UVlERG04YWpfODQtUnFWNkdMcjJGOXVSQUR6S3pmcFF1QjFDR3VkTXNMRnpPV1h5dnNOMjMxSl9mdk1ESGRLSExDQXcxZDBGYnlkYlV5aTlKNDhTYmdibm9ha2szNHV0VXcxZk1KdE0xRGhaWU1Hcnc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjgwYnZuLVR6YjB5V3hOT2l5UVlERG04YWpfODQtUnFWNkdMcjJGOXVSQUR6S3pmcFF1QjFDR3VkTXNMRnpPV1h5dnNOMjMxSl9mdk1ESGRLSExDQXcxZDBGYnlkYlV5aTlKNDhTYmdibm9ha2szNHV0VXcxZk1KdE0xRGhaWU1Hcnc?oc=5",
+          "source": "LinkedIn",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AI is Coming for Science’s Biggest Unsolved Mysteries LinkedIn",
+          "normalized_title": "ai is coming for science s biggest unsolved mysteries linkedin",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Biology - Evolution, Genetics, Ecology - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFlCajBleHhxN2Voem1fZGRBTGx2OWJvdUJBTjcwQzN5SDJsV1VRbF92TFhiZnhuYldvNmtqY0xQdUd6TkV2YWlXRDExVGJrVjlBRWVpdmd0ejVMVW5lLUpHWktRbDVPR1ZFaDZmX0xvWGxVdDMzZ0ZfcWZDa3VMdUctZU1PUEJ6?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFlCajBleHhxN2Voem1fZGRBTGx2OWJvdUJBTjcwQzN5SDJsV1VRbF92TFhiZnhuYldvNmtqY0xQdUd6TkV2YWlXRDExVGJrVjlBRWVpdmd0ejVMVW5lLUpHWktRbDVPR1ZFaDZmX0xvWGxVdDMzZ0ZfcWZDa3VMdUctZU1PUEJ6?oc=5",
+          "source": "Britannica",
+          "domain": "news.google.com",
+          "published_at": "2026-11-27T08:00:00Z",
+          "summary": "Biology - Evolution, Genetics, Ecology Britannica",
+          "normalized_title": "biology evolution genetics ecology britannica",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5",
+          "source": "NBC News",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat NBC News",
+          "normalized_title": "do not ignore this tech giants issue urgent call to upgrade security over ai threat nbc news",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Encryption Fears Explained: Why Rapid Mathematical Advancement Is Fueling Concerns - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeE40SXZuY2ZTQlM1M1JvQkUyc2RQNWZnejExQS1ZSlo5Z2g4SC1WeGJ0WnhWdUxUcDQ1RjJfSnlXSGZkelhaMFhFY2ltc2lseHdkRkZ2RnpuaG16TFVMNkVwbjV2YUVqTTBYeXNZbEFnQ3VSakZkd3RkVVNjRm1rZ2NVM05laVY4WkxFa0VlZkYwQ2w1ajdyRGNBS0liaC1mM1BsWnZOTkQ4bUQ3b1VYUWVhNnYyd19kSl9kTXZUeG9zRzZURHZR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeE40SXZuY2ZTQlM1M1JvQkUyc2RQNWZnejExQS1ZSlo5Z2g4SC1WeGJ0WnhWdUxUcDQ1RjJfSnlXSGZkelhaMFhFY2ltc2lseHdkRkZ2RnpuaG16TFVMNkVwbjV2YUVqTTBYeXNZbEFnQ3VSakZkd3RkVVNjRm1rZ2NVM05laVY4WkxFa0VlZkYwQ2w1ajdyRGNBS0liaC1mM1BsWnZOTkQ4bUQ3b1VYUWVhNnYyd19kSl9kTXZUeG9zRzZURHZR?oc=5",
+          "source": "Forbes",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "AI Encryption Fears Explained: Why Rapid Mathematical Advancement Is Fueling Concerns Forbes",
+          "normalized_title": "ai encryption fears explained why rapid mathematical advancement is fueling concerns forbes",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "How UNSW Bushfire advances global wildfire science and preparedness - Innovation News Network",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDduUXBjT3N1dVVGeXJiOWNaU3c4VWpWM19JeGV3OGxIdm9haENzMlZESEpDeGN2R2g4YTFWRm9ZWnlxRlJmVjY4Wl8ySTY4UzE0LW5xWjg1aFRSZDFOa2FwYmhkaVB6cUd3TFd4NXFkOXhMWWJxbG52TGZqWWgwZnR1MnJTTGd3MF9RdUpSbjE2eTZQYV9GcW1sZEVUTzJBMEp0OGZR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDduUXBjT3N1dVVGeXJiOWNaU3c4VWpWM19JeGV3OGxIdm9haENzMlZESEpDeGN2R2g4YTFWRm9ZWnlxRlJmVjY4Wl8ySTY4UzE0LW5xWjg1aFRSZDFOa2FwYmhkaVB6cUd3TFd4NXFkOXhMWWJxbG52TGZqWWgwZnR1MnJTTGd3MF9RdUpSbjE2eTZQYV9GcW1sZEVUTzJBMEp0OGZR?oc=5",
+          "source": "Innovation News Network",
+          "domain": "news.google.com",
+          "published_at": "2026-12-02T08:29:52Z",
+          "summary": "How UNSW Bushfire advances global wildfire science and preparedness Innovation News Network",
+          "normalized_title": "how unsw bushfire advances global wildfire science and preparedness innovation news network",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Here’s what you need to know about AI’s potential threat to encryption - MIT Technology Review",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHlpOUdkVWFLTjRYMF9oQVdHZ3p6aEZCU1E5N2hOZDc2cFZiUDVmejJ4Sng1N281dXZxaTVoc25TM0hHOHhkdlFobWFoNkhUZ1d4N0pDdVRBaEZ5U1BYVEVoQnhDcWpHYjc3bUZFRlM1Q2lLVkNWT1FxaWJ6SUVnN2dEQndaWW9VX2lzdl80Yk1BS3BLNGfSAZsBQVVfeXFMT1JYMWZ6SmJDMi1oakpUd3N3bzZwdktUcElRaDF6TnNKRUxwcTZuSGdrLUNiMURETl9NLWhLei1tLXl3X3BneDNOMUpyQWVvenJOTU1mU2pGV0REck5RdnhJSGpyWFp4VnRwSVNUTXJIVnNnZ29Wd0x2UDUzZEFEbGNCblhUZ1BFUXlMUHNMMENRNWliR2t4SU15dmM?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHlpOUdkVWFLTjRYMF9oQVdHZ3p6aEZCU1E5N2hOZDc2cFZiUDVmejJ4Sng1N281dXZxaTVoc25TM0hHOHhkdlFobWFoNkhUZ1d4N0pDdVRBaEZ5U1BYVEVoQnhDcWpHYjc3bUZFRlM1Q2lLVkNWT1FxaWJ6SUVnN2dEQndaWW9VX2lzdl80Yk1BS3BLNGfSAZsBQVVfeXFMT1JYMWZ6SmJDMi1oakpUd3N3bzZwdktUcElRaDF6TnNKRUxwcTZuSGdrLUNiMURETl9NLWhLei1tLXl3X3BneDNOMUpyQWVvenJOTU1mU2pGV0REck5RdnhJSGpyWFp4VnRwSVNUTXJIVnNnZ29Wd0x2UDUzZEFEbGNCblhUZ1BFUXlMUHNMMENRNWliR2t4SU15dmM?oc=5",
+          "source": "MIT Technology Review",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "Here’s what you need to know about AI’s potential threat to encryption MIT Technology Review",
+          "normalized_title": "here s what you need to know about ai s potential threat to encryption mit technology review",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "What is Anthropic’s encryption breakthrough and how will it affect data security? - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5",
+          "source": "The Guardian",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "What is Anthropic’s encryption breakthrough and how will it affect data security? The Guardian",
+          "normalized_title": "what is anthropic s encryption breakthrough and how will it affect data security the guardian",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "2026 Edition of Technology Dialogue concludes with key takeaways for leveraging technological convergence - Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9INkZGYUt1WWlVQ05jYzdRaGtUdmUyWUZzdW5DU01yOEVUa0hDbEswQ1Jja3gtSTVNR0kzOG5VamFZQ1kxLXFJWkNpUDJPTUpyRW13V19RMjFOem4xZ1J6cFRQUFktV0lPXzd4aUxRTUZtclpBbGd0c0JR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9INkZGYUt1WWlVQ05jYzdRaGtUdmUyWUZzdW5DU01yOEVUa0hDbEswQ1Jja3gtSTVNR0kzOG5VamFZQ1kxLXFJWkNpUDJPTUpyRW13V19RMjFOem4xZ1J6cFRQUFktV0lPXzd4aUxRTUZtclpBbGd0c0JR?oc=5",
+          "source": "Press Information Bureau",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "2026 Edition of Technology Dialogue concludes with key takeaways for leveraging technological convergence Press Information Bureau",
+          "normalized_title": "2026 edition of technology dialogue concludes with key takeaways for leveraging technological convergence press information bureau",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Labs Hold Bombshell Discoveries Risking Global Chaos - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lQ2Z4U1dZeTNpMVFDajg0eVZCbmFOQU0yWXhpOHFEdGNyQlVfNW1uOWNhc2duOVJ5TEphN21jdzJoTThiX1lNYkR0TnJ3SlhERWlFRHpzUU5pdVc4Qkk3ZWptMldKM1Y5U3BDV2VuREJBb1NHTHc?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lQ2Z4U1dZeTNpMVFDajg0eVZCbmFOQU0yWXhpOHFEdGNyQlVfNW1uOWNhc2duOVJ5TEphN21jdzJoTThiX1lNYkR0TnJ3SlhERWlFRHpzUU5pdVc4Qkk3ZWptMldKM1Y5U3BDV2VuREJBb1NHTHc?oc=5",
+          "source": "Emergent",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI Labs Hold Bombshell Discoveries Risking Global Chaos Emergent",
+          "normalized_title": "ai labs hold bombshell discoveries risking global chaos emergent",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI breakthrough rumour may impact RSA encryption security - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHJEeDVZV3pqRmhSZzdUbFItWFNLd0VWSnVPcm5acDFBTVpULTVkQ1FnbWV1UnFXUUt3WDBLR2ZMTmxpcnNhMldnZkc1enl6NzdGeENLcmZYanp6QnFiLUZ2bkpkMk5sTUwyS2RVTzNsN29LejJRMzV5YUZfaXAzUDIyWDU0aUtSblZGSTZxU1lUMWZxbmlaSVlPWkRDUU5kU0JnVUp5cFpDQdIBrwFBVV95cUxOcmJNTkxkc09tcm45a0M1S3JQczJtM3E0YjBZdERHQlRrU1MtNXhKSl93MGd6emJYYnA4QXNibXFtNlNQNEVCcFlIb2xkWmJvMmhLczlwR3ExbGxCeG1tVE1vTmpkVkJYOElUQ1Q5VzJfdUw3N2pEbk8xR2M5TjFtWVFET1Ixd2lvcTI2QnlBb1hJZEFSTmdRRWstR2lBbUVuYU5TRGFLVnRTaXRWNzlV?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHJEeDVZV3pqRmhSZzdUbFItWFNLd0VWSnVPcm5acDFBTVpULTVkQ1FnbWV1UnFXUUt3WDBLR2ZMTmxpcnNhMldnZkc1enl6NzdGeENLcmZYanp6QnFiLUZ2bkpkMk5sTUwyS2RVTzNsN29LejJRMzV5YUZfaXAzUDIyWDU0aUtSblZGSTZxU1lUMWZxbmlaSVlPWkRDUU5kU0JnVUp5cFpDQdIBrwFBVV95cUxOcmJNTkxkc09tcm45a0M1S3JQczJtM3E0YjBZdERHQlRrU1MtNXhKSl93MGd6emJYYnA4QXNibXFtNlNQNEVCcFlIb2xkWmJvMmhLczlwR3ExbGxCeG1tVE1vTmpkVkJYOElUQ1Q5VzJfdUw3N2pEbk8xR2M5TjFtWVFET1Ixd2lvcTI2QnlBb1hJZEFSTmdRRWstR2lBbUVuYU5TRGFLVnRTaXRWNzlV?oc=5",
+          "source": "TechGig",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "AI breakthrough rumour may impact RSA encryption security TechGig",
+          "normalized_title": "ai breakthrough rumour may impact rsa encryption security techgig",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI and P vs NP problem: Could one mathematical discovery change everything? - The News International",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjRoWVdiNXgyUi1pWFJrem4yMDVnMEYzd2dYdm5paUpTWVprM3NfMXUtT1QyRnk4UXdYaXc2ME5FcVBYMHNSdnRKOXJhMkx1a1ZzUHhiMUNENnkwRTR1T0oybmZlTTJrUTk1U19KVXJxWEc3U1RDWE9MUm5zOF94aHpOak5sYUhkMzFKRGlfejdiRVhRcmczbF9kLUxfWjdEYnhvd1NTbnphOXZSX3NjUEMtZV96d9IBsgFBVV95cUxPRmo1T25GRkhOeHJjci1LajRtaGdGMmtRLTVlNnZuOHZaUEZWOHJKcm1kckVVcDAtekxQWUZDOC0zWWNTMDRkd0RTOWFwOThsczNkVEZfWDZRZXpwaG9WV0pLdVJIZ21oRjhYT2x1UGpPQW9yRGo0T2hhNk81VGVFNkVrUnBWb1Nuc1NhMnVIWUpfaGNXekF4M2UwRG1UckZaRThocDRvYWxkd1dPSGdfRmh3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjRoWVdiNXgyUi1pWFJrem4yMDVnMEYzd2dYdm5paUpTWVprM3NfMXUtT1QyRnk4UXdYaXc2ME5FcVBYMHNSdnRKOXJhMkx1a1ZzUHhiMUNENnkwRTR1T0oybmZlTTJrUTk1U19KVXJxWEc3U1RDWE9MUm5zOF94aHpOak5sYUhkMzFKRGlfejdiRVhRcmczbF9kLUxfWjdEYnhvd1NTbnphOXZSX3NjUEMtZV96d9IBsgFBVV95cUxPRmo1T25GRkhOeHJjci1LajRtaGdGMmtRLTVlNnZuOHZaUEZWOHJKcm1kckVVcDAtekxQWUZDOC0zWWNTMDRkd0RTOWFwOThsczNkVEZfWDZRZXpwaG9WV0pLdVJIZ21oRjhYT2x1UGpPQW9yRGo0T2hhNk81VGVFNkVrUnBWb1Nuc1NhMnVIWUpfaGNXekF4M2UwRG1UckZaRThocDRvYWxkd1dPSGdfRmh3?oc=5",
+          "source": "The News International",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI and P vs NP problem: Could one mathematical discovery change everything? The News International",
+          "normalized_title": "ai and p vs np problem could one mathematical discovery change everything the news international",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "A microscopic discovery with major energy storage implications - Energy Magazine",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFpfR0dBaWItelJUcVNJOG5mMGFDb0NvWGxMRDhIY3pKMi1lbWtqZU9IT05TTmVWTHVtR1VoemNKbERTaFktS3VHLVBfajJTZTF4UG44VFJMWEViNEx2amlCQ0VaVUNTNnFXSWFjTDBqOHpkVVNuRGxTVGJ0X0RYeEgxZ3RYUlBoa3pvdlJVZU5xNHVpT0Z3TUgwMm5zQQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFpfR0dBaWItelJUcVNJOG5mMGFDb0NvWGxMRDhIY3pKMi1lbWtqZU9IT05TTmVWTHVtR1VoemNKbERTaFktS3VHLVBfajJTZTF4UG44VFJMWEViNEx2amlCQ0VaVUNTNnFXSWFjTDBqOHpkVVNuRGxTVGJ0X0RYeEgxZ3RYUlBoa3pvdlJVZU5xNHVpT0Z3TUgwMm5zQQ?oc=5",
+          "source": "Energy Magazine",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "A microscopic discovery with major energy storage implications Energy Magazine",
+          "normalized_title": "a microscopic discovery with major energy storage implications energy magazine",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI May Have Already Breached RSA Encryption Defenses, Narrowing Banks' Security Window to Months - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWkU1Y3FHbHl1N1ZuWVRIaGJCMUliRFVmVkxqRmE3U2NrOER5dk56ZXAzSG40OF93UUNaajBYaFBYbEMwTkJPbnhrSk14a0Yyc1Zra1BvQkR3ZzZ3NkNRTFVpYW1MWjUyRThGZ3E2QV9iNXFpUkE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWkU1Y3FHbHl1N1ZuWVRIaGJCMUliRFVmVkxqRmE3U2NrOER5dk56ZXAzSG40OF93UUNaajBYaFBYbEMwTkJPbnhrSk14a0Yyc1Zra1BvQkR3ZzZ3NkNRTFVpYW1MWjUyRThGZ3E2QV9iNXFpUkE?oc=5",
+          "source": "BigGo Finance",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "AI May Have Already Breached RSA Encryption Defenses, Narrowing Banks' Security Window to Months BigGo Finance",
+          "normalized_title": "ai may have already breached rsa encryption defenses narrowing banks security window to months biggo finance",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Tesla stock hits major milestone amid SpaceX merger talks - The News International",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2lOQTBkQ3Bpc2w4MkZGR3hibGNlY1VLMFhLeW1MdXFSbzJwdHJEU3hHaTZyV3hMWS1LTlhJWGJWNWt6SXR2d1BsWDdwOEp2S1lIalpmN0ViMjhUamJocVNYVU1iRXNjVWczVTEzZkxpb0lZY3Q1STZDWWNGNnU4b2gzUFp1M2k4QTJHYmtFSDVkcXkzQU80dnZFX1RyUGxW0gGcAUFVX3lxTFA0MEo1MFVZeHdnXzRvR21iRC04VHIxNXZ1bk9CT1B3TUhZdXhJSm14TUlOU2ZtX095ZVVIUjBnUUZVTE0yTTNUMDZZcnhZT2RLbUxISzVIdXZHbkhlenFhNUdOaGJIeHBPSV9lNV92ZGdlTXpfc2RJMWxKTnpIVkgzZVB3aXd2VjMxM1JZNXpqMmN0NHR5LXM2b2RvOQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2lOQTBkQ3Bpc2w4MkZGR3hibGNlY1VLMFhLeW1MdXFSbzJwdHJEU3hHaTZyV3hMWS1LTlhJWGJWNWt6SXR2d1BsWDdwOEp2S1lIalpmN0ViMjhUamJocVNYVU1iRXNjVWczVTEzZkxpb0lZY3Q1STZDWWNGNnU4b2gzUFp1M2k4QTJHYmtFSDVkcXkzQU80dnZFX1RyUGxW0gGcAUFVX3lxTFA0MEo1MFVZeHdnXzRvR21iRC04VHIxNXZ1bk9CT1B3TUhZdXhJSm14TUlOU2ZtX095ZVVIUjBnUUZVTE0yTTNUMDZZcnhZT2RLbUxISzVIdXZHbkhlenFhNUdOaGJIeHBPSV9lNV92ZGdlTXpfc2RJMWxKTnpIVkgzZVB3aXd2VjMxM1JZNXpqMmN0NHR5LXM2b2RvOQ?oc=5",
+          "source": "The News International",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "Tesla stock hits major milestone amid SpaceX merger talks The News International",
+          "normalized_title": "tesla stock hits major milestone amid spacex merger talks the news international",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "580,000 Messages Reveal How Scientists Are Using ChatGPT — and the Findings Could Transform Scientific Discovery - Aviamost",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWFNTGVOb0x2Tm1MTEpFTU1CZk56Ti16eEJQaV9HRXcyNE5PdEw3YW1qZGpVbDg5Mk1qNXg0UW9QZXFYa2xNUUF6b2N0bm9wTzh2UW9VOFpPbDR4blZuNG03NmI4U0NBU1dRdFNHVlN4UktYMUFQdmo5Q3VSZVEwZGloZm9GZnB4ZXZMZXJSZnV1NXFTQVR3VW9ycklST3hJa0xYOFNOOWpiS1VkMFpCOEZKN085QU1aRExXYmVrZkoxdjhuLUdmNVpR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWFNTGVOb0x2Tm1MTEpFTU1CZk56Ti16eEJQaV9HRXcyNE5PdEw3YW1qZGpVbDg5Mk1qNXg0UW9QZXFYa2xNUUF6b2N0bm9wTzh2UW9VOFpPbDR4blZuNG03NmI4U0NBU1dRdFNHVlN4UktYMUFQdmo5Q3VSZVEwZGloZm9GZnB4ZXZMZXJSZnV1NXFTQVR3VW9ycklST3hJa0xYOFNOOWpiS1VkMFpCOEZKN085QU1aRExXYmVrZkoxdjhuLUdmNVpR?oc=5",
+          "source": "Aviamost",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "580,000 Messages Reveal How Scientists Are Using ChatGPT — and the Findings Could Transform Scientific Discovery Aviamost",
+          "normalized_title": "580 000 messages reveal how scientists are using chatgpt and the findings could transform scientific discovery aviamost",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Tech giants, U.S. security agency issue urgent call to upgrade cybersecurity as AI fears mount - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXZQT3BfSzY3ZWtza0tDY3premRMOFdrUTBoWWRtSVlxSHJBVGlVTXVhaFUzSk1Gc0ZVTkRyRmItbG9iRmo3d2ZqTjhjZ3VDbzdJblVRZ0hzb2dMU0ZybHpMNXYxS3BHV1FZNnNIaDhjaXRUTGllOVh2NjZmTlk3cTM4SEpVOVNlLXE3cTBTM1N2ZFRqTWRZM3U2d2hwUjViaDlTLXNDQUsxZ0NDbUw2YV8ycTBXSnN0LWppLUtPb1pDZFdqTnNUZg?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXZQT3BfSzY3ZWtza0tDY3premRMOFdrUTBoWWRtSVlxSHJBVGlVTXVhaFUzSk1Gc0ZVTkRyRmItbG9iRmo3d2ZqTjhjZ3VDbzdJblVRZ0hzb2dMU0ZybHpMNXYxS3BHV1FZNnNIaDhjaXRUTGllOVh2NjZmTlk3cTM4SEpVOVNlLXE3cTBTM1N2ZFRqTWRZM3U2d2hwUjViaDlTLXNDQUsxZ0NDbUw2YV8ycTBXSnN0LWppLUtPb1pDZFdqTnNUZg?oc=5",
+          "source": "The Globe and Mail",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "Tech giants, U.S. security agency issue urgent call to upgrade cybersecurity as AI fears mount The Globe and Mail",
+          "normalized_title": "tech giants u s security agency issue urgent call to upgrade cybersecurity as ai fears mount the globe and mail",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "UNICEF, GES empower 80 girls in STEM - Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUllaRWVoNV9GYmk0MlFuS003REQ0UFpBc3dKeWpDUTE2UDZ5MnBSNF9YWFBhcXBsaW44M0g2ak5EQkYxQ0ZhTWYzaGRRTXJXT3EwdllCN01NR2EtMk1DWnc3OWtOeFRLVFBfOV9HQmFaRWxTcjRFSEZYM05oMTlCZVRTUnJfenZk0gGHAUFVX3lxTFBRdGs0d0ZiTnkxaFFQN3NHZ2ZrbWg2NGIwRVZLVFpTbUlsUy1jNlc1dWtEV0p3RVpuaTNWSDQ4ZEd3bTVBWDdXS0ZwWmU3cklnNWNwNm5IRjE1MUE0N3cxZXZzYjN2STJhMVVFeVRWNUhpdEdPaUNaSC0tYU40M0NFVEdWNmxIOA?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUllaRWVoNV9GYmk0MlFuS003REQ0UFpBc3dKeWpDUTE2UDZ5MnBSNF9YWFBhcXBsaW44M0g2ak5EQkYxQ0ZhTWYzaGRRTXJXT3EwdllCN01NR2EtMk1DWnc3OWtOeFRLVFBfOV9HQmFaRWxTcjRFSEZYM05oMTlCZVRTUnJfenZk0gGHAUFVX3lxTFBRdGs0d0ZiTnkxaFFQN3NHZ2ZrbWg2NGIwRVZLVFpTbUlsUy1jNlc1dWtEV0p3RVpuaTNWSDQ4ZEd3bTVBWDdXS0ZwWmU3cklnNWNwNm5IRjE1MUE0N3cxZXZzYjN2STJhMVVFeVRWNUhpdEdPaUNaSC0tYU40M0NFVEdWNmxIOA?oc=5",
+          "source": "Modern Ghana",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:00:00Z",
+          "summary": "UNICEF, GES empower 80 girls in STEM Modern Ghana",
+          "normalized_title": "unicef ges empower 80 girls in stem modern ghana",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Recent Developments in Artificial Intelligence in the Sciences: From Computational Tool to Scientific Partner - LPU",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnFBRXR6dTNtc3lXWkhLWnU2dHNRSGxGRjBTUUJvSEloVU1PUngzazBudndiNHVITEFLdEhDX2d1SkE5ZUxnaHZXVDVqQWo1QzFMcS1sM1VJUjFwRGQtSElFSm4tNnFrV0VwUU10T2Q0a1NqS2RlRU90N2xYOVV2SFd0QVFZT19sVDhSVmo2bVlPZEtBX2QtMnBRU2JVcDFtUUhJbHA3QnoyY2M5bWVPU2tFRVBDcG1qZW9KaU9SU0ltZGY2WUhmLVRfRFcyQQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnFBRXR6dTNtc3lXWkhLWnU2dHNRSGxGRjBTUUJvSEloVU1PUngzazBudndiNHVITEFLdEhDX2d1SkE5ZUxnaHZXVDVqQWo1QzFMcS1sM1VJUjFwRGQtSElFSm4tNnFrV0VwUU10T2Q0a1NqS2RlRU90N2xYOVV2SFd0QVFZT19sVDhSVmo2bVlPZEtBX2QtMnBRU2JVcDFtUUhJbHA3QnoyY2M5bWVPU2tFRVBDcG1qZW9KaU9SU0ltZGY2WUhmLVRfRFcyQQ?oc=5",
+          "source": "LPU",
+          "domain": "news.google.com",
+          "published_at": "2026-12-03T08:03:08Z",
+          "summary": "Recent Developments in Artificial Intelligence in the Sciences: From Computational Tool to Scientific Partner LPU",
+          "normalized_title": "recent developments in artificial intelligence in the sciences from computational tool to scientific partner lpu",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Binance resolves major withdrawal issue and clears pending requests - The News International",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmlSaEpIQkN0X016c1NTZTUwZkE3LVRROUNRMlVlbmlpcnI5bXk2dkk0d1pZNXVzUWR1S1V6Q3k5LWlROVRMQWRmb092VlFtVDA5bzJYMnRSeUdPSUNRNGtVNTFJRVV0S0cxTXJBWjl2VXRPRnpjaWR5S21sYkNmSFB5dGRhc1ZyUkhtVnlJUlBzQW9wSzhRU2x2QUc1Q3laMHZXRlNHcjJvdDNsMXfSAaoBQVVfeXFMUHE5TE9mOG9rMFA3U0lfZ0hhQ0s3elpjd0R2RkJDdzVFX1dJRFNuUUlDLV9ja2xNV05nTUFmN0VUcEpsOWZNX094S3JmWUhubnhBQkNMYWpHSThSeXp2ODdkSEtrRXlZWGVhMDczUVJrNFdqVXRlRFNZQUdQNnpzeFl1NHZKcElpTjB4Q3hWWmRVazA5VGQzYjVmNlVrT3FMem5qT2xEWklpWEE?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmlSaEpIQkN0X016c1NTZTUwZkE3LVRROUNRMlVlbmlpcnI5bXk2dkk0d1pZNXVzUWR1S1V6Q3k5LWlROVRMQWRmb092VlFtVDA5bzJYMnRSeUdPSUNRNGtVNTFJRVV0S0cxTXJBWjl2VXRPRnpjaWR5S21sYkNmSFB5dGRhc1ZyUkhtVnlJUlBzQW9wSzhRU2x2QUc1Q3laMHZXRlNHcjJvdDNsMXfSAaoBQVVfeXFMUHE5TE9mOG9rMFA3U0lfZ0hhQ0s3elpjd0R2RkJDdzVFX1dJRFNuUUlDLV9ja2xNV05nTUFmN0VUcEpsOWZNX094S3JmWUhubnhBQkNMYWpHSThSeXp2ODdkSEtrRXlZWGVhMDczUVJrNFdqVXRlRFNZQUdQNnpzeFl1NHZKcElpTjB4Q3hWWmRVazA5VGQzYjVmNlVrT3FMem5qT2xEWklpWEE?oc=5",
+          "source": "The News International",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T16:40:00Z",
+          "summary": "Binance resolves major withdrawal issue and clears pending requests The News International",
+          "normalized_title": "binance resolves major withdrawal issue and clears pending requests the news international",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026 - Media OutReach Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVdJdm1qazJJbm1ud1VlMVRTNWZhbm9jR3k0RkJwT0o0a0hyeHhZbVNLRGZzazZHb3dKNlVPYTh2RXI3T01oZ2N5Z0ozTGdRQ2FpY21kS05KY19PZG0xNy1TUjBwajA3Nm5BNXVjYVVuOWs0TTI1RjhseWhsbkZYQW1fbDdsM3hZU2ZiWVNBNzFoN1lVSVJOYW5qYjhfbFZyaDM5ZmpzTF9wRFJRaXVHMUQxZmd3anEtRHBjVTRJbkYyeVB0VW5LUDlhQ0dneV93?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVdJdm1qazJJbm1ud1VlMVRTNWZhbm9jR3k0RkJwT0o0a0hyeHhZbVNLRGZzazZHb3dKNlVPYTh2RXI3T01oZ2N5Z0ozTGdRQ2FpY21kS05KY19PZG0xNy1TUjBwajA3Nm5BNXVjYVVuOWs0TTI1RjhseWhsbkZYQW1fbDdsM3hZU2ZiWVNBNzFoN1lVSVJOYW5qYjhfbFZyaDM5ZmpzTF9wRFJRaXVHMUQxZmd3anEtRHBjVTRJbkYyeVB0VW5LUDlhQ0dneV93?oc=5",
+          "source": "Media OutReach Newswire",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "World-Leading Scientific Minds to Gather at VinFuture Sci-Tech Week 2026 Media OutReach Newswire",
+          "normalized_title": "world leading scientific minds to gather at vinfuture sci tech week 2026 media outreach newswire",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "20 New Technology Trends in 2027 You Should Know - Simplilearn.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Qlh1S3htejlyck9TZjZacklqZ0dpMUpwRWJxMWtkQkVpSUl6c0I0S0M5MWdfV0JQOU0yZkpfVVFUN3kwZGFyMHFlWWdaYnIwWmpDOGxIOG96NFNYS2JfWi1VcjJxTGVzSEppUVpScGlqTksy?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Qlh1S3htejlyck9TZjZacklqZ0dpMUpwRWJxMWtkQkVpSUl6c0I0S0M5MWdfV0JQOU0yZkpfVVFUN3kwZGFyMHFlWWdaYnIwWmpDOGxIOG96NFNYS2JfWi1VcjJxTGVzSEppUVpScGlqTksy?oc=5",
+          "source": "Simplilearn.com",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "20 New Technology Trends in 2027 You Should Know Simplilearn.com",
+          "normalized_title": "20 new technology trends in 2027 you should know simplilearn com",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Specialist factual commissioning: Science - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdExSdWJqZXVFQ0lsZXJDOExJektKaUVPU0g1Y2JxeDEzemRPUkpjWWgwLWYwNG1xeExuUjM3Q24waEFlenI0VGdxcUk1d2pLN0YwQ0xR?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdExSdWJqZXVFQ0lsZXJDOExJektKaUVPU0g1Y2JxeDEzemRPUkpjWWgwLWYwNG1xeExuUjM3Q24waEFlenI0VGdxcUk1d2pLN0YwQ0xR?oc=5",
+          "source": "BBC",
+          "domain": "news.google.com",
+          "published_at": "2026-12-01T08:00:00Z",
+          "summary": "Specialist factual commissioning: Science BBC",
+          "normalized_title": "specialist factual commissioning science bbc",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "MPs IMPRESSED BY NARO INNOVATIONS… Legislators Discover New Crop Varieties, Livestock Breakthroughs, Fish Breeding Technologies In Oversight Visit - Red Pepper",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQWNqa2VuendlWEZaNDRRcmFpaDRMd0V2UUJvUUxlbEtWSEtmSFlOdTFkeURUSGlXekxIQXgzY2pPZzlFRnMzNW5qTGdqZWRPX05SR01DS0F1SUlkT3FwVWw3SnF6bWNXZGl3LUtDTEh0SmFXWVhXdlhpX255U3lNSUFNSDJaNHhkTDdhaGZxdlVoSGZiNkpLWHdfQktrTnh3OGNQUTBQQVhUYmJUbW50WTNhb1pha2gxakY4bmE2MmdSQkR6eW5BNWxzVkdyNWgyMmxGQk82UDFQOTVDcTJyU1o0MHlkdWVoSUF5TTl2V0NUaVhSQWMzaURuUTQxZFlfY0JjSjJB?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQWNqa2VuendlWEZaNDRRcmFpaDRMd0V2UUJvUUxlbEtWSEtmSFlOdTFkeURUSGlXekxIQXgzY2pPZzlFRnMzNW5qTGdqZWRPX05SR01DS0F1SUlkT3FwVWw3SnF6bWNXZGl3LUtDTEh0SmFXWVhXdlhpX255U3lNSUFNSDJaNHhkTDdhaGZxdlVoSGZiNkpLWHdfQktrTnh3OGNQUTBQQVhUYmJUbW50WTNhb1pha2gxakY4bmE2MmdSQkR6eW5BNWxzVkdyNWgyMmxGQk82UDFQOTVDcTJyU1o0MHlkdWVoSUF5TTl2V0NUaVhSQWMzaURuUTQxZFlfY0JjSjJB?oc=5",
+          "source": "Red Pepper",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "MPs IMPRESSED BY NARO INNOVATIONS… Legislators Discover New Crop Varieties, Livestock Breakthroughs, Fish Breeding Technologies In Oversight Visit Red Pepper",
+          "normalized_title": "mps impressed by naro innovations legislators discover new crop varieties livestock breakthroughs fish breeding technologies in oversight visit red pepper",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Breakthroughs Raise Global Encryption Security Concerns - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcEg4Y2RLSDFTczJ5b1JacnZpNDFWMWNsR0NJSlR2a25RNF9ETDRTOTlHMUxINGV6QWRhTTlPbGNIRElfNzg1OXJ0N2JuSmt1Wnd1LWdVV2RCT2JrUld6MXBLeTg1X2hxdWpV?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fcEg4Y2RLSDFTczJ5b1JacnZpNDFWMWNsR0NJSlR2a25RNF9ETDRTOTlHMUxINGV6QWRhTTlPbGNIRElfNzg1OXJ0N2JuSmt1Wnd1LWdVV2RCT2JrUld6MXBLeTg1X2hxdWpV?oc=5",
+          "source": "cwibc.co.id",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI Breakthroughs Raise Global Encryption Security Concerns cwibc.co.id",
+          "normalized_title": "ai breakthroughs raise global encryption security concerns cwibc co id",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "VinFuture 2026 Awards awaits new scientific breakthroughs - Laodong.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlrcHpHRlBYczB4MW9XWnZYVGxFTGtJQ0hXRjJIUFlxbVp4ZXNuVGlxSDRiMWE2SU52VlVFSFU4NlhBTzNhWWlLYjFYbE9hWmRSajN2ZXFnbWpLTUpibzVNR2JSdWNyRDNHOHdkM1N6VldMUzVNMnFINzFCazJ2YzJzZW5PT0JxeDVkN3dIc01ZZmlGYUZPRHhEZ1dBdThiZ2hOZTl2MEh2ZVk?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHlrcHpHRlBYczB4MW9XWnZYVGxFTGtJQ0hXRjJIUFlxbVp4ZXNuVGlxSDRiMWE2SU52VlVFSFU4NlhBTzNhWWlLYjFYbE9hWmRSajN2ZXFnbWpLTUpibzVNR2JSdWNyRDNHOHdkM1N6VldMUzVNMnFINzFCazJ2YzJzZW5PT0JxeDVkN3dIc01ZZmlGYUZPRHhEZ1dBdThiZ2hOZTl2MEh2ZVk?oc=5",
+          "source": "Laodong.vn",
+          "domain": "news.google.com",
+          "published_at": "2026-11-30T08:00:00Z",
+          "summary": "VinFuture 2026 Awards awaits new scientific breakthroughs Laodong.vn",
+          "normalized_title": "vinfuture 2026 awards awaits new scientific breakthroughs laodong vn",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "AI Breakthroughs Raise Global Encryption Security Fears - Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16bVFnTmxmcGZ2MHBWTXdpMGF1LS1CYlkxbEtuT3lROU92UkxocVM4d1ZWZTJfU1NWWmhqY1JBb2VFZ182OUtkUEUxdFpiandWal95NXJVYUFzemxBRjBPejI3dGEwNnNNTHg3ZEZHWjNfU2NoeFduTQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16bVFnTmxmcGZ2MHBWTXdpMGF1LS1CYlkxbEtuT3lROU92UkxocVM4d1ZWZTJfU1NWWmhqY1JBb2VFZ182OUtkUEUxdFpiandWal95NXJVYUFzemxBRjBPejI3dGEwNnNNTHg3ZEZHWjNfU2NoeFduTQ?oc=5",
+          "source": "Limapagi",
+          "domain": "news.google.com",
+          "published_at": "2026-11-28T08:00:00Z",
+          "summary": "AI Breakthroughs Raise Global Encryption Security Fears Limapagi",
+          "normalized_title": "ai breakthroughs raise global encryption security fears limapagi",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Could AI Break Encryption? Experts Point to Possible Cryptography Breakthrough - Blockonomi",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5hMlB0UzBZSTVfSnMyYm1zdm4tbkdwdFFjNERFdjB1UFhQOEtRTHRlTzBvTUp6Zlo1T0RXY0FKSkxVUGtiOVFMQ1JvQnR1OVVOSVF4X21ZRXBHUmxBUkZLWHBSUUtBVVJpWl9fbWhZdFNra0xPZEhybnVwMGVnMl9JemRBV1dja2hxcExlNkQ0Q1ItdGhGTElqVFhnUXJ6LXhV?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5hMlB0UzBZSTVfSnMyYm1zdm4tbkdwdFFjNERFdjB1UFhQOEtRTHRlTzBvTUp6Zlo1T0RXY0FKSkxVUGtiOVFMQ1JvQnR1OVVOSVF4X21ZRXBHUmxBUkZLWHBSUUtBVVJpWl9fbWhZdFNra0xPZEhybnVwMGVnMl9JemRBV1dja2hxcExlNkQ0Q1ItdGhGTElqVFhnUXJ6LXhV?oc=5",
+          "source": "Blockonomi",
+          "domain": "news.google.com",
+          "published_at": "2026-11-29T08:00:00Z",
+          "summary": "Could AI Break Encryption? Experts Point to Possible Cryptography Breakthrough Blockonomi",
+          "normalized_title": "could ai break encryption experts point to possible cryptography breakthrough blockonomi",
+          "provider": "google_news",
+          "language": ""
+        }
+      ],
+      "articles_outside_window": [
+        {
+          "title": "From discovery to impact: Philanthropy’s growing push to advance neuroscience for society - Nonprofit Quarterly",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmZLdGdOYk1sbEJlbkdwdkRSLUE5cHozNmZoUk1qTFpyVnJlUlRHcG1jMmUwTnpKTEpLWUtjalhIVldSaUFsR2ZoUTNjaFptNjRJOEd2dHlXVlZsSy1zWFJKaXlYVGFQLVlXa1hnNmM2czRJUGZZVEkzRzN4MWo2NXpxa0RBYmNZVG9RN2dmbkVMUlF3QlR2XzgyVHRsNnFmM1Z3UDhybFlXa3FFdUEybEdQWDhaaWxYYkZz?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmZLdGdOYk1sbEJlbkdwdkRSLUE5cHozNmZoUk1qTFpyVnJlUlRHcG1jMmUwTnpKTEpLWUtjalhIVldSaUFsR2ZoUTNjaFptNjRJOEd2dHlXVlZsSy1zWFJKaXlYVGFQLVlXa1hnNmM2czRJUGZZVEkzRzN4MWo2NXpxa0RBYmNZVG9RN2dmbkVMUlF3QlR2XzgyVHRsNnFmM1Z3UDhybFlXa3FFdUEybEdQWDhaaWxYYkZz?oc=5",
+          "source": "Nonprofit Quarterly",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "From discovery to impact: Philanthropy’s growing push to advance neuroscience for society Nonprofit Quarterly",
+          "normalized_title": "from discovery to impact philanthropy s growing push to advance neuroscience for society nonprofit quarterly",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "NSA and Big Tech sound alarm over AI threat to encryption Reuters",
+          "normalized_title": "nsa and big tech sound alarm over ai threat to encryption reuters",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Why a mysterious math breakthrough has tech firms scrambling to protect your data - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVhqN0VRdlJUeGc5Y2YtSHY0SGxUSERsYTl1N1JkVWZaaUYzbFV3WU1xUWRuY1BxSUNqWUtIRFdEdjQxTnNwUDZVUk1qZlh3eGUzZ003OUxMOTVuWkxuMFJyTlNxODlMUEJsRDd3VUR4ejQ4eXowUE8yUXhXSlBxRk5aeDdfRi0wVFlwVWxnVENUTFRMTU1PZkJINk5TalA5R1QybTJoTlZvalpTU0E4aDNxam1ZbXdQU1VnYk5iSFE0UzJCREVxQVh5TktkRFlRNHNJNE9zdGw4bHJKVmFKRDYzcklpUGpDbjBJZkdybDZZeEVPc2Y4NWFleWpXR1RZT0dTNUVUTGU3QlByaXk3d01KT2QxZ3dwbFRaVzVuUmY0LS00RE5OaEpqVQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVhqN0VRdlJUeGc5Y2YtSHY0SGxUSERsYTl1N1JkVWZaaUYzbFV3WU1xUWRuY1BxSUNqWUtIRFdEdjQxTnNwUDZVUk1qZlh3eGUzZ003OUxMOTVuWkxuMFJyTlNxODlMUEJsRDd3VUR4ejQ4eXowUE8yUXhXSlBxRk5aeDdfRi0wVFlwVWxnVENUTFRMTU1PZkJINk5TalA5R1QybTJoTlZvalpTU0E4aDNxam1ZbXdQU1VnYk5iSFE0UzJCREVxQVh5TktkRFlRNHNJNE9zdGw4bHJKVmFKRDYzcklpUGpDbjBJZkdybDZZeEVPc2Y4NWFleWpXR1RZT0dTNUVUTGU3QlByaXk3d01KT2QxZ3dwbFRaVzVuUmY0LS00RE5OaEpqVQ?oc=5",
+          "source": "The Washington Post",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Why a mysterious math breakthrough has tech firms scrambling to protect your data The Washington Post",
+          "normalized_title": "why a mysterious math breakthrough has tech firms scrambling to protect your data the washington post",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "3 major AI breakthroughs in 2026: From autonomous hacking to proficiency in sports - NewsGram",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84aXQybjU3RnZxdzJRblRrU1hYbXIxVVhMTDkxbXd1SVZEcFVOVDVET2swNnEzZ3ZvdVZjRk5aOW91bjVXZmlVZmhBSDRmY1UtQXpTUlZ3UGgwamhBUTBlYnpMdnpOTVBQVmZBaEotV1UtbFUzSGRWZFVR0gGHAUFVX3lxTE54MUQ3YVczeEtVYjkzd01yVXR1Y3UycTVpMzBEOWRtWnN4T2xnOUJucjZ0VXlpZEFzQnFleHhGeEVuSEVqUHhHTFQwVW0xdnU0bms5UTBlVENmdEE1U1dyaTlxMnZFYWZxc3o3TGVocmprMzVpYnotbnZHSnhqY3hfbzREbzN6VQ?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84aXQybjU3RnZxdzJRblRrU1hYbXIxVVhMTDkxbXd1SVZEcFVOVDVET2swNnEzZ3ZvdVZjRk5aOW91bjVXZmlVZmhBSDRmY1UtQXpTUlZ3UGgwamhBUTBlYnpMdnpOTVBQVmZBaEotV1UtbFUzSGRWZFVR0gGHAUFVX3lxTE54MUQ3YVczeEtVYjkzd01yVXR1Y3UycTVpMzBEOWRtWnN4T2xnOUJucjZ0VXlpZEFzQnFleHhGeEVuSEVqUHhHTFQwVW0xdnU0bms5UTBlVENmdEE1U1dyaTlxMnZFYWZxc3o3TGVocmprMzVpYnotbnZHSnhqY3hfbzREbzN6VQ?oc=5",
+          "source": "NewsGram",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T04:30:00Z",
+          "summary": "3 major AI breakthroughs in 2026: From autonomous hacking to proficiency in sports NewsGram",
+          "normalized_title": "3 major ai breakthroughs in 2026 from autonomous hacking to proficiency in sports newsgram",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Hanoi to honor global scientific breakthroughs at $4.5 million VinFuture Awards - Báo VietNamNet",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbldtYURsWWhWSHM5NGZJa2tPVlNlUjc2aGNIN1JCeHVTYThxNll5ZFhNYXJ4S01zQ3dvMmN4T3FzZ0o2bDBUWVhoZzg5OUtLTzZQbHdhTnJZUk1RZXQzMVktcnk5RFVxX0UxcG9qaDAyTV9uVmJmLV91MVJXbmljdjUwS1dJZWJYazRwNFdLSEpFRmVsMjM3ZXJLYjgwVkxfbkM0M1VqWU5YS2RFQS1QTnNsNExvaHM?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbldtYURsWWhWSHM5NGZJa2tPVlNlUjc2aGNIN1JCeHVTYThxNll5ZFhNYXJ4S01zQ3dvMmN4T3FzZ0o2bDBUWVhoZzg5OUtLTzZQbHdhTnJZUk1RZXQzMVktcnk5RFVxX0UxcG9qaDAyTV9uVmJmLV91MVJXbmljdjUwS1dJZWJYazRwNFdLSEpFRmVsMjM3ZXJLYjgwVkxfbkM0M1VqWU5YS2RFQS1QTnNsNExvaHM?oc=5",
+          "source": "Báo VietNamNet",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Hanoi to honor global scientific breakthroughs at $4.5 million VinFuture Awards Báo VietNamNet",
+          "normalized_title": "hanoi to honor global scientific breakthroughs at 4 5 million vinfuture awards bao vietnamnet",
+          "provider": "google_news",
+          "language": ""
+        },
+        {
+          "title": "Top 5 AI Trends to Watch in 2027 - Coursera",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TzN3YWEwZTZmODgyalRxeWRzdy1lekxwcjVtWVNHZUV4cElFbjE0N3lMczJFcHZyWVN3UFcyQlQxaTVBdnRlc0tFVzJnY2tfWnhDVjJ3?oc=5",
+          "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11TzN3YWEwZTZmODgyalRxeWRzdy1lekxwcjVtWVNHZUV4cElFbjE0N3lMczJFcHZyWVN3UFcyQlQxaTVBdnRlc0tFVzJnY2tfWnhDVjJ3?oc=5",
+          "source": "Coursera",
+          "domain": "news.google.com",
+          "published_at": "2026-12-04T08:00:00Z",
+          "summary": "Top 5 AI Trends to Watch in 2027 Coursera",
+          "normalized_title": "top 5 ai trends to watch in 2027 coursera",
+          "provider": "google_news",
+          "language": ""
+        }
+      ],
+      "notes": ""
+    },
+    "newscatcher:B": {
+      "provider": "newscatcher",
+      "theme": "B",
+      "query": "major scientific discovery technological breakthrough impact",
+      "request_url": "https://api.newscatcherapi.com/news-api/search",
+      "params": {
+        "q": "major scientific discovery technological breakthrough impact",
+        "effort": "low",
+        "limit": 50,
+        "languages": [
+          "en"
+        ],
+        "search_window": "30d"
+      },
+      "target_window": {
+        "start_inclusive_utc": "2026-11-27T00:00:00Z",
+        "end_exclusive_utc": "2026-12-04T00:00:00Z"
+      },
+      "search_window_applied": "30d",
+      "window_reported": {
+        "search_window": "30d",
+        "hours": 720.0,
+        "from": "2026-11-26T11:33:26.500405+00:00",
+        "to": "2026-12-26T11:33:26.500405+00:00"
+      },
+      "status_code": 200,
+      "error": null,
+      "returned_count": 50,
+      "in_window_count": 9,
+      "outside_window_count": 41,
+      "articles": [
+        {
+          "id": "ef56ffc05cf6c8633f926cf09467c608",
+          "title": "Has AI Cracked The Code? Secret Breakthrough Could Put Banks, Governments At Risk",
+          "url": "https://www.timesnownews.com/world/has-ai-cracked-the-code-secret-breakthrough-could-put-banks-governments-at-risk-article-156581322",
+          "url_type": "original_as_returned",
+          "source": "Times Now",
+          "source_domain": "timesnownews.com",
+          "domain": "timesnownews.com",
+          "published_at": "2026-11-28T21:43:09+00:00",
+          "crawled_at": "2026-11-28T21:46:17+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "21316f6be7ddc493fd8721306740beb9",
+            "newsrooms": 11
+          },
+          "story_id": "21316f6be7ddc493fd8721306740beb9",
+          "story_newsrooms": 11,
+          "score": 1.0572,
+          "content_type": "analysis",
+          "country": "IN",
+          "entities": null,
+          "snippet": "Leading computer scientists are concerned that advancements in AI could undermine the security of banks and governments by solving longstanding mathematical problems related to cryptography. , World…",
+          "summary": "Computer scientists warn that recent AI advancements may have solved mathematical problems that could compromise global banking and government encryption security."
+        },
+        {
+          "id": "0394ceca3001234177e017e2247536ee",
+          "title": "Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion",
+          "url": "https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean",
+          "url_type": "original_as_returned",
+          "source": "Axios",
+          "source_domain": "axios.com",
+          "domain": "axios.com",
+          "published_at": "2026-12-02T18:51:34+00:00",
+          "crawled_at": "2026-12-02T18:53:24+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "e48f48bd39b6e2f4dd3743a32f29d91d",
+            "newsrooms": 14
+          },
+          "story_id": "e48f48bd39b6e2f4dd3743a32f29d91d",
+          "story_newsrooms": 14,
+          "score": 1.0356,
+          "content_type": "news_report",
+          "country": "US",
+          "entities": null,
+          "snippet": "It's a big bet on acccelating scientific research",
+          "summary": "Discovery Loop, a startup founded by former Google AI researchers, has raised $1.2 billion in seed funding to automate scientific research experimental loops."
+        },
+        {
+          "id": "7de38e9795d0da010e9ef1a7f2b5fd89",
+          "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
+          "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+          "url_type": "original_as_returned",
+          "source": "The Conversation",
+          "source_domain": "theconversation.com",
+          "domain": "theconversation.com",
+          "published_at": "2026-12-03T16:02:17+00:00",
+          "crawled_at": "2026-12-03T16:07:14+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "7de38e9795d0da010e9ef1a7f2b5fd89",
+            "newsrooms": 4
+          },
+          "story_id": "7de38e9795d0da010e9ef1a7f2b5fd89",
+          "story_newsrooms": 4,
+          "score": 0.9355,
+          "content_type": "interview",
+          "country": "GB",
+          "entities": null,
+          "snippet": "AI expert Karin Verspoor speaks to The Conversation Weekly podcast about what role is left for humans in science.",
+          "summary": "AI expert Karin Verspoor discusses how rapid breakthroughs and data privacy concerns regarding commercial tools are raising existential questions about the future role of humans in scientific discovery."
+        },
+        {
+          "id": "9f4e150bf1872e7e112173e1b77a1631",
+          "title": "Anthropic finally reveals the AI encryption breakthrough that sparked online panic",
+          "url": "https://www.independent.co.uk/bulletin/news/anthropic-research-paper-quantum-encryption-b3094696.html",
+          "url_type": "original_as_returned",
+          "source": "The Independent",
+          "source_domain": "independent.co.uk",
+          "domain": "independent.co.uk",
+          "published_at": "2026-12-01T14:48:35+00:00",
+          "crawled_at": "2026-12-01T14:51:07+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "78cb31e595fbb7cf81269be563dcc568",
+            "newsrooms": 2
+          },
+          "story_id": "78cb31e595fbb7cf81269be563dcc568",
+          "story_newsrooms": 2,
+          "score": 0.8626,
+          "content_type": "news_report",
+          "country": "GB",
+          "entities": null,
+          "snippet": null,
+          "summary": "Anthropic released a research paper identifying a theoretical vulnerability in specific post-quantum lattice cryptography that poses no practical risk to current security systems."
+        },
+        {
+          "id": "2b4372678ced2491bb283567cf70c8b1",
+          "title": "A Trump administration transparency plan for medical research would upend academic publishing",
+          "url": "https://www.politico.com/news/2026/12/03/nih-bhattacharya-research-preprint-journals-peer-review-01191541",
+          "url_type": "original_as_returned",
+          "source": "POLITICO",
+          "source_domain": "politico.com",
+          "domain": "politico.com",
+          "published_at": "2026-12-03T18:00:00+00:00",
+          "crawled_at": "2026-12-03T18:05:11+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "2b4372678ced2491bb283567cf70c8b1",
+            "newsrooms": 6
+          },
+          "story_id": "2b4372678ced2491bb283567cf70c8b1",
+          "story_newsrooms": 6,
+          "score": 0.8515,
+          "content_type": "news_report",
+          "country": "US",
+          "entities": null,
+          "snippet": "The Health Department wants to require scientists to reveal their findings before they're vetted.",
+          "summary": "The Trump administration plans to require NIH-funded researchers to release findings to public repositories upon journal submission, potentially impacting academic publishing and research funding."
+        },
+        {
+          "id": "717747f1564c5a639978c31479d92168",
+          "title": "ChatGPT could nearly halve research time, scientists tell OpenAI",
+          "url": "https://theprint.in/science/chatgpt-could-nearly-halve-research-time-scientists-tell-openai/3114477",
+          "url_type": "original_as_returned",
+          "source": "ThePrint",
+          "source_domain": "theprint.in",
+          "domain": "theprint.in",
+          "published_at": "2026-12-01T13:46:36+00:00",
+          "crawled_at": "2026-12-01T13:50:35+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "f3a28e3d4dfbb6708027f8c07338f03b",
+            "newsrooms": 3
+          },
+          "story_id": "f3a28e3d4dfbb6708027f8c07338f03b",
+          "story_newsrooms": 3,
+          "score": 0.8002,
+          "content_type": "news_report",
+          "country": "IN",
+          "entities": null,
+          "snippet": "The report, 'How Scientists Use ChatGPT', examined 580,186 scientific messages from 1,819 scientists enrolled in OpenAI's academic researchers programme.",
+          "summary": "A report by OpenAI found that scientists believe ChatGPT can reduce research time by nearly half while accelerating scientific breakthroughs."
+        },
+        {
+          "id": "371408e5c4f27fdec8201f0352d8eaef",
+          "title": "RSA breached? Researcher says Anthropic has made significant cryptography breakthrough using Claude",
+          "url": "https://www.indiatoday.in/technology/news/story/rsa-breached-researcher-says-anthropic-has-made-significant-cryptography-breakthrough-using-claude-3050594-2026-11-30",
+          "url_type": "original_as_returned",
+          "source": "India Today",
+          "source_domain": "indiatoday.in",
+          "domain": "indiatoday.in",
+          "published_at": "2026-11-30T14:44:47+00:00",
+          "crawled_at": "2026-11-30T14:53:41+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "76c18028edc3b3fc2e5abdbc91a4999e",
+            "newsrooms": 5
+          },
+          "story_id": "76c18028edc3b3fc2e5abdbc91a4999e",
+          "story_newsrooms": 5,
+          "score": 0.7518,
+          "content_type": "news_report",
+          "country": "IN",
+          "entities": null,
+          "snippet": "Anthropic is preparing to publish research on a significant cryptographic discovery made using Claude. Cryptographer Nadim Kobeissi says the finding is substantial but does not involve RSA encryption.",
+          "summary": "Cryptographer Nadim Kobeissi stated that Anthropic's Claude AI discovered a significant cryptographic breakthrough, though he clarified the finding does not involve RSA encryption."
+        },
+        {
+          "id": "9889c3244f512d51e13996f14159d000",
+          "title": "Scientific Discovery Tools",
+          "url": "https://www.trendhunter.com/trends/scientific-discovery-tools",
+          "url_type": "original_as_returned",
+          "source": "Trend Hunter",
+          "source_domain": "trendhunter.com",
+          "domain": "trendhunter.com",
+          "published_at": "2026-12-03T13:11:00+00:00",
+          "crawled_at": "2026-12-03T13:39:46+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "ed9abed6991bafaf4bb020e6320236dc",
+            "newsrooms": 1
+          },
+          "story_id": "ed9abed6991bafaf4bb020e6320236dc",
+          "story_newsrooms": 1,
+          "score": 0.6397,
+          "content_type": "news_report",
+          "country": "US",
+          "entities": null,
+          "snippet": "Einsia AI is expanding its AI research tools with InsightPro, an open-source database that converts a decade of conference papers into structured knowledge…",
+          "summary": "Einsia AI has launched InsightPro, an open-source database that converts ten years of conference papers into structured knowledge across 856 research domains."
+        },
+        {
+          "id": "b2ce9389550dd76fa6440c7485c96cb6",
+          "title": "Jeff Dean's Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research",
+          "url": "https://analyticsindiamag.com/ai-news/jeff-deans-discovery-loop-raises-12-bn-to-accelerate-scientific-research",
+          "url_type": "original_as_returned",
+          "source": "Analytics India Magazine",
+          "source_domain": "analyticsindiamag.com",
+          "domain": "analyticsindiamag.com",
+          "published_at": "2026-12-03T05:08:04+00:00",
+          "crawled_at": "2026-12-03T07:06:21+00:00",
+          "language": "en",
+          "provider": "newscatcher",
+          "theme": "B",
+          "query": "major scientific discovery technological breakthrough impact",
+          "story": {
+            "id": "e48f48bd39b6e2f4dd3743a32f29d91d",
+            "newsrooms": 14
+          },
+          "story_id": "e48f48bd39b6e2f4dd3743a32f29d91d",
+          "story_newsrooms": 14,
+          "score": 1.0113,
+          "content_type": "news_report",
+          "country": "IN",
+          "entities": null,
+          "snippet": "The company plans to use the funding to expand its team, secure computing resources and develop systems that can help researchers and engineers tackle complex",
+          "summary": "AI startup Discovery Loop, co-founded by Jeff Dean, raised $1.2 billion in seed funding to automate machine learning research and accelerate scientific discoveries."
+        }
+      ],
+      "articles_outside_window_count": 41,
+      "credits_reported": null,
+      "count_reported": 50,
+      "took_ms": 701,
+      "effort_reported": "low",
+      "response_top_level_keys": [
+        "query",
+        "effort",
+        "sort_by",
+        "took_ms",
+        "window",
+        "count",
+        "results"
+      ],
+      "notes": "Janela 30d movel + filtro local por published_at; limite 50 truncado pelo ranking no periodo completo de 30d."
+    }
+  },
+  "diversity": {
+    "google:A": {
+      "unique_domains_reported_by_feed": 1,
+      "note": "domain nos registros do Google e o host da URL intermedia (news.google.com); veiculo editorial vem de source/source_url.",
+      "unique_sources": 38,
+      "top_sources": [
+        [
+          "Emergent",
+          6
+        ],
+        [
+          "About Amazon",
+          5
+        ],
+        [
+          "SiliconANGLE",
+          3
+        ],
+        [
+          "Unite.AI",
+          2
+        ],
+        [
+          "TechGig",
+          2
+        ],
+        [
+          "Livemint",
+          2
+        ],
+        [
+          "KarloBag.eu",
+          2
+        ],
+        [
+          "UrduPoint",
+          2
+        ],
+        [
+          "IT Pro",
+          1
+        ],
+        [
+          "Yahoo Finance",
+          1
+        ]
+      ],
+      "unique_source_urls": 0,
+      "top_source_urls": []
+    },
+    "newscatcher:A": {
+      "unique_domains": 8,
+      "top_domains": [
+        [
+          "pymnts.com",
+          1
+        ],
+        [
+          "indiatoday.in",
+          1
+        ],
+        [
+          "deccanchronicle.com",
+          1
+        ],
+        [
+          "heise.de",
+          1
+        ],
+        [
+          "bloomberg.com",
+          1
+        ],
+        [
+          "biggo.com",
+          1
+        ],
+        [
+          "edaily.co.kr",
+          1
+        ],
+        [
+          "ua.news",
+          1
+        ]
+      ],
+      "unique_sources": 8,
+      "top_sources": [
+        [
+          "PYMNTS",
+          1
+        ],
+        [
+          "India Today",
+          1
+        ],
+        [
+          "Deccan Chronicle",
+          1
+        ],
+        [
+          "heise online",
+          1
+        ],
+        [
+          "Bloomberg",
+          1
+        ],
+        [
+          "BigGo",
+          1
+        ],
+        [
+          "이데일리",
+          1
+        ],
+        [
+          "UaNews",
+          1
+        ]
+      ],
+      "note": "Contagens sobre os artigos DENTRO da janela-alvo (8/9); ver articles_outside_window_count para o total retornado."
+    },
+    "google:B": {
+      "unique_domains_reported_by_feed": 1,
+      "note": "domain nos registros do Google e o host da URL intermedia (news.google.com); veiculo editorial vem de source/source_url.",
+      "unique_sources": 32,
+      "top_sources": [
+        [
+          "The News International",
+          3
+        ],
+        [
+          "MIT Technology Review",
+          2
+        ],
+        [
+          "The Guardian",
+          2
+        ],
+        [
+          "Federation of American Scientists",
+          1
+        ],
+        [
+          "Science | AAAS",
+          1
+        ],
+        [
+          "The Ohio State University",
+          1
+        ],
+        [
+          "Scientific American",
+          1
+        ],
+        [
+          "PBS",
+          1
+        ],
+        [
+          "AZoM",
+          1
+        ],
+        [
+          "CNBC",
+          1
+        ]
+      ],
+      "unique_source_urls": 0,
+      "top_source_urls": []
+    },
+    "newscatcher:B": {
+      "unique_domains": 9,
+      "top_domains": [
+        [
+          "timesnownews.com",
+          1
+        ],
+        [
+          "axios.com",
+          1
+        ],
+        [
+          "theconversation.com",
+          1
+        ],
+        [
+          "independent.co.uk",
+          1
+        ],
+        [
+          "politico.com",
+          1
+        ],
+        [
+          "theprint.in",
+          1
+        ],
+        [
+          "indiatoday.in",
+          1
+        ],
+        [
+          "trendhunter.com",
+          1
+        ],
+        [
+          "analyticsindiamag.com",
+          1
+        ]
+      ],
+      "unique_sources": 9,
+      "top_sources": [
+        [
+          "Times Now",
+          1
+        ],
+        [
+          "Axios",
+          1
+        ],
+        [
+          "The Conversation",
+          1
+        ],
+        [
+          "The Independent",
+          1
+        ],
+        [
+          "POLITICO",
+          1
+        ],
+        [
+          "ThePrint",
+          1
+        ],
+        [
+          "India Today",
+          1
+        ],
+        [
+          "Trend Hunter",
+          1
+        ],
+        [
+          "Analytics India Magazine",
+          1
+        ]
+      ],
+      "note": "Contagens sobre os artigos DENTRO da janela-alvo (8/9); ver articles_outside_window_count para o total retornado."
+    }
+  },
+  "stories": {
+    "newscatcher:A": {
+      "articles_returned_with_story": 50,
+      "articles_returned_without_story": 0,
+      "unique_story_ids_returned": 46,
+      "largest_stories_returned30d": [
+        [
+          "b13636b9912df2741366d82fc03af0a5",
+          2
+        ],
+        [
+          "c7eda63103e4afe431ad7a30096a53ac",
+          2
+        ],
+        [
+          "1500178f974d0ffacec6d21aa6600d0c",
+          2
+        ],
+        [
+          "069d0de289be5bf716d1fd88cf087f77",
+          2
+        ]
+      ],
+      "newsrooms_reported_by_story_returned30d": {
+        "b13636b9912df2741366d82fc03af0a5": 35,
+        "c7eda63103e4afe431ad7a30096a53ac": 17,
+        "1500178f974d0ffacec6d21aa6600d0c": 6,
+        "069d0de289be5bf716d1fd88cf087f77": 11
+      },
+      "in_window_articles": 8,
+      "in_window_unique_story_ids": 7,
+      "note": "story.newsrooms = publishers distintos que cobrem a story (documentado); nao e contagem de artigos retornados. Stories examinadas: ate 20/tema (ver report.md)."
+    },
+    "newscatcher:B": {
+      "articles_returned_with_story": 50,
+      "articles_returned_without_story": 0,
+      "unique_story_ids_returned": 44,
+      "largest_stories_returned30d": [
+        [
+          "1875b433e9e528af6751b058e3465edb",
+          3
+        ],
+        [
+          "9eb4cb238a4a9270f6b58516eb6dc24d",
+          2
+        ],
+        [
+          "0c14f95a4cda16430ee6f134942c1560",
+          2
+        ],
+        [
+          "df1e4da5e80661738df2853f6e572907",
+          2
+        ],
+        [
+          "e48f48bd39b6e2f4dd3743a32f29d91d",
+          2
+        ]
+      ],
+      "newsrooms_reported_by_story_returned30d": {
+        "1875b433e9e528af6751b058e3465edb": 47,
+        "9eb4cb238a4a9270f6b58516eb6dc24d": 17,
+        "0c14f95a4cda16430ee6f134942c1560": 14,
+        "df1e4da5e80661738df2853f6e572907": 11,
+        "e48f48bd39b6e2f4dd3743a32f29d91d": 14
+      },
+      "in_window_articles": 9,
+      "in_window_unique_story_ids": 8,
+      "note": "story.newsrooms = publishers distintos que cobrem a story (documentado); nao e contagem de artigos retornados. Stories examinadas: ate 20/tema (ver report.md)."
+    }
+  },
+  "missing_fields": {
+    "google:A": {
+      "title": {
+        "missing": 0,
+        "present": 54
+      },
+      "url": {
+        "missing": 0,
+        "present": 54
+      },
+      "source": {
+        "missing": 0,
+        "present": 54
+      },
+      "domain": {
+        "missing": 0,
+        "present": 54
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 54
+      },
+      "language": {
+        "missing": 54,
+        "present": 0
+      },
+      "summary": {
+        "missing": 0,
+        "present": 54
+      }
+    },
+    "newscatcher:A": {
+      "title": {
+        "missing": 0,
+        "present": 8
+      },
+      "url": {
+        "missing": 0,
+        "present": 8
+      },
+      "source": {
+        "missing": 0,
+        "present": 8
+      },
+      "domain": {
+        "missing": 0,
+        "present": 8
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 8
+      },
+      "crawled_at": {
+        "missing": 0,
+        "present": 8
+      },
+      "language": {
+        "missing": 0,
+        "present": 8
+      },
+      "id": {
+        "missing": 0,
+        "present": 8
+      },
+      "story": {
+        "missing": 0,
+        "present": 8
+      },
+      "story_id": {
+        "missing": 0,
+        "present": 8
+      },
+      "story_newsrooms": {
+        "missing": 0,
+        "present": 8
+      },
+      "score": {
+        "missing": 0,
+        "present": 8
+      },
+      "content_type": {
+        "missing": 0,
+        "present": 8
+      },
+      "country": {
+        "missing": 0,
+        "present": 8
+      },
+      "entities": {
+        "missing": 8,
+        "present": 0
+      },
+      "snippet": {
+        "missing": 0,
+        "present": 8
+      },
+      "summary": {
+        "missing": 0,
+        "present": 8
+      }
+    },
+    "google:B": {
+      "title": {
+        "missing": 0,
+        "present": 36
+      },
+      "url": {
+        "missing": 0,
+        "present": 36
+      },
+      "source": {
+        "missing": 0,
+        "present": 36
+      },
+      "domain": {
+        "missing": 0,
+        "present": 36
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 36
+      },
+      "language": {
+        "missing": 36,
+        "present": 0
+      },
+      "summary": {
+        "missing": 0,
+        "present": 36
+      }
+    },
+    "newscatcher:B": {
+      "title": {
+        "missing": 0,
+        "present": 9
+      },
+      "url": {
+        "missing": 0,
+        "present": 9
+      },
+      "source": {
+        "missing": 0,
+        "present": 9
+      },
+      "domain": {
+        "missing": 0,
+        "present": 9
+      },
+      "published_at": {
+        "missing": 0,
+        "present": 9
+      },
+      "crawled_at": {
+        "missing": 0,
+        "present": 9
+      },
+      "language": {
+        "missing": 0,
+        "present": 9
+      },
+      "id": {
+        "missing": 0,
+        "present": 9
+      },
+      "story": {
+        "missing": 0,
+        "present": 9
+      },
+      "story_id": {
+        "missing": 0,
+        "present": 9
+      },
+      "story_newsrooms": {
+        "missing": 0,
+        "present": 9
+      },
+      "score": {
+        "missing": 0,
+        "present": 9
+      },
+      "content_type": {
+        "missing": 0,
+        "present": 9
+      },
+      "country": {
+        "missing": 0,
+        "present": 9
+      },
+      "entities": {
+        "missing": 9,
+        "present": 0
+      },
+      "snippet": {
+        "missing": 1,
+        "present": 8
+      },
+      "summary": {
+        "missing": 0,
+        "present": 9
+      }
+    }
+  },
+  "sample_groups": {
+    "google:A": 20,
+    "newscatcher:A": 8,
+    "google:B": 20,
+    "newscatcher:B": 9
+  }
+}
