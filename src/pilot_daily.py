@@ -30,6 +30,10 @@ from newscatcher_client import (
 )
 from newscatcher_config import NewsCatcherConfig
 from newscatcher_search import search_articles
+from newscatcher_subscription import (
+    fetch_subscription_snapshot,
+    subscription_failure_snapshot,
+)
 from normalize import canonicalize_url, normalize_title
 from pilot_config import (
     GOOGLE_LIMIT,
@@ -121,6 +125,29 @@ def _mark_gap(target: date, reason: str) -> None:
             day["status"] = "gap"
             day["gap_reason"] = reason
     _atomic_write_json(MANIFEST_PATH, manifest)
+
+
+def _sync_manifest_day(target: date, run_status: str) -> None:
+    """Espelha o status final do ``run.json`` no manifesto do dia.
+
+    ``complete``/``partial`` conforme o desfecho da execucao (inclusive
+    retomadas); ``gap`` e sua justificativa nunca sao sobrescritos.
+    Sem mudanca de status, o manifesto nao e reescrito.
+    """
+    manifest = _manifest()
+    if manifest is None:
+        return
+    changed = False
+    for day in manifest.get("days") or []:
+        if (
+            day.get("target_date") == target.isoformat()
+            and day.get("status") != "gap"
+            and day.get("status") != run_status
+        ):
+            day["status"] = run_status
+            changed = True
+    if changed:
+        _atomic_write_json(MANIFEST_PATH, manifest)
 
 
 def _google_articles(
@@ -305,6 +332,27 @@ class DailyRunner:
         return search_articles(
             client, query, run_id=rid, day_index=idx, theme=theme, collected_at=at
         )
+
+    def _check_subscription(self, previous) -> dict:
+        """Snapshot diario de plano/saldo, uma vez por execucao.
+
+        Reutiliza o snapshot ja registrado no ``run.json`` anterior
+        (retomada idempotente, inclusive se foi falha). Falha aqui
+        nunca bloqueia os slots de artigos nem e confundida com
+        falha deles: fica apenas na secao propria do registro.
+        """
+        if isinstance(previous, dict) and previous:
+            return previous
+        checked_at = self._now()
+        try:
+            client = self._nc_client or NewsCatcherClient(
+                NewsCatcherConfig.from_local_secrets()
+            )
+        except Exception as exc:  # noqa: BLE001 - falha isolada da assinatura
+            return subscription_failure_snapshot(
+                checked_at, f"{type(exc).__name__}: {exc}"
+            )
+        return fetch_subscription_snapshot(client, checked_at=checked_at)
 
     def run_day(
         self,
@@ -573,6 +621,9 @@ class DailyRunner:
         run_dir = RUNS_DIR / rid
         previous = _read_json(run_dir / "run.json")
         previous_slots = (previous or {}).get("slots") or {}
+        subscription = self._check_subscription(
+            (previous or {}).get("newscatcher_subscription")
+        )
         slots: dict[str, dict] = {}
         all_articles: list[dict] = []
         stop_nc = False
@@ -663,10 +714,12 @@ class DailyRunner:
                 "newscatcher_reported": None,
                 "note": "Nominal = 1 credito/slot NC tentado (effort low); respostas nao informam consumo.",
             },
+            "newscatcher_subscription": subscription,
             "truncation_note": "returned_count < limite NAO prova cobertura completa; == limite sinaliza truncation_risk.",
         }
         _atomic_write_json(run_dir / "run.json", run_record)
         _write_articles(run_dir, all_articles)
+        _sync_manifest_day(target, status)
         return run_record
 
 
